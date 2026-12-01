@@ -29,16 +29,16 @@ jobs:
           path: cache-repo
           fetch-depth: 0
 
-      - name: Inspect APT configuration
+      - name: Configure APT download resilience
         run: |
-          echo "APT retry, timeout and proxy settings:"
-          apt-config dump | grep -Ei 'retries|timeout|proxy' || true
+          sudo tee /etc/apt/apt.conf.d/zzz-rxsmoke-retries > /dev/null <<'EOF'
+          Acquire::Retries "3";
+          Acquire::http::Timeout "30";
+          Acquire::https::Timeout "30";
+          EOF
 
-          echo "APT configuration files:"
-          ls -la /etc/apt/apt.conf.d/
-
-          echo "Ubuntu package mirrors:"
-          cat /etc/apt/apt-mirrors.txt || true
+          echo "Effective APT retry and timeout settings:"
+          apt-config dump | grep -E '^Acquire::(Retries|http::Timeout|https::Timeout)'
 
       - name: Set up R
         uses: r-lib/actions/setup-r@v2
