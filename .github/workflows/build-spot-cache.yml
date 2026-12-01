@@ -29,6 +29,17 @@ jobs:
           path: cache-repo
           fetch-depth: 0
 
+      - name: Inspect APT configuration
+        run: |
+          echo "APT retry, timeout and proxy settings:"
+          apt-config dump | grep -Ei 'retries|timeout|proxy' || true
+
+          echo "APT configuration files:"
+          ls -la /etc/apt/apt.conf.d/
+
+          echo "Ubuntu package mirrors:"
+          cat /etc/apt/apt-mirrors.txt || true
+
       - name: Set up R
         uses: r-lib/actions/setup-r@v2
 
