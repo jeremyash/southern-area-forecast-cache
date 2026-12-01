@@ -1,0 +1,160 @@
+
+000
+FNUS73 KJKL 011047
+FWSJKL
+
+Spot Forecast for Left Fork...USFS
+National Weather Service Jackson KY
+547 AM EST Tue Dec 1 2026
+
+Forecast is based on ignition time of 0700 EST on December 01. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+Please contact our office if you have questions
+or concerns with this forecast.
+
+.DISCUSSION...Dry weather can be expected today with high clouds 
+streaming overhead through this afternoon. Dry conditions continue 
+along with a warming trend through Thursday. The next widespread 
+precipitation chances arrive Thursday night and Friday with a 
+soaking rainfall likely.
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly sunny (25-35 percent). 
+Chance of pcpn......0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 55. 
+Min humidity........43 percent. 
+Dewpoint............32 increasing to 35 in the late morning and 
+                    afternoon. 
+Min apparent temp...30. 
+Wind (20 ft)........Light winds. 
+Ridgetop wind.......Southeast 1 to 2 mph shifting to the south 2 to 
+                    3 mph late in the morning. 
+Mixing height.......2500 ft AGL. 
+Transport winds.....Southeast 3 to 5 mph shifting to the southwest 
+                    5 to 9 mph late in the morning. 
+Vent Rate...........Poor (1400 knot-ft) increasing to poor 
+                    (8500 knot-ft) late in the afternoon.
+LVORI...............6. 
+ADI.................4 to 28. 
+
+TIME (EST)      7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........44  47  44  41  40  35  20  44  20  11  9   
+Weather cov.....                                            
+Weather type....                                            
+Tstm cov........                                            
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   
+Temp............30  30  35  40  46  51  55  55  55  55  52  
+Dewpoint........30  30  34  36  35  34  34  34  34  35  35  
+RH..............100 100 96  85  65  52  45  45  45  47  52  
+Aparnt tmp (F)..30  30  35  40  46  51  55  55  55  55  52  
+20 FT wind dir..E   E   E   N   S   S   SW  SW  SW  S   SW  
+20 FT wind spd..1   1   1   0   1   1   2   2   2   1   1   
+20 FT wind gust.2   2   3   3   5   6   7   7   7   5   3   
+Ridge wind dir..E   E   E   SE  S   S   SW  SW  SW  S   SW  
+Ridge wind spd..2   2   2   1   2   2   3   3   3   2   2   
+Mix hgt (kft)...0.4 0.4 0.3 0.5 1.0 1.6 2.2 2.4 2.5 1.7 0.9 
+Transp wind dir.SE  SE  SE  S   S   SW  SW  SW  SW  SW  S   
+Transp wind spd.5   5   5   3   5   7   9   9   7   6   5   
+LVORI...........9   9   7   5   3   2   2   2   2   2   2   
+ADI.............5   5   5   4   6   14  26  28  22  13  6   
+Vrate kt-ft/1K..2   2   1   2   4   10  18  20  15  9   4   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+.TONIGHT...
+
+Sky/weather.........Mostly clear (15-25 percent). 
+Chance of pcpn......0 percent. 
+Chance of thunder...0 percent. 
+Min temperature.....Around 34. 
+Max humidity........100 percent. 
+Dewpoint............37. 
+Min apparent temp...35. 
+Wind (20 ft)........Light winds. 
+Ridgetop wind.......South 2 to 3 mph. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 6 to 9 mph. 
+Vent Rate...........Poor (2200 knot-ft). 
+LVORI...............6. 
+ADI.................3 to 4. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........3   8   8   10  21  17  18  9   8   19  24  37  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............48  45  41  40  39  39  38  38  37  36  36  35  
+Dewpoint........36  37  38  38  38  39  38  38  37  36  36  35  
+RH..............63  73  89  92  96  100 100 100 100 100 100 100 
+Aparnt tmp (F)..48  45  41  40  39  39  38  38  37  36  36  35  
+20 FT wind dir..SE  S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..1   2   2   2   2   2   2   2   2   2   2   2   
+20 FT wind gust.5   6   7   7   8   7   7   7   7   6   6   6   
+Ridge wind dir..SE  S   S   S   S   S   S   S   S   S   S   S   
+Ridge wind spd..2   3   3   3   3   3   3   3   3   3   3   3   
+Mix hgt (kft)...0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.S   S   S   S   S   S   S   S   S   SW  SW  SW  
+Transp wind spd.6   7   7   8   9   9   9   9   9   9   9   8   
+LVORI...........3   3   6   6   7   9   9   9   9   9   9   9   
+ADI.............3   3   3   4   4   4   4   4   4   4   4   4   
+Vrate kt-ft/1K..2   3   3   3   4   3   4   4   3   3   3   3   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+.WEDNESDAY...
+
+Sky/weather.........Mostly sunny (20-30 percent). 
+Chance of pcpn......0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 59. 
+Min humidity........43 percent. 
+Dewpoint............34 increasing to 39 in the late morning and 
+                    afternoon. 
+Min apparent temp...34. 
+Wind (20 ft)........Light winds. 
+Ridgetop wind.......South 2 to 5 mph. 
+Mixing height.......2600 ft AGL. 
+Transport winds.....Southwest 7 to 10 mph. 
+Vent Rate...........Poor (3000 knot-ft) increasing to poor
+                    (15800 knot-ft) in the afternoon.
+LVORI...............5. 
+ADI.................8 to 33. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........36  31  30  22  18  15  23  23  16  20  23  28  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............34  35  34  39  45  50  55  58  58  59  58  55  
+Dewpoint........34  35  34  39  41  41  40  39  38  38  38  38  
+RH..............100 100 100 100 86  71  57  49  47  45  47  53  
+Aparnt tmp (F)..34  35  34  39  45  50  55  58  58  59  58  55  
+20 FT wind dir..S   S   S   S   S   S   SW  SW  SW  SW  S   S   
+20 FT wind spd..2   2   2   2   2   2   3   3   3   2   2   1   
+20 FT wind gust.6   6   6   7   7   8   8   8   8   7   6   6   
+Ridge wind dir..S   S   S   S   S   S   SW  SW  SW  SW  S   S   
+Ridge wind spd..3   3   3   3   3   3   5   5   5   3   3   2   
+Mix hgt (kft)...0.4 0.4 0.4 0.5 1.4 1.9 2.3 2.5 2.6 2.6 2.3 1.3 
+Transp wind dir.SW  SW  SW  SW  SW  SW  SW  SW  SW  SW  SW  S   
+Transp wind spd.8   8   9   8   9   9   10  10  9   9   8   7   
+LVORI...........8   8   8   8   4   3   1   1   1   2   2   2   
+ADI.............8   8   10  8   16  22  30  33  30  30  23  12  
+Vrate kt-ft/1K..3   3   3   4   11  15  21  23  21  21  16  8   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+$$
+Forecaster...GINNICK
+Requested by...DBNF
+Type of request...PRESCRIBED
+.TAG 2626850.4/JKL
+.DELDT 12/01/26
+.FormatterVersion 2.0.0
+.EMAIL jaccie.majors@usda.gov
+

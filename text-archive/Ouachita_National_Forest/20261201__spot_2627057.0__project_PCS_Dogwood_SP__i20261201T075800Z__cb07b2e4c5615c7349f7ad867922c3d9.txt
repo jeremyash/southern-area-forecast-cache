@@ -1,0 +1,124 @@
+
+000
+FNUS74 KLZK 010758
+FWSLZK
+
+Spot Forecast for PCS Dogwood SP...USFS
+National Weather Service Little Rock AR
+158 AM CST Tue Dec 1 2026
+
+Forecast is based on ignition time of 1000 CST on December 01. 
+If conditions become unrepresentative, contact the National Weather
+Service.
+
+Please contact our office at (501) 834-3955 and ask for the fire 
+weather forecaster if you have any questions or concerns with 
+this forecast.
+
+.DISCUSSION...
+
+Calm and dry weather will be seen into Wednesday...but southerly
+winds will increase starting today. These winds will bring warmer
+weather over time. A strong storm system will move through the 
+region Thursday into Friday...bringing widespread showers and 
+thunderstorms to the state. Drier weather returns Friday into 
+Saturday.
+
+
+.REST OF TODAY...
+
+Max temperature.....51 at ignition...Max 66. 
+Min humidity........59 percent at ignition...Min 40 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....5. 
+LVORI...............1. 
+Sky/weather.........Mostly sunny (20-30 percent). 
+Dispersion..........32. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....63. 
+Peak Category Day...3. 
+
+TIME (CST)      10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......MCR MCR MCR MCR MCR PC  PC  PC  
+Weather cov.....                                
+Weather type....                                
+Tstm cov........                                
+Temp............51  57  62  63  64  65  63  60  
+RH..............59  49  43  41  41  40  44  49  
+20 FT wind dir..S   S   S   S   S   S   S   S   
+20 FT wind spd..5   6   7   6   6   6   5   2   
+20 FT wind gust.13  13  14  14  13  13  12  10  
+MixHgtAGL (kft).1.4 1.9 2.3 2.6 2.7 2.5 1.9 1.1 
+MixHgtMSL (kft).2.2 2.7 3.1 3.4 3.5 3.3 2.7 1.9 
+Category Day....2   2   3   3   3   3   2   1   
+Transp wind dir.S   SW  SW  SW  SW  SW  S   S   
+Transp wind spd.13  15  16  16  16  15  13  10  
+Chc of pcpn (%).0   0   0   0   0   0   0   0   
+
+.TONIGHT...
+
+Min temperature.....Min 42. 
+Max humidity........Max 100 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....6. 
+LVORI...............6. 
+Sky/weather.........Mostly cloudy (75-85 percent). 
+Dispersion..........4. 
+Rainfall amount.....0.00 inches. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky cover.......MC  MC  MC  MC  MC  MC  CDY CDY CDY MC  MC  MC  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............55  50  48  46  46  46  45  45  45  45  44  44  
+RH..............59  74  80  86  86  89  93  93  96  96  100 100 
+20 FT wind dir..S   SE  E   SE  N   N   N   N   N   S   S   SE  
+20 FT wind spd..2   2   1   1   0   0   0   0   0   1   1   1   
+20 FT wind gust.8   6   6   5   5   5   5   5   5   5   6   6   
+MixHgtAGL (kft).0.4 0.3 0.3 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+MixHgtMSL (kft).1.2 1.0 1.1 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.8   8   8   8   8   8   8   8   9   9   9   9   
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+
+.WEDNESDAY...
+
+Max temperature.....Max 69. 
+Min humidity........Min 61 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....5. 
+LVORI...............6 early in the morning. 
+Sky/weather.........Mostly cloudy (70-80 percent) then becoming 
+                    mostly sunny (25-35 percent). 
+Dispersion..........13 increasing to 36. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....66. 
+Peak Category Day...3. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......CDY CDY CDY MC  MC  MC  MC  MC  MC  PC  PC  PC  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............44  42  46  52  57  62  65  66  68  68  67  65  
+RH..............100 100 100 96  86  75  68  65  61  61  63  65  
+20 FT wind dir..S   S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..2   2   2   2   5   6   7   7   7   7   7   6   
+20 FT wind gust.6   6   7   10  11  13  14  14  14  14  14  14  
+MixHgtAGL (kft).0.4 0.6 0.9 1.2 1.5 1.7 1.9 2.1 2.3 2.2 1.7 1.2 
+MixHgtMSL (kft).1.2 1.4 1.7 1.9 2.2 2.5 2.7 2.9 3.0 3.0 2.5 1.9 
+Category Day....1   1   1   1   2   2   3   3   3   3   2   1   
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.9   9   9   10  13  14  16  17  17  17  15  13  
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+
+$$
+Forecaster...62
+Requested by...Dylan Brown
+Type of request...PRESCRIBED
+.TAG 2627057.0/LZK
+.DELDT 12/01/26
+.FormatterVersion 2.0.0
+.EMAIL dylan.brown@usda.gov
+
