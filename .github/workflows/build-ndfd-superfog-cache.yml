@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: ndfd-superfog-cache
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build-cache:
@@ -63,7 +63,7 @@ jobs:
           SFOG_PNG_BASE_URL: https://raw.githubusercontent.com/jeremyash/southern-area-forecast-cache/cache-data/cache/sfog_pngs
         run: |
           Rscript scripts/build_ndfd_superfog_cache.R
-          
+
       - name: Sync cache branch before copying
         working-directory: cache-repo
         run: |
@@ -79,7 +79,7 @@ jobs:
           rm -rf cache-repo/cache/sfog_pngs
           cp -R main-repo/cache/sfog_pngs cache-repo/cache/
 
-          
+
       - name: Commit updated cache
         working-directory: cache-repo
         run: |
