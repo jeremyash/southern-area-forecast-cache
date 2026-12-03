@@ -1,4 +1,178 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/c302aad1-ae8c-4b56-ba87-852a8b0a1f69__v_57d64ee3419fe882e9e773252222cef1,2026-12-03,2026-12-03 17:39:00 UTC,2026-12-03 12:39:00 EST,America/New_York,CeilometerRunResearch,PRESCRIBED,Chattahoochee-Oconee National Forests,33.7269,-83.3009,KFFC,https://spot.weather.gov/forecasts/2627317,https://api.weather.gov/products/c302aad1-ae8c-4b56-ba87-852a8b0a1f69,https://api.weather.gov/products/978fdef0-8081-4469-b732-000bc773d140,Chattahoochee_Oconee_National_Forests/20261203__spot_2627317.0__project_CeilometerRunResearch__i20261203T173900Z__57d64ee3419fe882e9e773252222cef1.txt,"
+000
+FNUS72 KFFC 031739
+FWSFFC
+
+Spot Forecast for CeilometerRunResearch...USFS
+National Weather Service Peachtree City GA
+1239 PM EST Thu Dec 3 2026
+
+Forecast is based on ignition time of 1500 EST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+Increasing moisture will keep relative humidity values well above
+any critical thresholds for Scull Shoals. For the rest of this 
+afternoon, minimum RH values will generally range from near 65 
+percent to near 70 percent. Winds will be light and SE 3-5 mph.
+
+Widespread showers and thunderstorms will increase through the day 
+Friday. Rainfall totals from Friday into early Saturday will be
+about a tenth of an inch with locally higher amounts possible. RH
+values will remain elevated on Saturday under cloudy skies,though
+we'll see a break in the rain before the next system rolls through
+on Sunday afternoon. 
+
+Let us know if you have additional questions or concerns. 
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). 
+CWR.................0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 67. 
+Min humidity........65 percent. 
+Dewpoint............55. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2500 ft AGL. 
+Transport winds.....South around 6 mph shifting to the east around 
+                    5 mph late in the afternoon. 
+Smoke dispersal.....Poor (3500 knot-ft). 
+LVORI...............3. 
+ADI.................5 to 18. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......4.0 decreasing to 2.5 late in the afternoon. 
+
+TIME (EST)      3PM 4PM 5PM 
+Sky (%).........83  86  90  
+Weather cov.....            
+Weather type....            
+Tstm cov........            
+CWR.............0   0   0   
+Chc of thdr (%).0   0   0   
+Temp............66  66  64  
+Dewpoint........55  55  55  
+RH..............66  67  72  
+20 FT wind dir..SE  E   E   
+20 FT wind spd..2   1   1   
+20 FT wind gust.9   8   7   
+Mix hgt (kft)...2.5 2.2 0.9 
+Transp wind dir.S   S   E   
+Transp wind spd.6   6   5   
+LVORI...........3   3   3   
+ADI.............18  15  5   
+Vrate kt-ft/1K..12  10  4   
+Ventrate Cat....PR  PR  PR  
+Ceiling (kft)...4.0 2.5 2.5 
+
+.TONIGHT...
+
+Sky/weather.........Cloudy (85-95 percent). 
+CWR.................10 percent. 
+Chance of thunder...3 percent. 
+Min temperature.....Around 53. 
+Max humidity........100 percent. 
+Dewpoint............54. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Transport winds.....East 6 to 8 mph. 
+Smoke dispersal.....Poor (2300 knot-ft). 
+LVORI...............7. 
+ADI.................3 to 4. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......3.0 decreasing to 1.2. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........92  92  92  89  88  90  88  87  90  90  91  90  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+CWR.............0   0   0   0   0   0   0   0   0   0   0   10  
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............61  58  56  55  55  54  55  55  55  56  56  56  
+Dewpoint........55  55  55  55  55  54  55  55  55  55  55  55  
+RH..............80  91  96  98  98  100 99  100 100 96  97  98  
+20 FT wind dir..E   NE  NE  E   E   E   NE  E   NE  NE  NE  E   
+20 FT wind spd..1   1   1   1   1   1   1   1   1   1   1   1   
+20 FT wind gust.8   9   9   9   9   9   8   8   7   7   7   7   
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.E   E   E   E   E   E   E   E   E   E   E   E   
+Transp wind spd.6   7   7   8   8   8   7   8   8   8   7   7   
+LVORI...........4   6   8   9   9   9   9   9   9   8   8   9   
+ADI.............3   3   3   3   4   4   3   3   4   4   3   3   
+Vrate kt-ft/1K..2   3   3   3   3   3   3   3   3   3   3   3   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 2.5 1.5 1.2 
+
+.FRIDAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). Slight chance of 
+                    thunderstorms in the morning. Chance of rain 
+                    showers through the day. Chance of 
+                    thunderstorms in the afternoon. 
+CWR.................10 percent increasing to 20 percent early in 
+                    the morning, then increasing to 30 percent 
+                    early in the morning increasing to 40 percent 
+                    late in the morning decreasing to 30 percent 
+                    increasing to 40 percent late in the afternoon 
+                    increasing to 50 percent. 
+Chance of thunder...30 percent. 
+Max temperature.....Around 70. 
+Min humidity........96 percent. 
+Dewpoint............57 increasing to 67. 
+Wind (20 ft)........Light winds. Gusty and erratic winds expected 
+                    near thunderstorms in the late morning and 
+                    afternoon. 
+Mixing height.......1500 ft AGL. 
+Transport winds.....Southeast 6 to 10 mph shifting to the south 7 
+                    to 12 mph late in the morning. 
+Smoke dispersal.....Poor (2500 knot-ft). 
+LVORI...............7. 
+ADI.................5 to 19. 
+Pcpn amount.........0.11 inches. 
+CEILING (KFT).......0.9 decreasing to 0.7 early in the morning, 
+                    then decreasing to 0.5 early in the morning 
+                    decreasing to 0.4 late in the morning 
+                    increasing to 0.6 decreasing to 0.5 late in the 
+                    morning decreasing to 0.4 increasing to 0.6 
+                    early in the afternoon decreasing to 0.5 
+                    increasing to 0.6 late in the afternoon 
+                    decreasing to 0.5. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........90  90  90  89  89  89  89  89  87  84  83  81  
+Weather cov.....    SCH CHC CHC CHC CHC CHC CHC CHC CHC CHC CHC 
+Weather type....    RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                SCH SCH SCH SCH SCH SCH CHC CHC 
+CWR.............10  20  30  40  40  40  30  30  40  40  40  50  
+Chc of thdr (%).0   10  10  10  20  20  20  20  20  20  30  30  
+Temp............57  57  57  59  61  63  65  67  68  69  69  69  
+Dewpoint........56  57  57  59  61  63  65  66  67  68  68  68  
+RH..............98  99  100 100 100 100 100 97  96  97  96  96  
+20 FT wind dir..E   E   E   E   E   SE  SE  SE  SE  SE  SE  S   
+20 FT wind spd..1   1   1   2   2   3   3   3   3   2   2   2   
+20 FT wind gust.8   9   9   10  12  12  13  13  14  14  12  10  
+Mix hgt (kft)...0.4 0.5 0.6 0.8 0.9 1.1 1.3 1.5 1.5 1.5 1.5 1.0 
+Transp wind dir.E   E   E   SE  SE  S   S   S   S   S   S   S   
+Transp wind spd.7   6   6   9   10  12  9   9   10  9   9   7   
+LVORI...........9   9   9   8   8   5   5   5   5   5   5   6   
+ADI.............6   5   5   7   9   16  15  16  19  18  17  10  
+Vrate kt-ft/1K..3   3   3   6   8   11  11  13  13  12  12  6   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...0.9 0.7 0.5 0.4 0.6 0.5 0.5 0.4 0.6 0.5 0.6 0.5 
+
+$$
+Forecaster...Vaughn
+Requested by...Benjamin Thigpen
+Type of request...PRESCRIBED
+.TAG 2627317.0/FFC
+.DELDT 12/03/26
+.FormatterVersion 2.0.0
+.EMAIL benjamin24thigpen@gmail.com
+",,2627317.0
 https://api.weather.gov/products/d5088237-2bc1-460f-bb9e-6478ef4b8b24__v_a1dfb9ce8f01ec42f06991a1311d27e1,2026-12-03,2026-12-03 13:58:00 UTC,2026-12-03 08:58:00 EST,America/New_York,Left Fork,PRESCRIBED,Daniel Boone National Forest,37.0908,-83.5206,KJKL,https://spot.weather.gov/forecasts/2626850,https://api.weather.gov/products/d5088237-2bc1-460f-bb9e-6478ef4b8b24,https://api.weather.gov/products/134ab5fe-8424-4986-8eb9-d097f4dfd239,Daniel_Boone_National_Forest/20261203__spot_2626850.5__project_Left_Fork__i20261203T135800Z__a1dfb9ce8f01ec42f06991a1311d27e1.txt,"
 000
 FNUS73 KJKL 031358
@@ -260,6 +434,91 @@ Type of request...PRESCRIBED
 .FormatterVersion 2.0.0
 .EMAIL jeffery.greene@usda.gov,andrew.cagle@usda.gov
 ",,2627282.0
+https://api.weather.gov/products/26aaf886-5816-4334-ae21-1edd4fe85590__v_fd6f3e06dd0220d1a696b2aa36494844,2026-12-03,2026-12-03 12:13:00 UTC,2026-12-03 06:13:00 CST,America/Chicago,BHN07,PRESCRIBED,Conecuh National Forest,31.0357,-86.6589,KMOB,https://spot.weather.gov/forecasts/2627281,https://api.weather.gov/products/26aaf886-5816-4334-ae21-1edd4fe85590,https://api.weather.gov/products/e8b259b3-4a22-498c-a357-10550098ee4a,Conecuh_National_Forest/20261203__spot_2627281.0__project_BHN07__i20261203T121300Z__fd6f3e06dd0220d1a696b2aa36494844.txt,"
+000
+FNUS74 KMOB 031213
+FWSMOB
+
+Spot Forecast for BHN07...USFS
+National Weather Service Mobile AL
+613 AM CST Thu Dec 3 2026
+
+Forecast is based on ignition time of 0700 CST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...A dry day today will see increasing coverage of rain 
+showers and thunderstorms tonight. Southeast surface and transport 
+winds are expected through the day, then transitions to southerly 
+tonight into Friday. Modest mixing heights will help to limit 
+dispersions to the fair category.
+
+Fog potential and other remarks...Patchy fog is possible this morning,
+then again tonight.
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). Patchy fog in 
+                    the morning. 
+Chance of pcpn......0 percent. 
+Max temperature.....Around 74. 
+Min humidity........76 percent. 
+Wind (20 ft)........Light winds becoming southeast around 5 mph in 
+                    the afternoon. 
+Mixing height.......2800 ft AGL. 
+Mixing height (m)...183-853 meters AGL. 
+Transport winds.....Southeast around 11 mph. 
+Transport winds m/s.Southeast around 5 meters/second. 
+Dispersion index....42. 
+LVORI...............8. 
+Stability class.....3. 
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (70-80 percent). Patchy fog 
+                    through the night. Slight chance of showers in 
+                    the evening. Chance of showers and slight 
+                    chance of thunderstorms overnight. 
+Chance of pcpn......30 percent. 
+Min temperature.....Around 65. 
+Max humidity........100 percent. 
+Wind (20 ft)........Light winds. Gusty and erratic winds expected 
+                    near thunderstorms overnight. 
+Mixing height.......400 ft AGL. 
+Mixing height (m)...122-152 meters AGL. 
+Transport winds.....Southeast around 10 mph. 
+Transport winds m/s.Southeast around 4 meters/second. 
+Dispersion index....6. 
+LVORI...............9. 
+Stability class.....6. 
+
+.FRIDAY...
+
+Sky/weather.........Mostly cloudy (70-80 percent). Patchy fog in 
+                    the morning. Showers likely and slight chance 
+                    of thunderstorms through the day. 
+Chance of pcpn......60 percent. 
+Max temperature.....Around 77. 
+Min humidity........85 percent. 
+Wind (20 ft)........South winds 5 to 6 mph. Gusty and erratic winds 
+                    expected near thunderstorms. 
+Mixing height.......2900 ft AGL. 
+Mixing height (m)...152-884 meters AGL. 
+Transport winds.....South around 13 mph. 
+Transport winds m/s.South around 6 meters/second. 
+Dispersion index....34. 
+LVORI...............8. 
+Stability class.....3. 
+
+$$
+Forecaster...16
+Requested by...Matt Delaney
+Type of request...PRESCRIBED
+.TAG 2627281.0/MOB
+.DELDT 12/03/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.delaney@usda.gov
+",,2627281.0
 https://api.weather.gov/products/d75e1645-3683-4963-b591-25662642406f__v_1ca7fe640ae8f21bd9c16f793de87a19,2026-12-03,2026-12-03 09:39:00 UTC,2026-12-03 04:39:00 EST,America/New_York,White Oak Campground RX,PRESCRIBED,Daniel Boone National Forest,36.9901,-84.2322,KJKL,https://spot.weather.gov/forecasts/2627128,https://api.weather.gov/products/d75e1645-3683-4963-b591-25662642406f,https://api.weather.gov/products/664544cb-ee7d-465e-bc68-7320f96f91a8,Daniel_Boone_National_Forest/20261203__spot_2627128.0__project_White_Oak_Campground_RX__i20261203T093900Z__1ca7fe640ae8f21bd9c16f793de87a19.txt,"
 000
 FNUS73 KJKL 030939
@@ -594,6 +853,165 @@ Type of request...PRESCRIBED
 .FormatterVersion 2.0.0
 .EMAIL xavier.singleton@usda.gov
 ",,2627149.0
+https://api.weather.gov/products/cc451c05-2f0a-4a5d-95cc-b47336e70f72__v_e44df532609d5532bc45e81238e07010,2026-12-02,2026-12-02 13:45:00 UTC,2026-12-02 07:45:00 CST,America/Chicago,RkC07,PRESCRIBED,Conecuh National Forest,31.0082,-86.8127,KMOB,https://spot.weather.gov/forecasts/2627196,https://api.weather.gov/products/cc451c05-2f0a-4a5d-95cc-b47336e70f72,https://api.weather.gov/products/abb8ad66-fa0a-40e6-bc42-b2d89e268cc6,Conecuh_National_Forest/20261202__spot_2627196.0__project_RkC07__i20261202T134500Z__e44df532609d5532bc45e81238e07010.txt,"
+000
+FNUS74 KMOB 021345
+FWSMOB
+
+Spot Forecast for RkC07...USFS
+National Weather Service Mobile AL
+745 AM CST Wed Dec 2 2026
+
+Forecast is based on ignition time of 0800 CST on December 02. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...Dry conditions are expected today and Thursday.
+Afternoon relative humidity values remain above critical levels.
+Transport winds will be mostly easterly today and southeasterly
+on Thursday. Dispersion index values will be generally fair both
+days.
+
+Fog potential and other remarks...Patchy fog is expected late
+each night.
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (15-25 percent). Patchy fog early in the 
+                    morning. 
+Chance of pcpn......0 percent. 
+Max temperature.....Around 68. 
+Min humidity........53 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2600 ft AGL. 
+Mixing height (m)...122-792 meters AGL. 
+Transport winds.....East around 8 mph. 
+Transport winds m/s.East around 4 meters/second. 
+Dispersion index....29. 
+LVORI...............7. 
+Stability class.....2. 
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (65-75 percent). Patchy fog 
+                    overnight. 
+Chance of pcpn......0 percent. 
+Min temperature.....Around 48. 
+Max humidity........100 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Mixing height (m)...122 meters AGL. 
+Transport winds.....East around 9 mph. 
+Transport winds m/s.East around 4 meters/second. 
+Dispersion index....4. 
+LVORI...............9. 
+Stability class.....6. 
+
+.THURSDAY...
+
+Sky/weather.........Cloudy (85-95 percent). Patchy fog in the 
+                    morning. 
+Chance of pcpn......10 percent. 
+Max temperature.....Around 71. 
+Min humidity........81 percent. 
+Wind (20 ft)........Light winds becoming southeast around 5 mph in 
+                    the afternoon. 
+Mixing height.......2700 ft AGL. 
+Mixing height (m)...122-823 meters AGL. 
+Transport winds.....Southeast around 11 mph. 
+Transport winds m/s.Southeast around 5 meters/second. 
+Dispersion index....30. 
+LVORI...............8. 
+Stability class.....3. 
+
+$$
+Forecaster...22
+Requested by...Matt Delaney
+Type of request...PRESCRIBED
+.TAG 2627196.0/MOB
+.DELDT 12/02/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.delaney@usda.gov
+",,2627196.0
+https://api.weather.gov/products/0f10384b-483a-474a-ab30-e1df337f0ed5__v_b2ead7d785084ce188133dc63077b48d,2026-12-02,2026-12-02 13:44:00 UTC,2026-12-02 07:44:00 CST,America/Chicago,RkC01,PRESCRIBED,Conecuh National Forest,31.0263,-86.7537,KMOB,https://spot.weather.gov/forecasts/2627193,https://api.weather.gov/products/0f10384b-483a-474a-ab30-e1df337f0ed5,https://api.weather.gov/products/4ec5fa40-819a-4b15-8a32-aaf9614ca1b7,Conecuh_National_Forest/20261202__spot_2627193.0__project_RkC01__i20261202T134400Z__b2ead7d785084ce188133dc63077b48d.txt,"
+000
+FNUS74 KMOB 021344
+FWSMOB
+
+Spot Forecast for RkC01...USFS
+National Weather Service Mobile AL
+744 AM CST Wed Dec 2 2026
+
+Forecast is based on ignition time of 0700 CST on December 02. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...Dry conditions are expected today and Thursday.
+Afternoon relative humidity values remain above critical levels.
+Transport winds will be mostly easterly today and southeasterly
+on Thursday. Dispersion index values will be generally fair both
+days.
+
+Fog potential and other remarks...Patchy fog is expected late
+each night.
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (15-25 percent). Patchy fog in the 
+                    morning. 
+Chance of pcpn......0 percent. 
+Max temperature.....Around 68. 
+Min humidity........55 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2600 ft AGL. 
+Mixing height (m)...91-792 meters AGL. 
+Transport winds.....East around 8 mph. 
+Transport winds m/s.East around 4 meters/second. 
+Dispersion index....30. 
+LVORI...............9. 
+Stability class.....2. 
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (65-75 percent). Patchy fog 
+                    overnight. 
+Chance of pcpn......0 percent. 
+Min temperature.....Around 48. 
+Max humidity........100 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Mixing height (m)...122 meters AGL. 
+Transport winds.....East around 8 mph. 
+Transport winds m/s.East around 4 meters/second. 
+Dispersion index....4. 
+LVORI...............9. 
+Stability class.....6. 
+
+.THURSDAY...
+
+Sky/weather.........Cloudy (85-95 percent). Patchy fog in the 
+                    morning. 
+Chance of pcpn......10 percent. 
+Max temperature.....Around 72. 
+Min humidity........81 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2800 ft AGL. 
+Mixing height (m)...122-853 meters AGL. 
+Transport winds.....Southeast around 11 mph. 
+Transport winds m/s.Southeast around 5 meters/second. 
+Dispersion index....31. 
+LVORI...............8. 
+Stability class.....3. 
+
+$$
+Forecaster...22
+Requested by...Matt Delaney
+Type of request...PRESCRIBED
+.TAG 2627193.0/MOB
+.DELDT 12/02/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.delaney@usda.gov
+",,2627193.0
 https://api.weather.gov/products/38cde5fd-504f-4d48-b06a-99897db5fccd__v_7db68d0eeb766e41d9023b09cb849188,2026-12-02,2026-12-02 12:40:00 UTC,2026-12-02 07:40:00 EST,America/New_York,SRS CPT 12 Rx,PRESCRIBED,Savannah River Site,33.2503,-81.7527,KCAE,https://spot.weather.gov/forecasts/2627191,https://api.weather.gov/products/38cde5fd-504f-4d48-b06a-99897db5fccd,https://api.weather.gov/products/5ada6225-11ac-4295-b2c7-c48a339f3783,Savannah_River_Site/20261202__spot_2627191.0__project_SRS_CPT_12_Rx__i20261202T124000Z__7db68d0eeb766e41d9023b09cb849188.txt,"
 000
 FNUS72 KCAE 021240

@@ -1,0 +1,79 @@
+
+000
+FNUS74 KMOB 021344
+FWSMOB
+
+Spot Forecast for RkC01...USFS
+National Weather Service Mobile AL
+744 AM CST Wed Dec 2 2026
+
+Forecast is based on ignition time of 0700 CST on December 02. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...Dry conditions are expected today and Thursday.
+Afternoon relative humidity values remain above critical levels.
+Transport winds will be mostly easterly today and southeasterly
+on Thursday. Dispersion index values will be generally fair both
+days.
+
+Fog potential and other remarks...Patchy fog is expected late
+each night.
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (15-25 percent). Patchy fog in the 
+                    morning. 
+Chance of pcpn......0 percent. 
+Max temperature.....Around 68. 
+Min humidity........55 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2600 ft AGL. 
+Mixing height (m)...91-792 meters AGL. 
+Transport winds.....East around 8 mph. 
+Transport winds m/s.East around 4 meters/second. 
+Dispersion index....30. 
+LVORI...............9. 
+Stability class.....2. 
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (65-75 percent). Patchy fog 
+                    overnight. 
+Chance of pcpn......0 percent. 
+Min temperature.....Around 48. 
+Max humidity........100 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Mixing height (m)...122 meters AGL. 
+Transport winds.....East around 8 mph. 
+Transport winds m/s.East around 4 meters/second. 
+Dispersion index....4. 
+LVORI...............9. 
+Stability class.....6. 
+
+.THURSDAY...
+
+Sky/weather.........Cloudy (85-95 percent). Patchy fog in the 
+                    morning. 
+Chance of pcpn......10 percent. 
+Max temperature.....Around 72. 
+Min humidity........81 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2800 ft AGL. 
+Mixing height (m)...122-853 meters AGL. 
+Transport winds.....Southeast around 11 mph. 
+Transport winds m/s.Southeast around 5 meters/second. 
+Dispersion index....31. 
+LVORI...............8. 
+Stability class.....3. 
+
+$$
+Forecaster...22
+Requested by...Matt Delaney
+Type of request...PRESCRIBED
+.TAG 2627193.0/MOB
+.DELDT 12/02/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.delaney@usda.gov
+

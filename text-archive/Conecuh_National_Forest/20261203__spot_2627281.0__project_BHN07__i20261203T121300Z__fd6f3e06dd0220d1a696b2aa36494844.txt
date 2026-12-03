@@ -1,0 +1,85 @@
+
+000
+FNUS74 KMOB 031213
+FWSMOB
+
+Spot Forecast for BHN07...USFS
+National Weather Service Mobile AL
+613 AM CST Thu Dec 3 2026
+
+Forecast is based on ignition time of 0700 CST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...A dry day today will see increasing coverage of rain 
+showers and thunderstorms tonight. Southeast surface and transport 
+winds are expected through the day, then transitions to southerly 
+tonight into Friday. Modest mixing heights will help to limit 
+dispersions to the fair category.
+
+Fog potential and other remarks...Patchy fog is possible this morning,
+then again tonight.
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). Patchy fog in 
+                    the morning. 
+Chance of pcpn......0 percent. 
+Max temperature.....Around 74. 
+Min humidity........76 percent. 
+Wind (20 ft)........Light winds becoming southeast around 5 mph in 
+                    the afternoon. 
+Mixing height.......2800 ft AGL. 
+Mixing height (m)...183-853 meters AGL. 
+Transport winds.....Southeast around 11 mph. 
+Transport winds m/s.Southeast around 5 meters/second. 
+Dispersion index....42. 
+LVORI...............8. 
+Stability class.....3. 
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (70-80 percent). Patchy fog 
+                    through the night. Slight chance of showers in 
+                    the evening. Chance of showers and slight 
+                    chance of thunderstorms overnight. 
+Chance of pcpn......30 percent. 
+Min temperature.....Around 65. 
+Max humidity........100 percent. 
+Wind (20 ft)........Light winds. Gusty and erratic winds expected 
+                    near thunderstorms overnight. 
+Mixing height.......400 ft AGL. 
+Mixing height (m)...122-152 meters AGL. 
+Transport winds.....Southeast around 10 mph. 
+Transport winds m/s.Southeast around 4 meters/second. 
+Dispersion index....6. 
+LVORI...............9. 
+Stability class.....6. 
+
+.FRIDAY...
+
+Sky/weather.........Mostly cloudy (70-80 percent). Patchy fog in 
+                    the morning. Showers likely and slight chance 
+                    of thunderstorms through the day. 
+Chance of pcpn......60 percent. 
+Max temperature.....Around 77. 
+Min humidity........85 percent. 
+Wind (20 ft)........South winds 5 to 6 mph. Gusty and erratic winds 
+                    expected near thunderstorms. 
+Mixing height.......2900 ft AGL. 
+Mixing height (m)...152-884 meters AGL. 
+Transport winds.....South around 13 mph. 
+Transport winds m/s.South around 6 meters/second. 
+Dispersion index....34. 
+LVORI...............8. 
+Stability class.....3. 
+
+$$
+Forecaster...16
+Requested by...Matt Delaney
+Type of request...PRESCRIBED
+.TAG 2627281.0/MOB
+.DELDT 12/03/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.delaney@usda.gov
+

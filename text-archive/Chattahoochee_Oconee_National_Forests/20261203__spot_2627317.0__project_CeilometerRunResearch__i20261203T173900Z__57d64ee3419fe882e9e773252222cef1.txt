@@ -1,0 +1,174 @@
+
+000
+FNUS72 KFFC 031739
+FWSFFC
+
+Spot Forecast for CeilometerRunResearch...USFS
+National Weather Service Peachtree City GA
+1239 PM EST Thu Dec 3 2026
+
+Forecast is based on ignition time of 1500 EST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+Increasing moisture will keep relative humidity values well above
+any critical thresholds for Scull Shoals. For the rest of this 
+afternoon, minimum RH values will generally range from near 65 
+percent to near 70 percent. Winds will be light and SE 3-5 mph.
+
+Widespread showers and thunderstorms will increase through the day 
+Friday. Rainfall totals from Friday into early Saturday will be
+about a tenth of an inch with locally higher amounts possible. RH
+values will remain elevated on Saturday under cloudy skies,though
+we'll see a break in the rain before the next system rolls through
+on Sunday afternoon. 
+
+Let us know if you have additional questions or concerns. 
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). 
+CWR.................0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 67. 
+Min humidity........65 percent. 
+Dewpoint............55. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2500 ft AGL. 
+Transport winds.....South around 6 mph shifting to the east around 
+                    5 mph late in the afternoon. 
+Smoke dispersal.....Poor (3500 knot-ft). 
+LVORI...............3. 
+ADI.................5 to 18. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......4.0 decreasing to 2.5 late in the afternoon. 
+
+TIME (EST)      3PM 4PM 5PM 
+Sky (%).........83  86  90  
+Weather cov.....            
+Weather type....            
+Tstm cov........            
+CWR.............0   0   0   
+Chc of thdr (%).0   0   0   
+Temp............66  66  64  
+Dewpoint........55  55  55  
+RH..............66  67  72  
+20 FT wind dir..SE  E   E   
+20 FT wind spd..2   1   1   
+20 FT wind gust.9   8   7   
+Mix hgt (kft)...2.5 2.2 0.9 
+Transp wind dir.S   S   E   
+Transp wind spd.6   6   5   
+LVORI...........3   3   3   
+ADI.............18  15  5   
+Vrate kt-ft/1K..12  10  4   
+Ventrate Cat....PR  PR  PR  
+Ceiling (kft)...4.0 2.5 2.5 
+
+.TONIGHT...
+
+Sky/weather.........Cloudy (85-95 percent). 
+CWR.................10 percent. 
+Chance of thunder...3 percent. 
+Min temperature.....Around 53. 
+Max humidity........100 percent. 
+Dewpoint............54. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Transport winds.....East 6 to 8 mph. 
+Smoke dispersal.....Poor (2300 knot-ft). 
+LVORI...............7. 
+ADI.................3 to 4. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......3.0 decreasing to 1.2. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........92  92  92  89  88  90  88  87  90  90  91  90  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+CWR.............0   0   0   0   0   0   0   0   0   0   0   10  
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............61  58  56  55  55  54  55  55  55  56  56  56  
+Dewpoint........55  55  55  55  55  54  55  55  55  55  55  55  
+RH..............80  91  96  98  98  100 99  100 100 96  97  98  
+20 FT wind dir..E   NE  NE  E   E   E   NE  E   NE  NE  NE  E   
+20 FT wind spd..1   1   1   1   1   1   1   1   1   1   1   1   
+20 FT wind gust.8   9   9   9   9   9   8   8   7   7   7   7   
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.E   E   E   E   E   E   E   E   E   E   E   E   
+Transp wind spd.6   7   7   8   8   8   7   8   8   8   7   7   
+LVORI...........4   6   8   9   9   9   9   9   9   8   8   9   
+ADI.............3   3   3   3   4   4   3   3   4   4   3   3   
+Vrate kt-ft/1K..2   3   3   3   3   3   3   3   3   3   3   3   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 2.5 1.5 1.2 
+
+.FRIDAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). Slight chance of 
+                    thunderstorms in the morning. Chance of rain 
+                    showers through the day. Chance of 
+                    thunderstorms in the afternoon. 
+CWR.................10 percent increasing to 20 percent early in 
+                    the morning, then increasing to 30 percent 
+                    early in the morning increasing to 40 percent 
+                    late in the morning decreasing to 30 percent 
+                    increasing to 40 percent late in the afternoon 
+                    increasing to 50 percent. 
+Chance of thunder...30 percent. 
+Max temperature.....Around 70. 
+Min humidity........96 percent. 
+Dewpoint............57 increasing to 67. 
+Wind (20 ft)........Light winds. Gusty and erratic winds expected 
+                    near thunderstorms in the late morning and 
+                    afternoon. 
+Mixing height.......1500 ft AGL. 
+Transport winds.....Southeast 6 to 10 mph shifting to the south 7 
+                    to 12 mph late in the morning. 
+Smoke dispersal.....Poor (2500 knot-ft). 
+LVORI...............7. 
+ADI.................5 to 19. 
+Pcpn amount.........0.11 inches. 
+CEILING (KFT).......0.9 decreasing to 0.7 early in the morning, 
+                    then decreasing to 0.5 early in the morning 
+                    decreasing to 0.4 late in the morning 
+                    increasing to 0.6 decreasing to 0.5 late in the 
+                    morning decreasing to 0.4 increasing to 0.6 
+                    early in the afternoon decreasing to 0.5 
+                    increasing to 0.6 late in the afternoon 
+                    decreasing to 0.5. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........90  90  90  89  89  89  89  89  87  84  83  81  
+Weather cov.....    SCH CHC CHC CHC CHC CHC CHC CHC CHC CHC CHC 
+Weather type....    RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                SCH SCH SCH SCH SCH SCH CHC CHC 
+CWR.............10  20  30  40  40  40  30  30  40  40  40  50  
+Chc of thdr (%).0   10  10  10  20  20  20  20  20  20  30  30  
+Temp............57  57  57  59  61  63  65  67  68  69  69  69  
+Dewpoint........56  57  57  59  61  63  65  66  67  68  68  68  
+RH..............98  99  100 100 100 100 100 97  96  97  96  96  
+20 FT wind dir..E   E   E   E   E   SE  SE  SE  SE  SE  SE  S   
+20 FT wind spd..1   1   1   2   2   3   3   3   3   2   2   2   
+20 FT wind gust.8   9   9   10  12  12  13  13  14  14  12  10  
+Mix hgt (kft)...0.4 0.5 0.6 0.8 0.9 1.1 1.3 1.5 1.5 1.5 1.5 1.0 
+Transp wind dir.E   E   E   SE  SE  S   S   S   S   S   S   S   
+Transp wind spd.7   6   6   9   10  12  9   9   10  9   9   7   
+LVORI...........9   9   9   8   8   5   5   5   5   5   5   6   
+ADI.............6   5   5   7   9   16  15  16  19  18  17  10  
+Vrate kt-ft/1K..3   3   3   6   8   11  11  13  13  12  12  6   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...0.9 0.7 0.5 0.4 0.6 0.5 0.5 0.4 0.6 0.5 0.6 0.5 
+
+$$
+Forecaster...Vaughn
+Requested by...Benjamin Thigpen
+Type of request...PRESCRIBED
+.TAG 2627317.0/FFC
+.DELDT 12/03/26
+.FormatterVersion 2.0.0
+.EMAIL benjamin24thigpen@gmail.com
+
