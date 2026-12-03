@@ -1,4 +1,88 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/6db8df8e-9caf-4175-86ec-c027b04683f0__v_392dd0b2d87c91a57c05a41aaf391712,2026-12-03,2026-12-03 12:23:00 UTC,2026-12-03 07:23:00 EST,America/New_York,Quick Place RX,PRESCRIBED,Uwharrie National Forest,35.6051,-79.9451,KRAH,https://spot.weather.gov/forecasts/2627282,https://api.weather.gov/products/6db8df8e-9caf-4175-86ec-c027b04683f0,https://api.weather.gov/products/80b245dc-5d18-4aef-81f5-5f9c1ec88274,Uwharrie_National_Forest/20261203__spot_2627282.0__project_Quick_Place_RX__i20261203T122300Z__392dd0b2d87c91a57c05a41aaf391712.txt,"
+000
+FNUS72 KRAH 031223
+FWSRAH
+
+Spot Forecast for Quick Place RX...USFS
+National Weather Service Raleigh NC
+723 AM EST Thu Dec 3 2026
+
+Forecast is based on ignition time of 1000 EST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+Please contact this NWS office if you have questions or
+concerns with this forecast.
+
+.DISCUSSION...
+High pressure will be situated along the eastern part of NC today.
+Transport winds will range from 5 to 10 mph out of the southwest, 
+with mixing heights around ~1800 to 2200 ft AGL. Relative humidity
+will dip into the lower 40s this afternoon, with excellent RH 
+recovery tonight. The inversion should lift between 10 and 11
+am this morning.
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly sunny (45-55 percent) then becoming 
+                    mostly cloudy (80-90 percent). 
+Chance of pcpn......0 percent. 
+Max temperature.....Around 67. 
+Min humidity........43 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2100 ft AGL. 
+Transport winds.....Southwest 7 to 10 mph. 
+
+TIME (EST)      10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........38  34  39  53  64  82  87  79  
+Weather cov.....                                
+Weather type....                                
+Tstm cov........                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   
+Temp............48  54  59  62  64  65  65  61  
+RH..............74  61  53  48  43  43  45  49  
+20 FT wind dir..W   SW  SW  SW  SW  SW  W   W   
+20 FT wind spd..1   2   3   3   3   2   2   2   
+20 FT wind gust.5   7   9   10  9   8   7   5   
+Mix hgt (kft)...0.5 1.1 1.6 2.1 2.1 1.9 1.0 0.5 
+Transp wind dir.SW  SW  SW  SW  SW  SW  SW  S   
+Transp wind spd.5   7   8   8   7   6   5   6   
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (80-90 percent). 
+Chance of pcpn......0 percent. 
+Min temperature.....Around 43. 
+Max humidity........100 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 5 to 7 mph. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........86  80  91  79  79  75  87  92  83  88  80  80  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............58  55  54  53  52  51  50  49  48  47  46  46  
+RH..............57  61  66  71  74  77  83  83  89  93  100 100 
+20 FT wind dir..NW  N   N   N   N   N   N   N   N   N   N   N   
+20 FT wind spd..1   0   0   0   0   0   0   0   0   0   0   0   
+20 FT wind gust.3   1               5   5   5   5   5   5       
+Mix hgt (kft)...0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.S   S   S   S   S   S   SW  SW  SW  SW  S   S   
+Transp wind spd.6   5   6   7   6   7   6   6   6   5   5   5   
+
+$$
+Forecaster...KREN
+Requested by...Bart Cagle
+Type of request...PRESCRIBED
+.TAG 2627282.0/RAH
+.DELDT 12/03/26
+.FormatterVersion 2.0.0
+.EMAIL jeffery.greene@usda.gov,andrew.cagle@usda.gov
+",,2627282.0
 https://api.weather.gov/products/d75e1645-3683-4963-b591-25662642406f__v_1ca7fe640ae8f21bd9c16f793de87a19,2026-12-03,2026-12-03 09:39:00 UTC,2026-12-03 04:39:00 EST,America/New_York,White Oak Campground RX,PRESCRIBED,Daniel Boone National Forest,36.9901,-84.2322,KJKL,https://spot.weather.gov/forecasts/2627128,https://api.weather.gov/products/d75e1645-3683-4963-b591-25662642406f,https://api.weather.gov/products/664544cb-ee7d-465e-bc68-7320f96f91a8,Daniel_Boone_National_Forest/20261203__spot_2627128.0__project_White_Oak_Campground_RX__i20261203T093900Z__1ca7fe640ae8f21bd9c16f793de87a19.txt,"
 000
 FNUS73 KJKL 030939
