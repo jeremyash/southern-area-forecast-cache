@@ -1,4 +1,338 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/d75e1645-3683-4963-b591-25662642406f__v_1ca7fe640ae8f21bd9c16f793de87a19,2026-12-03,2026-12-03 09:39:00 UTC,2026-12-03 04:39:00 EST,America/New_York,White Oak Campground RX,PRESCRIBED,Daniel Boone National Forest,36.9901,-84.2322,KJKL,https://spot.weather.gov/forecasts/2627128,https://api.weather.gov/products/d75e1645-3683-4963-b591-25662642406f,https://api.weather.gov/products/664544cb-ee7d-465e-bc68-7320f96f91a8,Daniel_Boone_National_Forest/20261203__spot_2627128.0__project_White_Oak_Campground_RX__i20261203T093900Z__1ca7fe640ae8f21bd9c16f793de87a19.txt,"
+000
+FNUS73 KJKL 030939
+FWSJKL
+
+Spot Forecast for White Oak Campground RX...USFS
+National Weather Service Jackson KY
+439 AM EST Thu Dec 3 2026
+
+Forecast is based on ignition time of 0600 EST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+Please contact our office if you have questions
+or concerns with this forecast.
+
+.DISCUSSION...Dry weather will continue through this evening,
+though there will be passing high clouds at times. Mixing heights
+will also be fairly low today, even at peak heating, and that 
+will keep dispersion/ventilation rather marginal. A low pressure 
+system crossing the Midwest will then bring an influx of moister 
+air to our region late tonight and Friday, resulting in our next 
+round of widespread soaking rainfall. Probabilities for at least 
+0.5"" of rainfall are in the 70 to 80% range. 
+
+
+.TODAY...
+
+Sky/weather.........Partly sunny (55-65 percent). Patchy fog early 
+                    in the morning. 
+Chance of pcpn......0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 66. 
+Min humidity........38 percent. 
+Dewpoint............37 increasing to 42 in the late morning and 
+                    afternoon. 
+Max apparent temp...66. 
+Wind (20 ft)........Light winds becoming south 3 to 5 mph with gusts 
+up to 13 mph around midday. 
+Ridgetop wind.......South 3 to 6 mph. 
+Mixing height.......2000 ft AGL. 
+Transport winds.....South 6 to 10 mph. 
+Vent Rate...........Poor (1000 knot-ft) increasing to poor (14900 
+                    knot-ft) in the afternoon. 
+LVORI...............4. 
+ADI.................5 to 21. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........70  64  54  50  51  52  56  58  66  62  53  64  
+Weather cov.....PTY PTY                                         
+Weather type....FOG FOG                                         
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............40  39  40  45  51  56  61  64  65  66  65  60  
+Dewpoint........37  37  37  40  42  42  42  42  41  41  41  42  
+RH..............89  92  89  82  71  59  49  45  41  40  41  51  
+Aparnt tmp (F)..40  39  40  45  51  56  61  64  65  66  65  60  
+20 FT wind dir..SE  SE  SE  S   S   S   S   S   S   S   SE  SE  
+20 FT wind spd..2   2   2   2   3   5   5   5   5   5   3   5   
+20 FT wind gust.3   3   3   6   9   13  12  10  10  9   8   7   
+Ridge wind dir..SE  SE  SE  S   S   S   S   S   S   S   SE  SE  
+Ridge wind spd..3   3   3   3   5   6   6   6   6   6   5   6   
+Mix hgt (kft)...0.2 0.2 0.2 0.5 0.8 1.3 1.4 1.9 2.0 2.0 1.0 0.6 
+Transp wind dir.S   S   S   S   SW  SW  SW  SW  S   S   S   S   
+Transp wind spd.6   6   7   8   9   10  9   9   8   8   7   7   
+LVORI...........5   6   6   4   3   2   2   2   2   2   2   2   
+ADI.............6   6   5   8   8   15  15  21  20  20  8   5   
+Vrate kt-ft/1K..1   1   1   3   7   11  11  15  14  14  6   3   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+.TONIGHT...
+
+Sky/weather.........Increasing clouds (70-80 percent). Showers 
+becoming likely overnight
+Chance of pcpn......70 percent. 
+Chance of thunder...10 percent. 
+Min temperature.....Around 46. 
+Max humidity........100 percent. 
+Dewpoint............43 increasing to 48 overnight. 
+Min apparent temp...45. 
+Wind (20 ft)........South winds 2 to 5 mph becoming southeast around 
+5 to 7 mph with gusts up to 13 mph late. 
+Ridgetop wind.......Southeast 3 to 7 mph. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 8 to 12 mph. 
+Vent Rate...........Poor (2900 knot-ft). 
+LVORI...............6. 
+ADI.................4 to 7. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........53  69  76  78  80  84  83  79  88  96  94  95  
+Weather cov.....                        SCH CHC LKY LKY LKY LKY 
+Weather type....                        RW  RW  RW  RW  RW  RW  
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   10  20  40  60  60  60  70  
+Chc of thdr (%).0   0   0   0   0   0   0   10  10  10  10  10  
+Temp............55  50  49  47  47  46  47  46  47  47  47  48  
+Dewpoint........43  42  41  41  41  44  44  45  46  46  47  48  
+RH..............64  74  74  79  79  93  89  96  96  96  100 100 
+Aparnt tmp (F)..55  49  48  47  47  46  47  46  46  46  45  45  
+20 FT wind dir..SE  S   SE  S   S   S   SE  SE  S   SE  SE  SE  
+20 FT wind spd..5   3   3   2   2   2   2   2   3   3   5   6   
+20 FT wind gust.6   6   7   7   6   6   6   7   8   9   10  13   
+Ridge wind dir..SE  S   SE  S   S   S   SE  SE  S   SE  SE  SE  
+Ridge wind spd..6   5   5   3   3   3   3   3   5   5   6   7   
+Mix hgt (kft)...0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.5 0.4 0.4 0.5 0.5 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.8   9   10  12  10  10  8   8   8   8   9   10  
+LVORI...........3   3   3   4   4   6   6   8   8   8   8   8   
+ADI.............5   4   5   5   5   5   4   4   4   4   6   7   
+Vrate kt-ft/1K..3   3   4   4   4   4   3   3   3   3   4   4   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+.FRIDAY...
+
+Sky/weather.........Mostly cloudy (75-85 percent). Rain showers and 
+                    slight chance of thunderstorms. 
+Chance of pcpn......90 percent. 
+Chance of thunder...20 percent. 
+Max temperature.....Around 67. 
+Min humidity........79 percent. 
+Dewpoint............50 increasing to 61. 
+Max apparent temp...67. 
+Wind (20 ft)........South winds 7 to 13 mph. Gusts up to 30 mph. 
+Ridgetop wind.......South 8 to 14 mph. 
+Mixing height.......1900 ft AGL. 
+Transport winds.....South 13 to 21 mph. 
+Vent Rate...........Poor (5300 knot-ft) increasing to marginal (33400 
+knot-ft) in the afternoon, then decreasing to poor 
+(15300 knot-ft) late. 
+LVORI...............4. 
+ADI.................14 to 38. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........86  80  93  91  91  94  93  93  88  68  85  77  
+Weather cov.....LKY LKY LKY DEF DEF DEF DEF LKY LKY LKY LKY LKY 
+Weather type....RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                SCH SCH SCH SCH SCH SCH SCH SCH 
+Chc of pcpn (%).70  60  70  80  80  90  90  70  60  60  60  60  
+Chc of thdr (%).10  10  10  10  20  20  20  20  20  20  20  20  
+Temp............50  50  50  51  53  58  60  62  64  65  66  67  
+Dewpoint........50  50  50  51  53  57  60  61  62  61  61  61  
+RH..............100 100 100 100 100 96  100 97  93  87  84  81  
+Aparnt tmp (F)..47  47  46  51  53  58  60  62  64  65  66  67  
+20 FT wind dir..SE  SE  S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..7   8   9   10  12  12  10  13  13  12  10  9   
+20 FT wind gust.14  17  20  24  28  29  28  30  30  30  29  25  
+Ridge wind dir..SE  SE  S   S   S   S   S   S   S   S   S   S   
+Ridge wind spd..8   9   10  12  13  13  12  14  14  13  12  10  
+Mix hgt (kft)...0.5 0.5 0.6 0.8 1.4 1.5 1.7 1.9 1.9 1.6 1.9 1.1 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.13  13  16  18  18  20  21  18  21  18  18  16  
+LVORI...........5   5   5   5   4   4   4   4   4   4   4   3   
+ADI.............14  14  18  20  28  32  36  34  38  32  34  22  
+Vrate kt-ft/1K..5   6   8   12  22  25  30  30  33  26  30  15  
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+$$
+Forecaster...GEERTSON
+Requested by...Cory Blankenship
+Type of request...PRESCRIBED
+.TAG 2627128.0/JKL
+.DELDT 12/0326
+.FormatterVersion 2.0.0
+.EMAIL mitchell.scates@usda.gov,Joel.basch@usda.gov,cory.blankenship@usda.gov
+",,2627128.0
+https://api.weather.gov/products/593dfa4f-3378-4ef1-8806-420ab88ce21f__v_cea3a9eb31af85ad3473f90587d43965,2026-12-03,2026-12-03 09:21:00 UTC,2026-12-03 04:21:00 EST,America/New_York,Pond Ridge RX,PRESCRIBED,Daniel Boone National Forest,36.7582,-84.4043,KJKL,https://spot.weather.gov/forecasts/2627149,https://api.weather.gov/products/593dfa4f-3378-4ef1-8806-420ab88ce21f,https://api.weather.gov/products/bd0eb46f-0991-4fca-b072-f7dcbee2de70,Daniel_Boone_National_Forest/20261203__spot_2627149.0__project_Pond_Ridge_RX__i20261203T092100Z__cea3a9eb31af85ad3473f90587d43965.txt,"
+000
+FNUS73 KJKL 030921
+FWSJKL
+
+Spot Forecast for Pond Ridge RX...USFS
+National Weather Service Jackson KY
+421 AM EST Thu Dec 3 2026
+
+Forecast is based on ignition time of 0600 EST on December 03. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+Please contact our office if you have questions
+or concerns with this forecast.
+
+.DISCUSSION...Dry weather will continue through this evening,
+though there will be passing high clouds at times. Mixing heights
+will also be fairly low today, even at peak heating, and that 
+will keep dispersion/ventilation rather marginal. A low pressure 
+system crossing the Midwest will then bring an influx of moister 
+air to our region late tonight and Friday, resulting in our next 
+round of widespread soaking rainfall. Probabilities for at least 
+0.5"" of rainfall are in the 70 to 80% range. 
+
+.TODAY...
+
+Sky/weather.........Partly sunny (55-65 percent). 
+Chance of pcpn......0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 66. 
+Min humidity........36 percent. 
+Dewpoint............Near 40. 
+Max apparent temp...66. 
+Wind (20 ft)........Light south winds increasing to 3 to 5 mph with
+gusts up to 13 mph around midday. 
+Ridgetop wind.......South 3 to 6 mph. 
+Mixing height.......2100 ft AGL. 
+Transport winds.....South 6 to 10 mph. 
+Vent Rate...........Poor (1300 knot-ft) increasing to poor (16600)
+ knot-ft) in the afternoon, then decreasing to 
+poor (3300 knot-ft) late. 
+LVORI...............5. 
+ADI.................4 to 23. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........73  69  61  58  43  50  59  61  70  62  60  54  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............39  38  39  45  51  57  61  65  66  66  64  59  
+Dewpoint........38  38  38  40  41  41  41  40  40  40  40  42  
+RH..............96  100 96  82  68  55  48  40  38  38  41  53  
+Aparnt tmp (F)..39  38  37  44  51  57  61  65  66  66  64  59  
+20 FT wind dir..S   SE  S   S   S   S   SW  S   S   S   S   S   
+20 FT wind spd..2   2   3   3   3   5   5   5   5   5   3   3   
+20 FT wind gust.3   3   5   9   13  13  12  12  10  10  10  8   
+Ridge wind dir..S   SE  S   S   S   S   SW  S   S   S   S   S   
+Ridge wind spd..3   3   5   5   5   6   6   6   6   6   5   5   
+Mix hgt (kft)...0.2 0.2 0.2 0.5 0.8 1.3 1.5 1.9 2.1 2.1 1.1 0.7 
+Transp wind dir.S   S   S   S   SW  SW  SW  S   S   S   S   S   
+Transp wind spd.7   7   8   8   10  10  10  9   8   9   8   6   
+LVORI...........6   8   6   4   3   2   2   2   2   2   2   2   
+ADI.............7   7   8   8   12  17  20  22  20  23  12  4   
+Vrate kt-ft/1K..1   1   2   3   8   12  14  16  14  17  8   3   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+.TONIGHT...
+
+Sky/weather.........Partly cloudy (45-55 percent) then becoming 
+                    mostly cloudy (80-90 percent). Rain showers
+becoming likely overnight. 
+Chance of pcpn......70 percent. 
+Chance of thunder...10 percent. 
+Min temperature.....Around 46. 
+Max humidity........100 percent. 
+Dewpoint............43 increasing to 48. 
+Min apparent temp...45. 
+Wind (20 ft)........South winds 2 to 3 mph becoming south southeast 
+3 to 6 mph late. 
+Ridgetop wind.......South 3 to 7 mph. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 8 to 12 mph. 
+Vent Rate...........Poor (3000 knot-ft). 
+LVORI...............6. 
+ADI.................4 to 8. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........50  72  73  74  84  85  77  85  88  96  94  92  
+Weather cov.....                    SCH CHC CHC LKY LKY LKY LKY 
+Weather type....                    RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   10  20  30  50  60  70  70  70  
+Chc of thdr (%).0   0   0   0   0   0   0   10  10  10  10  10  
+Temp............53  48  48  46  46  46  46  46  46  47  47  48  
+Dewpoint........43  42  42  43  44  44  45  45  46  47  47  48  
+RH..............69  80  80  89  93  93  96  96  100 100 100 100 
+Aparnt tmp (F)..53  47  47  45  46  46  46  46  45  45  45  45  
+20 FT wind dir..S   S   S   S   S   S   SE  S   SE  S   E   SE  
+20 FT wind spd..3   3   3   3   2   2   2   2   3   5   5   6   
+20 FT wind gust.6   6   6   6   6   6   6   6   7   10  12  13  
+Ridge wind dir..S   S   S   S   S   S   SE  S   SE  S   E   SE  
+Ridge wind spd..5   5   5   5   3   3   3   3   5   6   6   7   
+Mix hgt (kft)...0.4 0.4 0.4 0.5 0.5 0.4 0.5 0.5 0.5 0.5 0.5 0.5 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.8   8   9   9   9   9   9   9   9   10  12  12  
+LVORI...........3   5   4   6   6   6   7   7   9   8   8   8   
+ADI.............4   4   4   4   4   4   4   4   4   7   8   8   
+Vrate kt-ft/1K..3   3   4   4   4   4   4   4   4   4   5   5   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+
+.FRIDAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). Rain showers and 
+                    slight chance of thunderstorms. 
+Chance of pcpn......80 percent. 
+Chance of thunder...20 percent. 
+Max temperature.....Around 67. 
+Min humidity........79 percent. 
+Dewpoint............50 increasing to 61. 
+Max apparent temp...67. 
+Wind (20 ft)........South winds 7 to 15 mph. Gusts up to 36 mph. 
+Ridgetop wind.......South 8 to 15 mph. 
+Mixing height.......2100 ft AGL. 
+Transport winds.....South 12 to 17 mph increasing to 17 to 22 mph 
+                    during the midday and afternoon. 
+Vent Rate...........Poor (5100 knot-ft) increasing to fair (40600 
+    knot-ft) in the afternoon, decreasing to poor 
+(23100 knot-ft) late. 
+LVORI...............4. 
+ADI.................13 to 44. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........90  87  96  93  92  92  91  93  90  75  90  76  
+Weather cov.....LKY LKY LKY DEF DEF DEF DEF LKY LKY LKY CHC LKY 
+Weather type....RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                SCH SCH SCH SCH SCH SCH SCH SCH 
+Chc of pcpn (%).70  60  70  80  80  80  80  70  60  60  50  60  
+Chc of thdr (%).10  10  10  10  20  20  20  20  20  20  20  20  
+Temp............50  50  50  51  55  58  61  61  62  63  65  67  
+Dewpoint........50  50  50  51  55  58  60  60  61  61  61  61  
+RH..............100 100 100 100 100 100 97  97  97  93  87  81  
+Aparnt tmp (F)..47  47  46  51  55  58  61  61  62  63  65  67  
+20 FT wind dir..SE  SE  SE  S   S   S   S   S   S   S   S   S   
+20 FT wind spd..7   8   10  10  10  13  14  14  15  14  14  13  
+20 FT wind gust.14  23  26  25  25  32  32  33  36  33  33  29  
+Ridge wind dir..SE  SE  SE  S   S   S   S   S   S   S   S   S   
+Ridge wind spd..8   9   12  12  12  14  14  14  15  14  14  14  
+Mix hgt (kft)...0.5 0.5 0.7 1.2 1.3 1.7 1.8 2.1 1.9 2.0 2.1 1.5 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.12  12  16  17  17  20  20  21  20  21  22  17  
+LVORI...........5   5   5   5   4   4   4   4   4   4   4   3   
+ADI.............13  13  18  25  26  34  35  41  37  40  44  29  
+Vrate kt-ft/1K..5   5   10  18  20  28  30  38  33  36  41  23  
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  FR  PR  
+
+$$
+Forecaster...GEERTSON
+Requested by...Xavier Singleton
+Type of request...PRESCRIBED
+.TAG 2627149.0/JKL
+.DELDT 12/03/26
+.FormatterVersion 2.0.0
+.EMAIL xavier.singleton@usda.gov
+",,2627149.0
 https://api.weather.gov/products/38cde5fd-504f-4d48-b06a-99897db5fccd__v_7db68d0eeb766e41d9023b09cb849188,2026-12-02,2026-12-02 12:40:00 UTC,2026-12-02 07:40:00 EST,America/New_York,SRS CPT 12 Rx,PRESCRIBED,Savannah River Site,33.2503,-81.7527,KCAE,https://spot.weather.gov/forecasts/2627191,https://api.weather.gov/products/38cde5fd-504f-4d48-b06a-99897db5fccd,https://api.weather.gov/products/5ada6225-11ac-4295-b2c7-c48a339f3783,Savannah_River_Site/20261202__spot_2627191.0__project_SRS_CPT_12_Rx__i20261202T124000Z__7db68d0eeb766e41d9023b09cb849188.txt,"
 000
 FNUS72 KCAE 021240
