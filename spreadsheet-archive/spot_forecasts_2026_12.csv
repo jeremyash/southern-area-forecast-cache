@@ -1,4 +1,180 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/eb59086d-cc0a-4970-9ae8-9399e8812bdc__v_777b9f6377a86e2e28dbec6a2621b965,2026-12-04,2026-12-04 18:21:00 UTC,2026-12-04 13:21:00 EST,America/New_York,CeilometerRunResearch,PRESCRIBED,Chattahoochee-Oconee National Forests,33.7269,-83.3009,KFFC,https://spot.weather.gov/forecasts/2627317,https://api.weather.gov/products/eb59086d-cc0a-4970-9ae8-9399e8812bdc,https://api.weather.gov/products/8ab44798-d283-4c64-b34b-ffd756022491,Chattahoochee_Oconee_National_Forests/20261204__spot_2627317.1__project_CeilometerRunResearch__i20261204T182100Z__777b9f6377a86e2e28dbec6a2621b965.txt,"
+000
+FNUS72 KFFC 041821
+FWSFFC
+
+Spot Forecast for CeilometerRunResearch...USFS
+National Weather Service Peachtree City GA
+121 PM EST Fri Dec 4 2026
+
+Forecast is based on ignition time of 1331 EST on December 04. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+A line of showers and thunderstorms is approaching the site and is 
+expected to arrive within the next hour, continuing through much of 
+the afternoon. Overcast skies with low cloud ceilings of 800-1200 ft 
+are expected in the afternoon, gradually lowering after sunset. RH 
+values will remain between 95-100%, and fog is expected during the 
+overnight and early morning hours. Rain chances will drop to 30 
+percent after midnight and should come to an end by early Saturday 
+morning. Overcast low cloud will become broken during the early 
+morning over the site and scattering out by 9-10 AM. 
+
+.REST OF TODAY...
+
+Sky/weather.........Cloudy (85-95 percent). Showers likely and 
+                    slight chance of thunderstorms. 
+CWR.................60 percent increasing to 70 percent early in 
+                    the afternoon, then decreasing to 60 percent 
+                    late in the afternoon increasing to 70 percent 
+                    late in the afternoon decreasing to 60 percent. 
+Chance of thunder...24 percent. 
+Max temperature.....Around 72. 
+Min humidity........90 percent. 
+Dewpoint............67. 
+Wind (20 ft)........South winds around 5 mph early in the afternoon 
+                    becoming light. Gusty and erratic winds 
+                    expected near thunderstorms. 
+Mixing height.......1500 ft AGL. 
+Transport winds.....South 7 to 13 mph. 
+Smoke dispersal.....Poor (4600 knot-ft) early in the morning 
+                    increasing to fair (14600 knot-ft) in the 
+                    afternoon. 
+LVORI...............5. 
+ADI.................5 to 22. 
+Pcpn amount.........0.01 inches. 
+CEILING (KFT).......0.9 increasing to 1.0 late in the afternoon. 
+
+TIME (EST)      1PM 2PM 3PM 4PM 5PM 
+Sky (%).........93  89  87  86  89  
+Weather cov.....LKY LKY LKY LKY LKY 
+Weather type....RW  RW  RW  RW  RW  
+Tstm cov........SCH SCH SCH SCH SCH 
+CWR.............60  70  60  70  60  
+Chc of thdr (%).20  20  20  20  20  
+Temp............69  70  71  72  71  
+Dewpoint........67  68  68  68  68  
+RH..............93  91  91  90  92  
+20 FT wind dir..S   S   S   S   SE  
+20 FT wind spd..5   3   3   2   1   
+20 FT wind gust.15  15  15  13  12  
+Mix hgt (kft)...1.3 1.5 1.4 1.2 0.8 
+Transp wind dir.S   S   S   S   S   
+Transp wind spd.13  12  13  7   7   
+LVORI...........5   4   4   5   6   
+ADI.............19  18  22  11  5   
+Vrate kt-ft/1K..15  15  15  7   5   
+Ventrate Cat....PR  PR  PR  PR  PR  
+Ceiling (kft)...0.9 0.9 1.2 1.0 1.2 
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (75-85 percent). Showers likely 
+                    and chance of thunderstorms in the evening, 
+                    then chance of showers and slight chance of 
+                    thunderstorms overnight. 
+CWR.................60 percent decreasing to 40 percent early in 
+                    the evening, then increasing to 50 percent 
+                    early in the evening decreasing to 30 percent 
+                    overnight decreasing to 20 percent decreasing 
+                    to 10 percent early in the morning. 
+Chance of thunder...25 percent. 
+Min temperature.....Around 64. 
+Max humidity........100 percent. 
+Dewpoint............66. 
+Wind (20 ft)........Light winds. Gusty and erratic winds expected 
+                    near thunderstorms early in the evening. Gusty 
+                    and erratic winds expected near thunderstorms 
+                    late in the evening. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 6 to 10 mph. 
+Smoke dispersal.....Poor (2400 knot-ft). 
+LVORI...............9. 
+ADI.................2 to 4. 
+Pcpn amount.........0.11 inches. 
+CEILING (KFT).......1.0 decreasing to 0.6. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........83  78  77  76  79  83  83  78  74  75  77  75  
+Weather cov.....LKY CHC CHC CHC CHC CHC CHC CHC SCH SCH SCH     
+Weather type....RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW      
+Tstm cov........SCH CHC CHC CHC SCH SCH SCH                     
+CWR.............60  40  50  50  50  50  50  30  20  20  20  10  
+Chc of thdr (%).20  30  30  30  20  20  20  10  10  10  10  10  
+Temp............69  68  66  66  66  66  67  67  66  66  65  65  
+Dewpoint........68  67  66  66  66  66  66  66  66  65  65  65  
+RH..............97  96  100 100 100 100 99  99  100 99  100 100 
+20 FT wind dir..SE  SE  SE  S   S   S   S   S   S   SW  SW  SW  
+20 FT wind spd..1   1   1   1   1   1   1   1   1   1   1   1   
+20 FT wind gust.9   8   7   8   7   7   8   8   8   9   9   9   
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.5 0.6 0.5 0.5 
+Transp wind dir.S   S   S   S   S   S   S   SW  SW  SW  SW  SW  
+Transp wind spd.6   6   7   7   7   8   8   8   9   10  8   8   
+LVORI...........8   8   9   9   9   9   9   9   9   9   9   9   
+ADI.............2   3   3   3   3   4   3   4   4   4   4   4   
+Vrate kt-ft/1K..3   2   3   3   3   3   3   4   4   5   4   4   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...1.2 1.2 1.2 1.2 1.2 1.0 0.8 0.7 0.6 0.6 0.6 0.6 
+
+.SATURDAY...
+
+Sky/weather.........Mostly cloudy (65-75 percent) then becoming 
+                    mostly sunny (30-40 percent). 
+CWR.................10 percent. 
+Chance of thunder...6 percent. 
+Max temperature.....Around 77. 
+Min humidity........75 percent. 
+Dewpoint............66 increasing to 69 in the late morning and 
+                    afternoon. 
+Wind (20 ft)........Light winds becoming west around 5 mph late in 
+                    the morning, then becoming light late in the 
+                    afternoon. 
+Mixing height.......2800 ft AGL. 
+Transport winds.....West 7 to 13 mph shifting to the northwest 
+                    around 7 mph late in the afternoon. 
+Smoke dispersal.....Poor (3500 knot-ft) early in the morning 
+                    increasing to fair (27400 knot-ft) in the 
+                    afternoon. 
+LVORI...............6. 
+ADI.................6 to 39. 
+Pcpn amount.........0.01 inches. 
+CEILING (KFT).......0.6 increasing to 5.0. 
+
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........84  61  60  47  48  47  41  40  21  26  34  34  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+CWR.............10  10  0   0   0   0   0   0   0   10  0   0   
+Chc of thdr (%).10  10  0   0   0   0   0   0   0   0   0   0   
+Temp............65  65  66  68  70  71  74  75  76  76  76  74  
+Dewpoint........65  65  66  68  70  71  70  69  69  68  67  67  
+RH..............100 100 100 100 100 98  86  81  78  76  75  79  
+20 FT wind dir..SW  SW  SW  SW  W   W   W   W   W   W   W   W   
+20 FT wind spd..1   1   2   2   3   5   5   5   3   3   2   1   
+20 FT wind gust.8   8   9   12  13  14  14  14  14  13  12  8   
+Mix hgt (kft)...0.5 0.6 0.9 1.3 1.8 2.0 2.3 2.7 2.7 2.8 2.6 1.4 
+Transp wind dir.SW  SW  W   W   W   W   W   W   W   W   W   NW  
+Transp wind spd.8   8   9   12  13  13  12  12  10  10  7   7   
+LVORI...........9   9   8   5   5   5   4   3   3   3   3   4   
+ADI.............6   6   9   20  22  23  23  39  36  34  24  12  
+Vrate kt-ft/1K..4   4   7   13  19  21  22  27  25  24  17  8   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.8 0.8 1.2 2.5 5.0 
+
+$$
+Forecaster...King
+Requested by...Benjamin Thigpen
+Type of request...PRESCRIBED
+.TAG 2627317.1/FFC
+.DELDT 12/04/26
+.FormatterVersion 2.0.0
+.EMAIL benjamin24thigpen@gmail.com
+",,2627317.1
 https://api.weather.gov/products/c302aad1-ae8c-4b56-ba87-852a8b0a1f69__v_57d64ee3419fe882e9e773252222cef1,2026-12-03,2026-12-03 17:39:00 UTC,2026-12-03 12:39:00 EST,America/New_York,CeilometerRunResearch,PRESCRIBED,Chattahoochee-Oconee National Forests,33.7269,-83.3009,KFFC,https://spot.weather.gov/forecasts/2627317,https://api.weather.gov/products/c302aad1-ae8c-4b56-ba87-852a8b0a1f69,https://api.weather.gov/products/978fdef0-8081-4469-b732-000bc773d140,Chattahoochee_Oconee_National_Forests/20261203__spot_2627317.0__project_CeilometerRunResearch__i20261203T173900Z__57d64ee3419fe882e9e773252222cef1.txt,"
 000
 FNUS72 KFFC 031739
