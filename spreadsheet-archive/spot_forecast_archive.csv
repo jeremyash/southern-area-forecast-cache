@@ -1,4 +1,108 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/0c0e78e0-9464-4353-b390-2d9c2ef93dde__v_79c0181f43c1132ec28c4ef11c3fb85c,2026-12-08,2026-12-08 11:49:00 UTC,2026-12-08 05:49:00 CST,America/Chicago,41 RX,PRESCRIBED,Unknown Forest,33.3236,-97.6381,KFWD,https://spot.weather.gov/forecasts/2627572,https://api.weather.gov/products/0c0e78e0-9464-4353-b390-2d9c2ef93dde,https://api.weather.gov/products/e11041e9-321a-4939-a46e-d5e7ceb06c01,Unknown_Forest/20261208__spot_2627572.0__project_41_RX__i20261208T114900Z__79c0181f43c1132ec28c4ef11c3fb85c.txt,"
+000
+FNUS74 KFWD 081149
+FWSFWD
+
+Spot Forecast for 41 RX...USFS
+National Weather Service Fort Worth TX
+549 AM CST Tue Dec 8 2026
+
+Forecast is based on ignition time of 0900 CST on December 09. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Tonight will not be quite as cold as last night, but still chilly
+with a low in the mid 30s and a max RH around 95% at daybreak 
+Wednesday. Winds will shift to the west tomorrow, then to the 
+northwest tomorrow night as a weak cold front pushes through the 
+area. Wednesday's high temperatures near 60 will create a min RH 
+around 40%. Dry conditions behind the front will keep max RH 
+Wednesday night/Thursday morning around 70%.
+
+
+.WEDNESDAY...
+
+Sky/weather.........Sunny (5-15 percent). 
+Max temperature.....Around 59. 
+Min humidity........40 percent. 
+Wind (20 ft)........Light winds becoming west 5 to 7 mph late in 
+                    the morning, then becoming light late in the 
+                    afternoon. 
+Mixing height.......3700 ft AGL. 
+Transport winds.....Northwest 8 to 15 mph. 
+
+TIME (CST)      9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........18  11  3   5   2   2   2   1   1   
+Weather cov.....                                    
+Weather type....                                    
+Tstm cov........                                    
+Temp............44  48  52  56  57  58  59  58  55  
+RH..............82  74  63  53  49  45  42  40  47  
+20 FT wind dir..W   W   W   W   W   W   W   W   W   
+20 FT wind spd..2   5   6   7   8   8   8   7   3   
+20 FT wind gust.6   9   12  13  15  15  16  14  8   
+Mix hgt (kft)...0.4 1.0 2.0 2.8 2.9 3.3 3.7 2.7 0.8 
+Transp wind dir.W   W   W   W   NW  NW  NW  NW  NW  
+Transp wind spd.8   9   10  12  14  15  14  13  9   
+
+.WEDNESDAY NIGHT...
+
+Sky/weather.........Clear (0-5 percent). 
+Min temperature.....Around 37. 
+Max humidity........70 percent. 
+Wind (20 ft)........Light winds becoming northwest 5 to 8 mph 
+                    overnight. 
+Mixing height.......300 ft AGL. 
+Transport winds.....Northwest 9 to 16 mph. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........1   1   1   1   1   1   1   1   0   0   1   1   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............51  46  44  43  42  42  42  41  41  40  39  38  
+RH..............52  63  68  67  67  67  65  65  65  64  67  70  
+20 FT wind dir..W   W   W   W   W   NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..2   2   2   2   2   3   5   6   8   9   9   9   
+20 FT wind gust.6   5   5   5   6   7   9   12  14  16  17  17  
+Mix hgt (kft)...0.8 0.4 0.3 0.4 0.4 0.4 0.5 0.5 0.5 0.6 0.6 0.6 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.10  9   9   10  12  12  13  14  15  16  16  16  
+
+.THURSDAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 59. 
+Min humidity........32 percent. 
+Wind (20 ft)........Northwest winds 7 to 10 mph becoming light. 
+Mixing height.......3900 ft AGL. 
+Transport winds.....Northwest 9 to 17 mph. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........2   1   1   0   0   1   1   1   0   0   0   1   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............38  40  42  45  49  53  56  58  59  59  57  54  
+RH..............70  67  65  60  52  45  38  34  32  32  34  40  
+20 FT wind dir..NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..9   9   9   9   10  12  13  13  12  10  8   5   
+20 FT wind gust.17  17  16  16  17  20  21  21  20  17  14  9   
+Mix hgt (kft)...0.6 0.8 1.1 1.5 2.1 2.8 3.3 3.7 3.9 3.6 2.6 1.4 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.15  14  14  14  15  16  17  17  16  15  13  9   
+
+$$
+Forecaster...Bishop
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2627572.0/FWD
+.DELDT 12/08/26
+.FormatterVersion 2.0.0
+.EMAIL kyle.olsen@usda.gov
+",,2627572.0
 https://api.weather.gov/products/56f2e00a-d071-4fa2-9a34-cdc73f27dbcc__v_d74b2e624bdbd0b339334fe8297904f7,2026-12-07,2026-12-07 18:01:00 UTC,2026-12-07 13:01:00 EST,America/New_York,CeilometerRunResearch,PRESCRIBED,Chattahoochee-Oconee National Forests,33.7269,-83.3009,KFFC,https://spot.weather.gov/forecasts/2627317,https://api.weather.gov/products/56f2e00a-d071-4fa2-9a34-cdc73f27dbcc,https://api.weather.gov/products/ded8d25f-9cdd-4141-ab3f-8e4319661098,Chattahoochee_Oconee_National_Forests/20261207__spot_2627317.4__project_CeilometerRunResearch__i20261207T180100Z__d74b2e624bdbd0b339334fe8297904f7.txt,"
 000
 FNUS72 KFFC 071801
