@@ -1,0 +1,84 @@
+
+000
+FNUS74 KFWD 092205
+FWSFWD
+
+Spot Forecast for 41RX...USFS
+National Weather Service Fort Worth TX
+405 PM CST Wed Dec 9 2026
+
+Forecast is based on ignition time of 1600 CST on December 09. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Sunny skies and dry northwest winds will continue into the evening
+with RH below 30 percent recovering to around 65% overnight. Clear 
+skies and cool conditions are expected tonight with sunny skies
+expected on Thursday. Northwest winds will continue 5 to 10 mph on 
+Thursday.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 60. 
+Min humidity........26 percent. 
+Wind (20 ft)........West-northwest winds 5 to 10 mph. 
+Mixing height.......2400 ft AGL. 
+Transport winds.....Northwest 10 to 15 mph. 
+
+TIME (CST)      4PM 5PM 
+Sky (%).........0   0   
+Weather cov.....        
+Weather type....        
+Tstm cov........        
+Temp............62  61  
+RH..............27  29  
+20 FT wind dir..W   W   
+20 FT wind spd..8   5   
+20 FT wind gust.15  9   
+Mix hgt (kft)...2.4 0.9 
+Transp wind dir.NW  W   
+Transp wind spd.16  10  
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-5 percent). 
+Min temperature.....Around 41. 
+Max humidity........65 percent. 
+Wind (20 ft)........Northwest winds 5 to 10  mph. 
+Mixing height.......400 ft AGL. 
+Transport winds.....Northwest 10 to 15 mph. 
+
+TIME (CST)      6 PM   8 PM   10 PM  MIDNGT 2 AM   4 AM   
+Sky (%).........0      0      0      0      0      0      
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Temp............56     50     46     46     45     44     
+RH..............39     46     56     56     58     58     
+20 ft wind......W 3    W 3    W 5    NW 6   NW 8   NW 9   
+20 ft wind gust.7      7      10     12     15     16     
+Mix hgt (ft)....500    400    400    400    400    600    
+Transport wind..NW 10  NW 9   W 13   NW 15  NW 17  NW 16  
+
+.THURSDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+Max temperature.....Around 61. 
+Min humidity........30 percent. 
+Wind (20 ft)........Northwest winds 5 to 10 mph becoming light. 
+Mixing height.......3100 ft AGL. 
+Transport winds.....Northwest 10 to 15 mph. 
+
+$$
+
+Forecaster...Dunn
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2627724.0/FWD
+.DELDT 12/09/26
+.FormatterVersion 2.0.0
+.EMAIL chance.mitchell@usda.gov,kyle.olsen@usda.gov,jason.klawinsky@usda.gov
+
