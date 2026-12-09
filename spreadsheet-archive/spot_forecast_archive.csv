@@ -1,4 +1,109 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/f1d1c3d7-4013-4beb-a0df-564749db7e4c__v_e3aeedec3142829938164f54e9e3dcaf,2026-12-09,2026-12-09 11:07:00 UTC,2026-12-09 05:07:00 CST,America/Chicago,Unit 41 RX,PRESCRIBED,Unknown Forest,33.3228,-97.6409,KFWD,https://spot.weather.gov/forecasts/2627620,https://api.weather.gov/products/f1d1c3d7-4013-4beb-a0df-564749db7e4c,https://api.weather.gov/products/0790836a-c18f-4c6a-b6a5-e61d4d71a28a,Unknown_Forest/20261209__spot_2627620.0__project_Unit_41_RX__i20261209T110700Z__e3aeedec3142829938164f54e9e3dcaf.txt,"
+000
+FNUS74 KFWD 091107
+FWSFWD
+
+Spot Forecast for Unit 41 RX...USFS
+National Weather Service Fort Worth TX
+507 AM CST Wed Dec 9 2026
+
+Forecast is based on ignition time of 0900 CST on December 09. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Dry and seasonable weather is in store for the next few days with
+highs in the lower 60s and lows in the upper 30s. Min RH this
+afternoon should be 35-40%, and max RH tonight will only recover
+to about 65%. Winds will further veer to the northwest overnight
+as a cold front pushes though, and the drier post-frontal air 
+will drop min RH to near 30% tomorrow afternoon. A warming trend
+will take place Friday and Saturday, before cool and damp weather
+arrives on Sunday.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 60. 
+Min humidity........38 percent. 
+Wind (20 ft)........Light winds becoming northwest 5 to 8 mph in 
+                    the late morning and afternoon, then becoming 
+                    light late in the afternoon. 
+Mixing height.......3100 ft AGL. 
+Transport winds.....Northwest 10 to 16 mph. 
+
+TIME (CST)      9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........1   2   1   3   2   2   2   2   2   
+Weather cov.....                                    
+Weather type....                                    
+Tstm cov........                                    
+Temp............45  49  53  56  58  59  60  58  55  
+RH..............79  71  64  55  47  43  38  40  44  
+20 FT wind dir..W   NW  NW  NW  W   W   W   NW  W   
+20 FT wind spd..5   6   7   8   8   9   9   7   5   
+20 FT wind gust.9   12  13  14  15  16  17  14  9   
+Mix hgt (kft)...0.5 1.1 1.5 2.1 2.7 3.1 3.0 2.6 1.0 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.10  12  13  13  14  16  16  15  10  
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-10 percent). 
+Min temperature.....Around 40. 
+Max humidity........64 percent. 
+Wind (20 ft)........Light winds becoming northwest 5 to 7 mph 
+                    overnight. 
+Mixing height.......400 ft AGL. 
+Transport winds.....Northwest 9 to 16 mph. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   3   3   3   2   3   3   1   2   2   4   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............52  47  45  44  44  45  45  45  45  44  43  42  
+RH..............47  55  58  58  58  55  55  54  54  55  59  61  
+20 FT wind dir..W   W   W   W   NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..3   3   3   3   5   5   6   7   7   8   8   8   
+20 FT wind gust.7   6   6   7   9   10  12  13  15  16  16  16  
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.4 0.4 0.5 0.4 0.4 0.5 0.5 0.5 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.9   9   10  10  12  14  15  16  16  16  16  15  
+
+.THURSDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+Max temperature.....Around 60. 
+Min humidity........32 percent. 
+Wind (20 ft)........Northwest winds 6 to 9 mph becoming light. 
+Mixing height.......3000 ft AGL. 
+Transport winds.....Northwest 8 to 17 mph. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........4   4   3   2   3   3   3   2   3   4   2   2   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............41  40  41  45  50  53  57  58  59  60  58  56  
+RH..............59  62  63  60  53  46  38  35  34  32  35  41  
+20 FT wind dir..NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..8   8   7   8   9   10  12  10  9   9   7   3   
+20 FT wind gust.16  15  14  14  16  18  18  18  17  16  13  7   
+Mix hgt (kft)...0.5 0.6 0.8 1.0 1.5 1.9 2.4 2.6 2.9 3.0 2.4 0.7 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.15  13  13  14  16  16  17  14  15  15  12  8   
+
+$$
+Forecaster...Bishop
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2627620.0/FWD
+.DELDT 12/09/26
+.FormatterVersion 2.0.0
+.EMAIL chance.mitchell@usda.gov,william.hicks@usda.gov,kyle.olsen@usda.gov
+",,2627620.0
 https://api.weather.gov/products/0c0e78e0-9464-4353-b390-2d9c2ef93dde__v_79c0181f43c1132ec28c4ef11c3fb85c,2026-12-08,2026-12-08 11:49:00 UTC,2026-12-08 05:49:00 CST,America/Chicago,41 RX,PRESCRIBED,Unknown Forest,33.3236,-97.6381,KFWD,https://spot.weather.gov/forecasts/2627572,https://api.weather.gov/products/0c0e78e0-9464-4353-b390-2d9c2ef93dde,https://api.weather.gov/products/e11041e9-321a-4939-a46e-d5e7ceb06c01,Unknown_Forest/20261208__spot_2627572.0__project_41_RX__i20261208T114900Z__79c0181f43c1132ec28c4ef11c3fb85c.txt,"
 000
 FNUS74 KFWD 081149
