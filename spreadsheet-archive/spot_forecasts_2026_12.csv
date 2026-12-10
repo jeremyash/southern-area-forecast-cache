@@ -1,4 +1,240 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/3d60e129-db66-46ad-9527-d5ac299e6fbf__v_4ceadb75abe8a5278478d376d791aa5b,2026-12-10,2026-12-10 13:47:00 UTC,2026-12-10 07:47:00 CST,America/Chicago,Big Cove Site Prep,PRESCRIBED,Ouachita National Forest,34.89,-93.1207,KLZK,https://spot.weather.gov/forecasts/2627754,https://api.weather.gov/products/3d60e129-db66-46ad-9527-d5ac299e6fbf,https://api.weather.gov/products/f5461aed-97ec-46cb-89f9-f9544ceccadd,Ouachita_National_Forest/20261210__spot_2627754.0__project_Big_Cove_Site_Prep__i20261210T134700Z__4ceadb75abe8a5278478d376d791aa5b.txt,"
+000
+FNUS74 KLZK 101347
+FWSLZK
+
+Spot Forecast for Big Cove Site Prep...USFS
+National Weather Service Little Rock AR
+747 AM CST Thu Dec 10 2026
+
+Forecast is based on ignition time of 1100 CST on December 11. 
+If conditions become unrepresentative, contact the National Weather
+Service.
+
+Please contact our office at (501) 834-3955 and ask for the fire 
+weather forecaster if you have any questions or concerns with 
+this forecast.
+
+.DISCUSSION...
+
+High pressure will prevail across the state on Friday with light
+south to southwest winds across the state. By Saturday, an upper
+level disturbance will approach the state bringing chances for
+rainfall to the state with light southwest winds with a few
+afternoon breezes possible. 
+
+
+.FRIDAY...
+
+Max temperature.....57 at ignition...Max 64. 
+Min humidity........40 percent at ignition...Min 30 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....3. 
+LVORI...............1. 
+Sky/weather.........Sunny (0-10 percent). 
+Dispersion..........31 increasing to 43 in the afternoon. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....60. 
+Peak Category Day...5. 
+
+TIME (CST)      11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......CLR CLR CLR CLR CLR CLR CLR 
+Weather cov.....                            
+Weather type....                            
+Tstm cov........                            
+Temp............57  61  62  64  62  61  58  
+RH..............40  35  34  30  34  35  40  
+20 FT wind dir..SW  SW  SW  SW  S   S   S   
+20 FT wind spd..6   7   8   9   9   9   9   
+20 FT wind gust.13  16  17  17  17  17  17  
+MixHgtAGL (kft).1.9 2.5 2.8 3.1 3.1 1.6 1.0 
+MixHgtMSL (kft).2.7 3.3 3.6 3.9 3.9 2.4 1.8 
+Category Day....5   5   5   5   5   5   4   
+Transp wind dir.W   SW  SW  SW  SW  SW  SW  
+Transp wind spd.17  17  18  17  20  14  13  
+Chc of pcpn (%).0   0   0   0   0   0   0   
+
+.FRIDAY NIGHT...
+
+Min temperature.....Min 44. 
+Max humidity........Max 83 percent. 
+Chance of pcpn......10 percent. 
+Stability class.....6. 
+LVORI...............3. 
+Sky/weather.........Mostly clear (15-25 percent). 
+Dispersion..........14. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....MISSING. 
+Peak Category Day...4. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky cover.......CLR CLR CLR CLR CLR CLR MCR MCR MCR PC  PC  PC  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............53  51  50  49  48  47  46  46  45  45  45  45  
+RH..............50  54  56  56  58  58  60  60  63  63  65  70  
+20 FT wind dir..S   S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..8   9   10  12  12  12  12  12  12  12  12  12  
+20 FT wind gust.18  20  21  22  22  22  21  21  21  21  22  23  
+MixHgtAGL (kft).1.0 0.4 0.4 0.6 0.7 0.6 0.6 0.5 0.5 0.5 0.4 0.4 
+MixHgtMSL (kft).1.8 1.2 M   M   M   M   M   M   M   M   M   M   
+Category Day....4   3   3   4   4   4   3   3   3   3   3   3   
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.14  14  15  17  17  17  16  16  17  17  17  16  
+Chc of pcpn (%).0   0   0   0   0   0   10  10  10  10  10  10  
+
+.SATURDAY...
+
+Max temperature.....Max 61. 
+Min humidity........Min 63 percent. 
+Chance of pcpn......50 percent. 
+Stability class.....4. 
+LVORI...............3 early in the morning. 
+Sky/weather.........Mostly cloudy (65-75 percent). Chance of rain 
+                    showers. 
+Dispersion..........40. 
+Rainfall amount.....0.01 inches. 
+1700 Ft Mix Temp....58. 
+Peak Category Day...5. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......MC  MC  MC  MC  MC  MC  MC  MC  MC  MC  MC  MC  
+Weather cov.....CHC CHC CHC CHC CHC CHC CHC CHC CHC CHC CHC CHC 
+Weather type....RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                                                
+Temp............46  47  48  50  52  54  56  58  59  60  60  59  
+RH..............73  76  83  83  83  80  77  75  75  75  78  83  
+20 FT wind dir..S   S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..13  13  12  12  12  12  12  10  10  9   8   8   
+20 FT wind gust.24  24  24  24  24  23  22  21  19  18  18  18  
+MixHgtAGL (kft).0.6 1.0 1.6 2.1 2.3 2.5 2.5 2.6 2.7 2.6 2.1 1.5 
+MixHgtMSL (kft).M   M   M   M   M   M   M   M   M   M   M   M   
+Category Day....3   4   5   5   5   5   5   5   5   5   5   5   
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.16  17  20  21  21  21  20  20  20  18  16  14  
+Chc of pcpn (%).40  40  40  40  40  40  50  50  50  50  50  50  
+
+$$
+Forecaster...C Kelly
+Requested by...Chatelain
+Type of request...PRESCRIBED
+.TAG 2627754.0/LZK
+.DELDT 12/10/26
+.FormatterVersion 2.0.0
+.EMAIL Lance.Robinson@usda.gov,Jaxon.chatelain@usda.gov
+",,2627754.0
+https://api.weather.gov/products/8d4a9bdb-401e-454c-89ba-82d4a28cafcc__v_2fa9f086b2a3f2810153efd95d9cecf6,2026-12-10,2026-12-10 13:13:00 UTC,2026-12-10 07:13:00 CST,America/Chicago,Unit41 RX,PRESCRIBED,Unknown Forest,33.3237,-97.6418,KFWD,https://spot.weather.gov/forecasts/2627753,https://api.weather.gov/products/8d4a9bdb-401e-454c-89ba-82d4a28cafcc,https://api.weather.gov/products/12ab53f3-2098-4402-8178-c7435f0d916a,Unknown_Forest/20261210__spot_2627753.0__project_Unit41_RX__i20261210T131300Z__2fa9f086b2a3f2810153efd95d9cecf6.txt,"
+000
+FNUS74 KFWD 101313
+FWSFWD
+
+Spot Forecast for Unit41 RX...USFS
+National Weather Service Fort Worth TX
+713 AM CST Thu Dec 10 2026
+
+Forecast is based on ignition time of 0800 CST on December 10. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Northwest winds will prevail throughout the day. Wind speeds will
+be between 8 to 12 mph with gusts between 15 to 20 mph. Afternoon
+temperatures will peak in the low 60s with minimum relative 
+humidity around 30%. Winds will become very light this evening (< 
+5 mph) and will gradually shift out of the south overnight. Low 
+temperatures will fall to around 40 degrees by daybreak Friday 
+with relative humidity recovering to around 65%. It'll be a bit 
+warmer on Friday (in the upper 60s) with breezy southerly winds 
+around 14 to 18 mph with gusts up to 30 mph. Minimum relative 
+humidity will fall to around 25% during the afternoon. No showers 
+or thunderstorms are forecast today or tomorrow.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 61. 
+Min humidity........31 percent. 
+Wind (20 ft)........Northwest winds 6 to 9 mph early in the morning 
+                    becoming light. 
+Mixing height.......3300 ft AGL. 
+Transport winds.....Northwest 15 to 21 mph decreasing to around 9 
+                    mph late in the afternoon. 
+
+TIME (CST)      8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........2   1   2   1   3   2   2   2   2   1   
+Weather cov.....                                        
+Weather type....                                        
+Tstm cov........                                        
+Temp............41  45  49  53  56  58  59  61  59  57  
+RH..............65  60  54  45  38  34  33  31  33  37  
+20 FT wind dir..NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..8   8   10  12  12  10  10  9   7   3   
+20 FT wind gust.16  15  17  18  18  18  18  17  13  8   
+Mix hgt (kft)...0.6 0.9 1.5 2.0 2.6 3.0 3.3 3.2 2.7 1.0 
+Transp wind dir.NW  NW  N   N   NW  NW  NW  NW  NW  NW  
+Transp wind spd.15  17  20  20  20  21  20  17  15  9   
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-10 percent). 
+Min temperature.....Around 40. 
+Max humidity........67 percent. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Transport winds.....West 6 to 8 mph shifting to the southwest 7 to 
+                    13 mph in the late evening and overnight. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   3   3   3   2   3   3   1   2   2   4   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............53  49  47  46  45  44  43  43  43  42  42  42  
+RH..............46  54  58  60  60  62  62  60  60  65  62  62  
+20 FT wind dir..NW  W   W   SW  SW  S   S   S   S   S   S   S   
+20 FT wind spd..2   2   2   2   2   2   3   3   3   5   5   5   
+20 FT wind gust.5   5   5   5   5   5   6   7   8   9   9   9   
+Mix hgt (kft)...0.6 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.NW  NW  W   W   SW  SW  SW  SW  SW  SW  SW  SW  
+Transp wind spd.8   7   6   6   7   8   9   12  13  13  13  13  
+
+.FRIDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+Max temperature.....Around 68. 
+Min humidity........25 percent. 
+Wind (20 ft)........South winds 5 to 14 mph. Gusts up to 30 mph 
+                    late in the morning. 
+Mixing height.......4100 ft AGL. 
+Transport winds.....Southwest 13 to 21 mph increasing to 18 to 26 
+                    mph in the afternoon. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........4   4   3   1   3   2   3   2   3   3   1   2   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............41  40  42  47  53  58  64  66  66  68  66  65  
+RH..............65  67  65  60  50  42  33  29  28  25  28  28  
+20 FT wind dir..S   S   SW  S   SW  SW  S   S   S   S   S   S   
+20 FT wind spd..6   6   7   8   10  14  15  17  17  17  17  16  
+20 FT wind gust.10  12  12  15  18  23  26  28  30  30  30  30  
+Mix hgt (kft)...0.4 0.4 0.6 0.8 1.5 2.1 2.7 3.7 4.0 4.1 3.3 1.8 
+Transp wind dir.SW  SW  SW  SW  SW  SW  SW  SW  SW  SW  SW  S   
+Transp wind spd.13  13  14  14  17  21  24  23  23  26  24  18  
+
+$$
+Forecaster...Barnes
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2627753.0/FWD
+.DELDT 12/10/26
+.FormatterVersion 2.0.0
+.EMAIL kyle.olsen@usda.gov
+",,2627753.0
 https://api.weather.gov/products/01b60fab-d245-462f-9873-82b4873c1e53__v_e9c36d7cf573a32bee7e88f68700c6df,2026-12-09,2026-12-09 22:05:00 UTC,2026-12-09 16:05:00 CST,America/Chicago,41RX,PRESCRIBED,Unknown Forest,33.3235,-97.6413,KFWD,https://spot.weather.gov/forecasts/2627724,https://api.weather.gov/products/01b60fab-d245-462f-9873-82b4873c1e53,https://api.weather.gov/products/8502f603-0565-437a-8efd-485e74da9eb5,Unknown_Forest/20261209__spot_2627724.0__project_41RX__i20261209T220500Z__e9c36d7cf573a32bee7e88f68700c6df.txt,"
 000
 FNUS74 KFWD 092205
