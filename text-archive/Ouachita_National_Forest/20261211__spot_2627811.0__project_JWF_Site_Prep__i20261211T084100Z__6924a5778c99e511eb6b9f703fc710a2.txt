@@ -1,0 +1,127 @@
+
+000
+FNUS74 KLZK 110841
+FWSLZK
+
+Spot Forecast for JWF Site Prep...USFS
+National Weather Service Little Rock AR
+241 AM CST Fri Dec 11 2026
+
+Forecast is based on ignition time of 1000 CST on December 11. 
+If conditions become unrepresentative, contact the National Weather
+Service.
+
+Please contact our office at (501) 834-3955 and ask for the fire 
+weather forecaster if you have any questions or concerns with 
+this forecast.
+
+.DISCUSSION...
+
+Light/variable winds will be seen this morning...then southerly 
+winds will increase by this Friday afternoon. Dry conditions are 
+expected to persist...but moisture levels will increase by late 
+tonight into Saturday. Chances for rainfall also increase for 
+Saturday as well.
+
+
+.REST OF TODAY...
+
+Max temperature.....51 at ignition...Max 64. 
+Min humidity........48 percent at ignition...Min 30 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....5. 
+LVORI...............1. 
+Sky/weather.........Sunny (0-5 percent). 
+Dispersion..........30 increasing to 45 in the afternoon. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....60. 
+Peak Category Day...4. 
+
+TIME (CST)      10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......CLR CLR CLR CLR CLR CLR CLR CLR 
+Weather cov.....                                
+Weather type....                                
+Tstm cov........                                
+Temp............51  56  61  62  63  64  62  59  
+RH..............48  42  35  32  31  30  32  39  
+20 FT wind dir..SW  SW  SW  SW  SW  S   S   S   
+20 FT wind spd..5   7   7   8   8   9   8   8   
+20 FT wind gust.11  13  16  17  18  17  17  16  
+MixHgtAGL (kft).1.3 1.9 2.5 2.9 3.2 3.1 2.5 1.6 
+MixHgtMSL (kft).2.1 2.7 3.2 3.7 4.0 3.9 3.3 2.4 
+Category Day....2   3   3   3   4   4   3   2   
+Transp wind dir.SW  SW  SW  SW  SW  SW  SW  S   
+Transp wind spd.15  16  18  20  20  20  17  15  
+Chc of pcpn (%).0   0   0   0   0   0   0   0   
+
+.TONIGHT...
+
+Min temperature.....Min 44. 
+Max humidity........Max 83 percent. 
+Chance of pcpn......10 percent. 
+Stability class.....6. 
+LVORI...............2. 
+Sky/weather.........Clear (0-5 percent) then becoming partly cloudy 
+                    (25-35 percent) then becoming mostly cloudy 
+                    (60-70 percent). 
+Dispersion..........16. 
+Rainfall amount.....0.00 inches. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky cover.......CLR CLR CLR CLR CLR CLR PC  PC  PC  MC  MC  MC  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............54  50  49  48  47  47  46  46  46  46  46  45  
+RH..............46  54  54  56  56  56  58  58  58  60  63  70  
+20 FT wind dir..S   S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..8   9   10  12  12  12  12  12  12  12  12  12  
+20 FT wind gust.18  19  21  21  22  21  20  20  20  20  21  22  
+MixHgtAGL (kft).0.8 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.4 0.4 0.3 
+MixHgtMSL (kft).1.6 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.2 1.2 1.1 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.14  15  17  18  18  18  17  17  17  17  16  14  
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   10  10  
+
+.SATURDAY...
+
+Max temperature.....Max 60. 
+Min humidity........Min 60 percent. 
+Chance of pcpn......60 percent. 
+Stability class.....4. 
+LVORI...............2 early in the morning. 
+Sky/weather.........Partly sunny (55-65 percent). Slight chance of 
+                    rain showers in the morning, then rain showers 
+                    likely in the afternoon. 
+Dispersion..........25 increasing to 40 in the late morning and 
+                    afternoon. 
+Rainfall amount.....0.03 inches. 
+1700 Ft Mix Temp....57. 
+Peak Category Day...3. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......MC  MC  MC  MC  MC  MC  MC  MC  MC  MC  MC  MC  
+Weather cov.....                SCH SCH CHC CHC CHC LKY CHC CHC 
+Weather type....                RW  RW  RW  RW  RW  RW  RW  RW  
+Tstm cov........                                                
+Temp............46  45  46  50  53  55  56  59  59  59  60  59  
+RH..............71  76  83  80  77  77  77  72  75  78  78  83  
+20 FT wind dir..S   S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..12  12  12  12  12  12  10  10  9   8   7   7   
+20 FT wind gust.22  24  24  23  21  21  20  20  19  17  14  14  
+MixHgtAGL (kft).0.4 0.8 1.3 1.7 1.9 2.1 2.1 2.3 2.4 2.4 2.0 1.5 
+MixHgtMSL (kft).1.2 1.6 2.1 2.5 2.7 2.8 2.9 3.1 3.2 3.2 2.8 2.3 
+Category Day....1   1   2   3   3   3   3   3   3   3   3   2   
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.14  16  18  21  22  21  21  21  20  18  16  15  
+Chc of pcpn (%).10  10  0   10  20  20  30  50  50  60  40  30  
+
+$$
+Forecaster...62
+Requested by...Derrick Orrell
+Type of request...PRESCRIBED
+.TAG 2627811.0/LZK
+.DELDT 12/11/26
+.FormatterVersion 2.0.0
+.EMAIL lance.robinson@usda.gov,derrick.orrell@usda.gov
+

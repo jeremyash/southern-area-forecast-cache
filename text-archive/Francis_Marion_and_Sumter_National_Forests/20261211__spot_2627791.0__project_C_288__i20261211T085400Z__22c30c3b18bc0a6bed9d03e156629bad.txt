@@ -1,0 +1,98 @@
+
+000
+FNUS72 KCAE 110854
+FWSCAE
+
+Spot Forecast for C-288...USFS
+National Weather Service Columbia SC
+354 AM EST Fri Dec 11 2026
+
+Forecast is based on ignition time of 0700 EST on December 11. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Drier air will continue to settle in as a high pressure system 
+builds in across the Southeast today and Saturday. 20ft westerly 
+winds of 5-7 mph with gusts up to 15 mph are expected this morning
+through the afternoon, weakening and falling to calm overnight. 
+Winds become light and switch to southeast by Saturday afternoon. 
+Min RH values will fall to 35-40% Friday and Saturday afternoons 
+but confidence is high min RH will remain above critical values. 
+Skies will remain clear through Saturday morning, with increasing 
+high clouds Saturday afternoon. A strong inversion is expected 
+tonight with poor dispersion, breaking by 9-10AM Saturday morning.
+Fog development is not anticipated tonight.
+
+.TODAY...
+TIME (EST)      7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........2   1   0   1   1   1   2   2   1   1   2   
+Weather cov.....                                            
+Weather type....                                            
+Tstm cov........                                            
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   
+Temp............40  40  44  48  52  55  56  57  57  57  54  
+RH..............76  79  76  65  56  49  45  42  40  38  43  
+Aparnt tmp (F)..35  35  39  44  52  55  56  57  57  57  54  
+20 FT wind dir..W   W   W   NW  W   W   W   W   W   W   W   
+20 FT wind dir..290 290 290 300 290 290 290 290 290 290 280 
+20 FT wind spd..6   7   7   7   7   7   7   7   7   6   6   
+20 FT wind gust.15  16  16  16  16  15  15  15  15  14  12  
+Mix hgt (kft)...0.6 0.8 1.8 2.4 2.9 3.1 3.3 3.3 3.4 3.3 1.2 
+Transp wind dir.W   W   NW  NW  NW  NW  NW  NW  NW  NW  W   
+Transp wind dir.290 290 300 310 310 300 300 300 300 300 290 
+Transp wind spd.16  16  21  20  18  17  16  16  15  15  10  
+LVORI...........4   4   3   1   1   1   1   1   1   1   2   
+ADI.............12  13  46  55  57  56  54  54  51  50  16  
+
+.TONIGHT...
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........1   1   2   1   1   2   1   2   3   3   3   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............48  46  44  42  40  39  37  36  35  34  33  32  
+RH..............58  68  70  76  79  79  85  85  85  85  89  89  
+Aparnt tmp (F)..46  46  44  42  40  39  37  36  35  34  33  32  
+20 FT wind dir..W   W   W   W   N   N   N   N   N   N   N   N   
+20 FT wind dir..270 270 270 260 000 000 000 000 000 000 000 000 
+20 FT wind spd..5   2   1   1   0   0   0   0   0   0   0   0   
+20 FT wind gust.11  7   5   3   2                               
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.W   W   W   W   W   NW  NW  NW  N   N   E   E   
+Transp wind dir.290 280 290 290 290 300 310 320 350 020 070 090 
+Transp wind spd.9   9   9   7   7   6   6   5   3   3   3   3   
+LVORI...........2   3   3   4   4   4   5   5   5   6   7   7   
+ADI.............4   4   4   3   3   3   3   2   2   2   2   2   
+
+.SATURDAY...
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........2   4   1   1   13  20  22  40  54  66  73  89  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............31  31  32  39  46  51  55  57  58  58  58  55  
+RH..............88  88  89  76  60  50  43  40  39  39  40  47  
+Aparnt tmp (F)..31  31  32  39  46  51  55  57  58  58  58  55  
+20 FT wind dir..N   N   SE  E   E   SE  SE  SE  SE  SE  SE  SE  
+20 FT wind dir..000 000 120 100 110 120 140 150 150 150 140 130 
+20 FT wind spd..0   0   1   1   2   3   3   3   3   3   2   2   
+20 FT wind gust.    1   3   5   6   7   8   8   8   8   7   5   
+Mix hgt (kft)...0.4 0.4 0.3 0.8 1.3 1.6 2.2 2.6 2.7 2.7 2.2 0.8 
+Transp wind dir.E   E   E   SE  SE  SE  SE  S   S   S   S   SE  
+Transp wind dir.090 100 110 130 130 140 150 160 160 160 160 140 
+Transp wind spd.5   6   7   8   9   9   8   8   8   8   7   6   
+LVORI...........6   6   5   4   2   2   2   2   2   2   2   2   
+ADI.............5   6   7   9   16  19  22  26  28  28  19  6   
+
+$$
+Forecaster...Feirstein
+Requested by...Matthew Weseman
+Type of request...PRESCRIBED
+.TAG 2627791.0/CAE
+.DELDT 12/11/26
+.FormatterVersion 2.0.0
+.EMAIL Matthew.Weseman@usda.gov
+
