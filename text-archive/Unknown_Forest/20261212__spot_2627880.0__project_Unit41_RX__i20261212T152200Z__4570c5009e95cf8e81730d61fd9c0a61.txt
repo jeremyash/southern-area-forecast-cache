@@ -1,0 +1,114 @@
+
+000
+FNUS74 KFWD 121522
+FWSFWD
+
+Spot Forecast for Unit41 RX...USFS
+National Weather Service Fort Worth TX
+922 AM CST Sat Dec 12 2026
+
+Forecast is based on ignition time of 0900 CST on December 12. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+The main weather concern for today will be the wind shift from the
+southwest to the northwest later today. As of 9 am, winds remain
+from the south/southwest around 10-13 mph gusting to 15 mph. They
+will begin to shift to the west by noon and eventually to the
+northwest by 3-4 pm. Occasional gust up to 20 mph can't be ruled
+out throughout the afternoon and early evening. North winds will
+prevail after 6-7pm tonight and continue through tomorrow. In
+addition to the winds, humidity values will drop to around 30%
+this afternoon with an overnight recovery staying around 70%
+tonight. No precipitation is expected today, but rain chances will
+increase to 40-50% after 1 pm tomorrow.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (5-15 percent). 
+Max temperature.....Around 70. 
+Min humidity........31 percent. 
+Wind (20 ft)........Southwest winds 10 to 15 mph shifting to the 
+                    northwest late in the afternoon. 
+Mixing height.......3700 ft AGL. 
+Transport winds.....Southwest 16 to 23 mph shifting to the west 15 
+                    to 20 mph late in the afternoon, then shifting 
+                    to the northwest around 15 mph late in the 
+                    afternoon. 
+
+TIME (CST)      9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........20  11  4   3   2   3   3   2   1   
+Weather cov.....                                    
+Weather type....                                    
+Tstm cov........                                    
+Temp............57  61  66  68  69  70  68  67  64  
+RH..............77  67  50  40  35  31  32  34  40  
+20 FT wind dir..S   SW  SW  SW  W   W   NW  NW  NW  
+20 FT wind spd..13  15  15  14  14  12  10  9   8   
+20 FT wind gust.22  23  23  22  22  20  18  17  16  
+Mix hgt (kft)...1.2 1.8 2.4 3.1 3.3 3.7 3.7 3.3 1.5 
+Transp wind dir.S   SW  SW  SW  W   W   W   NW  NW  
+Transp wind spd.21  23  21  18  16  16  15  14  13  
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-10 percent). 
+Min temperature.....Around 39. 
+Max humidity........73 percent. 
+Wind (20 ft)........North winds 6 to 7 mph shifting to the 
+                    northeast around 7 mph after 3 am. 
+Mixing height.......400 ft AGL. 
+Transport winds.....North 14 to 17 mph shifting to the northeast 14 
+                    to 16 mph after 3 am. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   3   2   3   7   4   2   0   2   2   4   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............57  54  52  51  49  47  46  45  44  43  41  41  
+RH..............47  50  54  54  56  58  58  60  62  65  70  70  
+20 FT wind dir..N   N   N   N   N   N   N   N   NE  NE  NE  NE  
+20 FT wind spd..7   8   8   8   8   8   8   8   8   8   8   8   
+20 FT wind gust.15  15  16  16  16  16  15  15  15  15  15  15  
+Mix hgt (kft)...0.8 0.5 0.5 0.5 0.5 0.5 0.5 0.4 0.5 0.5 0.5 0.5 
+Transp wind dir.N   N   N   N   N   N   N   NE  NE  NE  NE  NE  
+Transp wind spd.14  15  16  16  17  17  17  17  16  16  15  14  
+
+.SUNDAY...
+
+Sky/weather.........Mostly sunny (25-35 percent) then becoming 
+                    mostly cloudy (70-80 percent). Chance of 
+                    rain showers in the afternoon. 
+Max temperature.....Around 51. 
+Min humidity........58 percent. 
+Wind (20 ft)........North winds 7 to 12 mph. Gusts up to 26 mph 
+                    late in the morning. 
+Mixing height.......2300 ft AGL. 
+Transport winds.....Northeast 13 to 16 mph. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........5   3   10  26  19  49  58  73  77  77  81  78  
+Weather cov.....                        SCH SCH SCH CHC CHC CHC 
+Weather type....                        RW  RW  RW  RW  RW  RW  
+Tstm cov........                                                
+Temp............40  39  40  43  46  48  49  49  50  48  48  47  
+RH..............73  73  73  70  65  63  61  58  58  65  63  60  
+20 FT wind dir..N   N   N   N   N   N   N   N   N   N   N   N   
+20 FT wind spd..8   8   9   10  12  12  13  13  13  13  14  14  
+20 FT wind gust.15  15  16  17  18  20  20  22  23  23  24  26  
+Mix hgt (kft)...0.5 0.6 1.0 1.5 1.7 1.9 2.0 2.2 2.1 2.1 2.3 2.0 
+Transp wind dir.NE  NE  NE  NE  NE  NE  NE  NE  N   N   N   N   
+Transp wind spd.13  13  13  15  14  14  14  14  15  16  16  16  
+
+$$
+Forecaster...Sanchez
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2627880.0/FWD
+.DELDT 12/12/26
+.FormatterVersion 2.0.0
+.EMAIL jason.klawinsky@usda.gov,kyle.olsen@usda.gov,kolsen762@gmail.com
+
