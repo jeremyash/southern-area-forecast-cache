@@ -1,4 +1,118 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/5e134a1e-edb3-4495-ac05-4e859103ccc7__v_eaacf631d10ac486a8becc83a2f203e9,2026-12-13,2026-12-13 18:27:00 UTC,2026-12-13 12:27:00 CST,America/Chicago,Unit 41 RX,PRESCRIBED,Unknown Forest,33.323,-97.6431,KFWD,https://spot.weather.gov/forecasts/2627901,https://api.weather.gov/products/5e134a1e-edb3-4495-ac05-4e859103ccc7,https://api.weather.gov/products/38c4786b-b0f7-4363-9af6-89f0ee2bab97,Unknown_Forest/20261213__spot_2627901.0__project_Unit_41_RX__i20261213T182700Z__eaacf631d10ac486a8becc83a2f203e9.txt,"
+000
+FNUS74 KFWD 131827
+FWSFWD
+
+Spot Forecast for Unit 41 RX...USFS
+National Weather Service Fort Worth TX
+1227 PM CST Sun Dec 13 2026
+
+Forecast is based on ignition time of 1300 CST on December 13. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+
+.DISCUSSION...
+Breezy north winds will persist through Monday with sustained 
+speeds of 10-15 mph and occasional gusts to 20-25 mph. The primary
+weather concern will be the increasing potential for scattered 
+showers and embedded thunderstorms (50-80%) later this afternoon 
+and early evening and then the potential for a brief rain/snow mix
+after midnight. However, little to no accumulation is anticipated
+due to temperatures remaining near or above freezing while 
+precipitation is falling. The combination of blustery conditions 
+and temperatures in the low 30s Monday morning will result in wind
+chills in the upper teens and 20s at daybreak. Daytime 
+temperatures will struggle to get out of the 40s and humidity will
+fall to around 35% in the afternoon. There are no additional wind
+shifts of rain chances until later in the week. 
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly cloudy (80-90 percent). Chance of rain 
+                    showers early in the afternoon, then rain 
+                    showers late in the afternoon. 
+Max temperature.....Around 50. 
+Min humidity........58 percent. 
+Wind (20 ft)........North winds 10 to 12 mph with gusts to around 
+                    25 mph. 
+Mixing height.......2200 ft AGL. 
+Transport winds.....North 17 to 20 mph. 
+
+TIME (CST)      1PM 2PM 3PM 4PM 5PM 
+Sky (%).........81  90  92  87  85  
+Weather cov.....CHC CHC DEF DEF DEF 
+Weather type....RW  RW  RW  RW  RW  
+Tstm cov........                    
+Temp............47  48  46  46  44  
+RH..............60  58  68  68  79  
+20 FT wind dir..N   N   N   N   N   
+20 FT wind spd..13  13  13  14  14  
+20 FT wind gust.21  22  22  23  25  
+Mix hgt (kft)...2.1 2.2 2.2 2.0 2.0 
+Transp wind dir.NE  NE  N   N   N   
+Transp wind spd.17  18  17  18  20  
+
+.TONIGHT...
+
+Sky/weather.........Mostly cloudy (70-80 percent). Rain showers 
+                    likely in the evening, then chance of rain 
+                    showers and snow showers overnight. 
+Min temperature.....Around 32. 
+Max humidity........100 percent. 
+Wind (20 ft)........North winds 8 to 13 mph. 
+Mixing height.......1000 ft AGL. 
+Transport winds.....North 21 to 23 mph. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........85  85  93  80  63  75  74  58  71  71  74  75  
+Weather cov.....LKY LKY LKY CHC CHC CHC CHC CHC CHC CHC CHC CHC 
+Weather type....RW  RW  RW  RW  RW  RW  RW  RW  SW  SW  RS  SW  
+Tstm cov........                                                
+Temp............41  39  37  37  36  35  35  34  34  34  33  33  
+RH..............86  85  89  89  89  96  96  100 100 100 100 100 
+20 FT wind dir..N   N   N   N   N   N   N   N   N   NW  NW  NW  
+20 FT wind spd..14  14  13  13  12  12  10  12  12  13  14  15  
+20 FT wind gust.24  23  21  20  18  18  18  20  20  21  23  23  
+Mix hgt (kft)...1.7 1.7 1.7 1.8 1.5 1.8 1.5 1.4 1.2 1.4 1.3 1.0 
+Transp wind dir.N   N   N   N   N   N   N   N   N   N   N   N   
+Transp wind spd.22  23  23  23  21  22  22  21  21  22  22  21  
+
+.MONDAY...
+
+Sky/weather.........Mostly cloudy (65-75 percent) then becoming 
+                    mostly sunny (20-30 percent). 
+Max temperature.....Around 49. 
+Min humidity........36 percent. 
+Wind (20 ft)........North winds 5 to 13 mph. 
+Mixing height.......4900 ft AGL. 
+Transport winds.....North 15 to 21 mph shifting to the northwest 
+                    around 9 mph late in the afternoon. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........80  65  60  40  30  14  8   3   26  37  43  48  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............33  33  32  37  41  43  45  46  48  48  49  47  
+RH..............100 96  100 89  73  65  55  47  42  39  36  40  
+20 FT wind dir..NW  N   N   N   N   N   N   N   N   N   NW  NW  
+20 FT wind spd..15  14  13  12  14  14  13  13  12  10  9   6   
+20 FT wind gust.23  22  21  21  22  22  22  21  21  20  17  12  
+Mix hgt (kft)...0.6 0.9 1.5 2.0 2.5 3.3 4.0 4.1 4.3 4.9 4.0 1.3 
+Transp wind dir.N   N   N   N   N   N   N   N   N   N   NW  NW  
+Transp wind spd.20  18  16  20  21  21  20  16  16  17  15  9   
+
+$$
+Forecaster...Sellers
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2627901.0/FWD
+.DELDT 12/13/26
+.FormatterVersion 2.0.0
+.EMAIL kolsen762@gmail.com,kyle.olsen@usda.gov,jason.klawinsky@usda.gov
+",,2627901.0
 https://api.weather.gov/products/0506ca12-add3-496f-93db-5ae4f9706a15__v_4570c5009e95cf8e81730d61fd9c0a61,2026-12-12,2026-12-12 15:22:00 UTC,2026-12-12 09:22:00 CST,America/Chicago,Unit41 RX,PRESCRIBED,Unknown Forest,33.3231,-97.6431,KFWD,https://spot.weather.gov/forecasts/2627880,https://api.weather.gov/products/0506ca12-add3-496f-93db-5ae4f9706a15,https://api.weather.gov/products/90fbceb5-104b-4ffc-97fa-fda356fd8cec,Unknown_Forest/20261212__spot_2627880.0__project_Unit41_RX__i20261212T152200Z__4570c5009e95cf8e81730d61fd9c0a61.txt,"
 000
 FNUS74 KFWD 121522
