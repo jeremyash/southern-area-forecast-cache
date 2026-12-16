@@ -1,4 +1,97 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/8b0a8b3a-aa4b-40a8-9c69-6c9814fdd879__v_ecf03964b4ea135ff0d7bca116b967c1,2026-12-16,2026-12-16 12:53:00 UTC,2026-12-16 07:53:00 EST,America/New_York,Wildlife field Project,PRESCRIBED,Francis Marion and Sumter National Forests,33.6274,-82.1077,KCAE,https://spot.weather.gov/forecasts/2628074,https://api.weather.gov/products/8b0a8b3a-aa4b-40a8-9c69-6c9814fdd879,https://api.weather.gov/products/ca4a4ce4-025d-4905-a8f0-51e7d2346d80,Francis_Marion_and_Sumter_National_Forests/20261216__spot_2628074.0__project_Wildlife_field_Project__i20261216T125300Z__ecf03964b4ea135ff0d7bca116b967c1.txt,"
+000
+FNUS72 KCAE 161253
+FWSCAE
+
+Spot Forecast for Wildlife field Project...US Forest Service
+National Weather Service Columbia SC
+753 AM EST Wed Dec 16 2026
+
+Forecast is based on ignition time of 0900 EST on December 16. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+Cold high pressure will reside over the area today with well below
+normal temperatures and highs in the upper 40s to around 50
+degrees. Light and variable wind this morning should increase to
+around 10 mph when the inversion breaks with a prevailing westerly
+to northwesterly direction. Despite low dewpoints, the cold
+temperatures will limit how low min RH values will be and should
+fall into the 35-40 percent range. A strong inversion is expected
+to develop quickly with sunset. 
+
+.REST OF TODAY...
+TIME (EST)      9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........0   0   1   0   1   1   1   1   1   
+Weather cov.....                                    
+Weather type....                                    
+Tstm cov........                                    
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   
+Temp............36  41  43  46  47  48  49  47  46  
+RH..............79  60  53  45  42  40  38  42  45  
+20 FT wind dir..W   W   NW  NW  NW  NW  NW  NW  NW  
+20 FT wind dir..280 290 300 300 300 300 310 310 320 
+20 FT wind spd..6   6   6   6   6   6   5   3   1   
+20 FT wind gust.14  15  14  14  13  13  11  8   5   
+Mix hgt (kft)...1.8 2.3 2.8 3.2 3.6 3.7 3.5 3.3 1.2 
+Transp wind dir.W   NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind dir.290 300 300 310 310 310 310 310 310 
+Transp wind spd.18  17  16  15  16  14  14  12  6   
+LVORI...........3   1   1   1   1   1   1   1   2   
+ADI.............42  47  49  50  57  49  48  47  9   
+
+.TONIGHT...
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   1   1   1   1   0   1   2   3   4   4   5   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............43  39  37  36  34  33  32  31  29  28  28  27  
+RH..............52  63  70  74  82  82  85  88  92  96  96  100 
+20 FT wind dir..N   N   N   N   N   N   N   N   N   N   N   N   
+20 FT wind dir..000 000 000 000 000 000 000 000 000 000 000 000 
+20 FT wind spd..0   0   0   0   0   0   0   0   0   0   0   0   
+20 FT wind gust.2               1   1   1   1   1   1   1   1   
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.NW  W   S   S   S   S   S   S   SE  SE  SE  SE  
+Transp wind dir.320 290 190 160 160 160 170 160 150 140 120 120 
+Transp wind spd.3   2   2   3   3   3   3   5   3   3   3   3   
+LVORI...........3   4   4   4   5   5   5   6   7   8   8   10  
+ADI.............2   1   1   2   2   2   2   2   2   2   2   2   
+
+.THURSDAY...
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........6   7   2   0   0   1   1   17  12  22  29  42  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............28  28  28  34  41  45  48  52  53  53  54  52  
+RH..............96  92  96  89  73  65  60  54  54  57  57  63  
+20 FT wind dir..N   N   SE  SE  S   S   S   S   S   S   SW  S   
+20 FT wind dir..000 000 140 150 160 160 160 170 180 190 210 200 
+20 FT wind spd..0   0   1   1   2   5   6   6   6   5   3   2   
+20 FT wind gust.1   2   3   5   7   9   12  12  12  11  8   5   
+Mix hgt (kft)...0.4 0.4 0.3 0.7 1.2 1.8 2.2 2.5 3.1 3.6 2.9 1.6 
+Transp wind dir.SE  SE  SE  S   S   S   S   S   SW  SW  SW  S   
+Transp wind dir.140 150 150 160 170 180 180 190 210 210 210 190 
+Transp wind spd.3   5   6   7   9   12  12  13  15  16  9   6   
+LVORI...........9   6   6   5   3   3   2   1   1   1   1   2   
+ADI.............4   5   6   7   15  27  30  37  49  57  33  12  
+
+$$
+Forecaster...Coleman
+Requested by...Kristopher George
+Type of request...PRESCRIBED
+.TAG 2628074.0/CAE
+.DELDT 12/16/26
+.FormatterVersion 2.0.0
+.EMAIL kristopher.george@usda.gov
+",,2628074.0
 https://api.weather.gov/products/b12854db-28a6-4509-a5ec-6ed5e0b16dd9__v_65cbece1aa69ba2a42123bf48c2860b9,2026-12-14,2026-12-14 05:39:00 UTC,2026-12-14 00:39:00 EST,America/New_York,C 180 Dove Field,PRESCRIBED,Francis Marion and Sumter National Forests,34.1818,-82.288,KGSP,https://spot.weather.gov/forecasts/2627895,https://api.weather.gov/products/b12854db-28a6-4509-a5ec-6ed5e0b16dd9,https://api.weather.gov/products/e1641c12-df15-44ba-9038-f67267a1f548,Francis_Marion_and_Sumter_National_Forests/20261214__spot_2627895.0__project_C_180_Dove_Field__i20261214T053900Z__65cbece1aa69ba2a42123bf48c2860b9.txt,"
 000
 FNUS72 KGSP 140539
