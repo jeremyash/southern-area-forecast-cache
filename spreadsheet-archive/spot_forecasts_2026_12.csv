@@ -1,4 +1,120 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/99f42265-fa7f-445d-b3ef-4a551a826cf2__v_80e27d9190ae95d13c3bd9a2c1abdc73,2026-12-16,2026-12-16 14:56:00 UTC,2026-12-16 08:56:00 CST,America/Chicago,Unit 41 RX,PRESCRIBED,Unknown Forest,33.3245,-97.641,KFWD,https://spot.weather.gov/forecasts/2628081,https://api.weather.gov/products/99f42265-fa7f-445d-b3ef-4a551a826cf2,https://api.weather.gov/products/b4493aee-f4b2-42d6-b738-5e4034918902,Unknown_Forest/20261216__spot_2628081.0__project_Unit_41_RX__i20261216T145600Z__80e27d9190ae95d13c3bd9a2c1abdc73.txt,"
+000
+FNUS74 KFWD 161456
+FWSFWD
+
+Spot Forecast for Unit 41 RX...USFS
+National Weather Service Fort Worth TX
+Issued by National Weather Service Shreveport LA
+856 AM CST Wed Dec 16 2026
+
+Forecast is based on ignition time of 0900 CST on December 16. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Breezy winds are now developing this morning and will continue
+through the rest of the day. Winds will be out of the southwest
+this morning up to 15 mph with gusts as high as 30-35 mph. 
+Relative humidity values will be on the decrease, bottoming out 
+around 25-27%. Winds will shift and become westerly to 
+northwesterly this afternoon with the arrival of a cold front. 
+Wind speeds will continue to be elevated with gusts to near 35 
+mph. 
+
+Mixing heights will rise to around 5000 ft this afternoon, allowing
+for descent smoke dispersion. Winds will gradually decrease
+through the evening, becoming light after midnight. Overnight RH 
+recoveries will fall short of 80% with clear skies through the
+night. 
+
+
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 62. 
+Min humidity........27 percent. 
+Wind (20 ft)........Southwest winds 12 to 15 mph with gusts to 
+                    around 30 mph shifting to the west 14 to 16 mph 
+                    with gusts to around 33 mph in the afternoon. 
+Mixing height.......5200 ft AGL. 
+Transport winds.....Southwest 22 to 29 mph shifting to the west 24 
+                    to 32 mph in the afternoon. 
+
+TIME (CST)      9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........0   0   0   0   0   0   0   0   0   
+Weather cov.....                                    
+Weather type....                                    
+Tstm cov........                                    
+Temp............46  51  55  58  60  60  61  58  57  
+RH..............49  42  40  34  32  31  27  29  29  
+20 FT wind dir..S   S   SW  SW  W   W   W   W   W   
+20 FT wind spd..15  15  16  18  18  17  16  16  15  
+20 FT wind gust.23  28  30  30  31  31  32  33  33  
+Mix hgt (kft)...1.0 1.6 2.2 3.1 4.0 4.4 5.2 4.9 2.0 
+Transp wind dir.S   SW  SW  W   W   W   W   W   NW  
+Transp wind spd.22  28  28  29  28  28  32  31  24  
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-5 percent). 
+Min temperature.....Around 36. 
+Max humidity........72 percent. 
+Wind (20 ft)........Northwest winds 5 to 13 mph. Gusts up to 28 mph 
+                    early in the evening. 
+Mixing height.......500 ft AGL. 
+Transport winds.....Northwest 14 to 23 mph. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........0   0   0   0   0   0   0   0   0   0   0   0   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............54  50  47  46  45  43  43  42  41  40  38  37  
+RH..............31  36  42  53  53  57  57  60  62  64  70  72  
+20 FT wind dir..W   NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..15  14  13  12  10  9   9   8   8   7   7   6   
+20 FT wind gust.28  25  22  21  18  17  17  16  14  14  13  12  
+Mix hgt (kft)...1.4 0.7 0.5 0.6 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.21  23  23  22  21  20  20  16  16  16  15  14  
+
+.THURSDAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 56. 
+Min humidity........31 percent. 
+Wind (20 ft)........Northwest winds around 5 mph in the morning 
+                    becoming light. 
+Mixing height.......2900 ft AGL. 
+Transport winds.....Northwest 7 to 15 mph. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........0   0   0   0   0   0   0   0   0   0   0   0   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............37  36  36  40  44  48  51  53  54  55  53  51  
+RH..............72  72  72  70  60  49  41  36  34  31  33  41  
+20 FT wind dir..NW  NW  NW  NW  NW  NW  N   N   NW  SW  S   N   
+20 FT wind spd..6   6   6   6   6   6   6   5   3   3   2   0   
+20 FT wind gust.12  12  10  10  12  12  10  9   8   7   5   2   
+Mix hgt (kft)...0.5 0.5 0.7 1.1 1.5 1.9 2.3 2.4 2.6 2.9 2.4 0.7 
+Transp wind dir.NW  NW  NW  NW  N   N   N   N   N   N   NW  N   
+Transp wind spd.14  12  13  15  14  13  12  7   8   8   8   7   
+
+$$
+Forecaster...Hernandez
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2628081.0/FWD
+.DELDT 12/16/26
+.FormatterVersion 2.0.0
+.EMAIL kyle.olsen@usda.gov,jason.klawinsky@usda.gov,jimmy.tyree@usda.gov
+",,2628081.0
 https://api.weather.gov/products/8b0a8b3a-aa4b-40a8-9c69-6c9814fdd879__v_ecf03964b4ea135ff0d7bca116b967c1,2026-12-16,2026-12-16 12:53:00 UTC,2026-12-16 07:53:00 EST,America/New_York,Wildlife field Project,PRESCRIBED,Francis Marion and Sumter National Forests,33.6274,-82.1077,KCAE,https://spot.weather.gov/forecasts/2628074,https://api.weather.gov/products/8b0a8b3a-aa4b-40a8-9c69-6c9814fdd879,https://api.weather.gov/products/ca4a4ce4-025d-4905-a8f0-51e7d2346d80,Francis_Marion_and_Sumter_National_Forests/20261216__spot_2628074.0__project_Wildlife_field_Project__i20261216T125300Z__ecf03964b4ea135ff0d7bca116b967c1.txt,"
 000
 FNUS72 KCAE 161253
