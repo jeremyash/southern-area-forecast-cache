@@ -1,0 +1,109 @@
+
+000
+FNUS72 KCAE 170845
+FWSCAE
+
+Spot Forecast for C277...USFS
+National Weather Service Columbia SC
+345 AM EST Thu Dec 17 2026
+
+Forecast is based on ignition time of 0600 EST on December 17. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Calm winds around sunrise should start to increase from the south to 
+5-7 mph around 10 AM. Skies will be mostly sunny, with dry air allowing 
+for RH values to fall to around 45 percent this afternoon. Clouds
+increase this afternoon as well with a few sprinkles possible, but
+wetting rain not expected. Temperatures drop this evening which
+should allow for excellent RH recoveries, and winds relax to near calm.
+Another dry day Friday with surface winds now out of the northwest 
+but remaining less than 7 mph through the day. RH values a bit higher
+with minimums above 50 percent. Near calm winds and excellent recoveries
+expected again Friday night.
+
+
+.TODAY...
+TIME (EST)      6 AM   8 AM   10 AM  NOON   2 PM   4 PM   
+Sky (%).........0      1      1      26     34     49     
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Chc of pcpn (%).0      0      0      0      0      0      
+Temp............29     29     41     49     53     53     
+RH..............81     85     67     50     45     52     
+Aparnt tmp (F)..29     29     41     47     53     53     
+20 FT wind......N 0    SE 1   S 2    S 5    S 5    SW 3   
+20 FT wind gust.2      3      7      11     12     7      
+20 FT wind dir..000    120    170    160    180    240    
+Mix hgt (ft)....400    400    1300   2300   2400   1700   
+Transp wind dir.150    150    170    180    190    210    
+Transport wind..SE 5   SE 6   S 9    S 12   S 13   SW 9   
+LVORI...........5      5      3      1      1      2      
+ADI.............5      6      15     31     35     21     
+
+.TONIGHT...
+TIME (EST)      6 PM   8 PM   10 PM  MIDNGT 2 AM   4 AM   
+Sky (%).........64     69     39     21     11     5      
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Chc of pcpn (%).0      0      0      0      0      0      
+Temp............48     42     39     36     34     32     
+RH..............65     79     85     96     100    100    
+Aparnt tmp (F)..48     42     39     36     34     32     
+20 FT wind......NW 1   NW 1   N 0    N 0    NW 1   NW 1   
+20 FT wind gust.5      3      2      2      3      5      
+20 FT wind dir..320    320    000    000    300    310    
+Mix hgt (ft)....500    400    400    400    400    400    
+Transp wind dir.250    310    290    270    300    310    
+Transport wind..W 5    NW 5   W 5    W 5    NW 7   NW 7   
+LVORI...........3      4      5      8      9      9      
+ADI.............2      2      2      2      3      3      
+
+.FRIDAY...
+TIME (EST)      6 AM      9 AM      NOON      3 PM      
+Sky (%).........20        6         1         2         
+Weather cov.....                                        
+Weather type....NONE      NONE      NONE      NONE      
+Tstm cov........                                        
+Chc of pcpn (%).0         0         0         0         
+Temp............31        37        52        55        
+RH..............100       100       63        55        
+Aparnt tmp (F)..31        37        52        55        
+20 FT wind......NW 1G3    NW 1G3    NW 1G5    W 1G5     
+20 FT wind dir..310       330       300       270       
+Mix hgt (ft)....400       800       3100      3800      
+Transp wind dir.320       350       000       320       
+Transport wind..NW 8      N 7       N 5       NW 6      
+LVORI...........8         8         2         2         
+ADI.............8         7         18        26        
+
+.FRIDAY NIGHT...
+TIME (EST)      6 PM      9 PM      MIDNGT    3 AM      
+Sky (%).........7         4         11        30        
+Weather cov.....                                        
+Weather type....NONE      NONE      NONE      NONE      
+Tstm cov........                                        
+Chc of pcpn (%).0         0         0         0         
+Temp............48        38        35        33        
+RH..............71        96        100       100       
+Aparnt tmp (F)..48        38        35        33        
+20 FT wind......N 0G2     N 0G1     N 0G2     N 1G3     
+20 FT wind dir..000       000       000       010       
+Mix hgt (ft)....600       400       400       400       
+Transp wind dir.020       060       060       050       
+Transport wind..N 3       NE 3      NE 5      NE 5      
+LVORI...........3         7         10        10        
+ADI.............2         2         2         2    
+
+$$
+Forecaster...Carpenter
+Requested by...Matthew Weseman
+Type of request...PRESCRIBED
+.TAG 2628102.0/CAE
+.DELDT 12/17/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.weseman@usda.gov
+

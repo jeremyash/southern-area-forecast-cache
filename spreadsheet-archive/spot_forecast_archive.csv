@@ -1,4 +1,238 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/18ccde01-f41c-4e40-b5fd-0395efd245ca__v_3a7d135e41924d883a710377ab095904,2026-12-17,2026-12-17 09:02:00 UTC,2026-12-17 03:02:00 CST,America/Chicago,BoMag RX Calico 3,PRESCRIBED,Ozark-St. Francis National Forest,35.2442,-93.6698,KLZK,https://spot.weather.gov/forecasts/2628121,https://api.weather.gov/products/18ccde01-f41c-4e40-b5fd-0395efd245ca,https://api.weather.gov/products/37a02a85-3ab5-4e22-b40c-ecbf4838c931,Ozark_St_Francis_National_Forest/20261217__spot_2628121.0__project_BoMag_RX_Calico_3__i20261217T090200Z__3a7d135e41924d883a710377ab095904.txt,"
+000
+FNUS74 KLZK 170902
+FWSLZK
+
+Spot Forecast for BoMag RX Calico 3...USFS
+National Weather Service Little Rock AR
+302 AM CST Thu Dec 17 2026
+
+Forecast is based on ignition time of 1000 CST on December 17. 
+If conditions become unrepresentative, contact the National Weather
+Service.
+
+Please contact our office at (501) 834-3955 and ask for the fire 
+weather forecaster if you have any questions or concerns with 
+this forecast.
+
+.DISCUSSION...
+
+Dry conditions will persist over the next few days. Min RH values
+will range from the low 30% to mid 50% range. ERC Percentile will
+range from the upper teens to low 40s statewide. Surface winds
+will be gusty across the state and be out of the northwest to
+north-northwest. 
+
+.REST OF TODAY...
+
+Max temperature.....41 at ignition...Max 52. 
+Min humidity........79 percent at ignition...Min 42 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....5. 
+LVORI...............1. 
+Sky/weather.........Sunny (0-5 percent). 
+Dispersion..........15. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....50. 
+Peak Category Day...0. 
+
+TIME (CST)      10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......CLR CLR CLR CLR CLR CLR CLR CLR 
+Weather cov.....                                
+Weather type....                                
+Tstm cov........                                
+Temp............41  44  47  50  50  51  49  46  
+RH..............79  68  58  48  46  42  44  49  
+20 FT wind dir..NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..7   7   7   7   7   6   5   2   
+20 FT wind gust.16  16  14  14  14  12  10  6   
+MixHgtAGL (kft).0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 
+MixHgtMSL (kft).1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+Category Day....0   0   0   0   0   0   0   0   
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  NW  
+Transp wind spd.18  17  16  16  16  15  13  9   
+Chc of pcpn (%).0   0   0   0   0   0   0   0   
+
+.TONIGHT...
+
+Min temperature.....Min 26. 
+Max humidity........Max 96 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....6. 
+LVORI...............4. 
+Sky/weather.........Clear (0-5 percent). 
+Dispersion..........3. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....MISSING. 
+Peak Category Day...0. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky cover.......CLR CLR CLR CLR CLR CLR CLR CLR CLR CLR CLR CLR 
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............43  38  36  34  34  32  31  30  29  28  28  27  
+RH..............57  67  69  75  72  78  78  81  85  85  85  88  
+20 FT wind dir..NW  W   N   N   N   N   N   N   N   N   N   E   
+20 FT wind spd..1   1   0   0   0   0   0   0   0   0   0   1   
+20 FT wind gust.4   4   2   1   1   1   1   2   2   2   2   2   
+MixHgtAGL (kft).0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 
+MixHgtMSL (kft).1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+Category Day....0   0   0   0   0   0   0   0   0   0   0   0   
+Transp wind dir.NW  NW  N   N   NE  E   E   E   E   E   E   E   
+Transp wind spd.7   5   3   3   3   3   5   5   6   6   6   6   
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+
+.FRIDAY...
+
+Max temperature.....Max 51. 
+Min humidity........Min 46 percent. 
+Chance of pcpn......0 percent. 
+Stability class.....5. 
+LVORI...............4 early in the morning. 
+Sky/weather.........Sunny (15-25 percent) then becoming partly 
+                    sunny (50-60 percent). 
+Dispersion..........7. 
+Rainfall amount.....0.00 inches. 
+1700 Ft Mix Temp....49. 
+Peak Category Day...0. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky cover.......CLR CLR CLR MCR MCR MCR PC  PC  PC  MC  MC  MC  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............27  26  27  33  38  42  46  49  49  50  48  46  
+RH..............88  92  96  89  76  65  56  48  48  46  49  53  
+20 FT wind dir..E   E   E   E   E   SE  SE  SE  E   E   E   NE  
+20 FT wind spd..1   2   2   2   2   2   2   2   2   2   2   2   
+20 FT wind gust.4   4   5   5   6   6   6   6   5   5   6   6   
+MixHgtAGL (kft).0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 0.1 
+MixHgtMSL (kft).1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 
+Category Day....0   0   0   0   0   0   0   0   0   0   0   0   
+Transp wind dir.E   E   SE  SE  SE  SE  SE  SE  E   E   E   E   
+Transp wind spd.6   6   7   7   7   8   8   8   7   7   7   7   
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+
+$$
+Forecaster...J Condry
+Requested by...Bradley Ingle
+Type of request...PRESCRIBED
+.TAG 2628121.0/LZK
+.DELDT 12/17/26
+.FormatterVersion 2.0.0
+.EMAIL Michael.h.thomas@usda.gov,michael.h.thomas@usda.gov,Bradley.ingle@usda.gov.,bradley.ingle@usda.gov
+",,2628121.0
+https://api.weather.gov/products/d33d7c78-4b3c-4dac-8f38-0ce296530e5b__v_703bfc95c7e407293fd960e676215a38,2026-12-17,2026-12-17 08:45:00 UTC,2026-12-17 03:45:00 EST,America/New_York,C277,PRESCRIBED,Francis Marion and Sumter National Forests,33.8784,-82.1183,KCAE,https://spot.weather.gov/forecasts/2628102,https://api.weather.gov/products/d33d7c78-4b3c-4dac-8f38-0ce296530e5b,https://api.weather.gov/products/2e0f3586-48b6-4aca-93a8-1420212e7180,Francis_Marion_and_Sumter_National_Forests/20261217__spot_2628102.0__project_C277__i20261217T084500Z__703bfc95c7e407293fd960e676215a38.txt,"
+000
+FNUS72 KCAE 170845
+FWSCAE
+
+Spot Forecast for C277...USFS
+National Weather Service Columbia SC
+345 AM EST Thu Dec 17 2026
+
+Forecast is based on ignition time of 0600 EST on December 17. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Calm winds around sunrise should start to increase from the south to 
+5-7 mph around 10 AM. Skies will be mostly sunny, with dry air allowing 
+for RH values to fall to around 45 percent this afternoon. Clouds
+increase this afternoon as well with a few sprinkles possible, but
+wetting rain not expected. Temperatures drop this evening which
+should allow for excellent RH recoveries, and winds relax to near calm.
+Another dry day Friday with surface winds now out of the northwest 
+but remaining less than 7 mph through the day. RH values a bit higher
+with minimums above 50 percent. Near calm winds and excellent recoveries
+expected again Friday night.
+
+
+.TODAY...
+TIME (EST)      6 AM   8 AM   10 AM  NOON   2 PM   4 PM   
+Sky (%).........0      1      1      26     34     49     
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Chc of pcpn (%).0      0      0      0      0      0      
+Temp............29     29     41     49     53     53     
+RH..............81     85     67     50     45     52     
+Aparnt tmp (F)..29     29     41     47     53     53     
+20 FT wind......N 0    SE 1   S 2    S 5    S 5    SW 3   
+20 FT wind gust.2      3      7      11     12     7      
+20 FT wind dir..000    120    170    160    180    240    
+Mix hgt (ft)....400    400    1300   2300   2400   1700   
+Transp wind dir.150    150    170    180    190    210    
+Transport wind..SE 5   SE 6   S 9    S 12   S 13   SW 9   
+LVORI...........5      5      3      1      1      2      
+ADI.............5      6      15     31     35     21     
+
+.TONIGHT...
+TIME (EST)      6 PM   8 PM   10 PM  MIDNGT 2 AM   4 AM   
+Sky (%).........64     69     39     21     11     5      
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Chc of pcpn (%).0      0      0      0      0      0      
+Temp............48     42     39     36     34     32     
+RH..............65     79     85     96     100    100    
+Aparnt tmp (F)..48     42     39     36     34     32     
+20 FT wind......NW 1   NW 1   N 0    N 0    NW 1   NW 1   
+20 FT wind gust.5      3      2      2      3      5      
+20 FT wind dir..320    320    000    000    300    310    
+Mix hgt (ft)....500    400    400    400    400    400    
+Transp wind dir.250    310    290    270    300    310    
+Transport wind..W 5    NW 5   W 5    W 5    NW 7   NW 7   
+LVORI...........3      4      5      8      9      9      
+ADI.............2      2      2      2      3      3      
+
+.FRIDAY...
+TIME (EST)      6 AM      9 AM      NOON      3 PM      
+Sky (%).........20        6         1         2         
+Weather cov.....                                        
+Weather type....NONE      NONE      NONE      NONE      
+Tstm cov........                                        
+Chc of pcpn (%).0         0         0         0         
+Temp............31        37        52        55        
+RH..............100       100       63        55        
+Aparnt tmp (F)..31        37        52        55        
+20 FT wind......NW 1G3    NW 1G3    NW 1G5    W 1G5     
+20 FT wind dir..310       330       300       270       
+Mix hgt (ft)....400       800       3100      3800      
+Transp wind dir.320       350       000       320       
+Transport wind..NW 8      N 7       N 5       NW 6      
+LVORI...........8         8         2         2         
+ADI.............8         7         18        26        
+
+.FRIDAY NIGHT...
+TIME (EST)      6 PM      9 PM      MIDNGT    3 AM      
+Sky (%).........7         4         11        30        
+Weather cov.....                                        
+Weather type....NONE      NONE      NONE      NONE      
+Tstm cov........                                        
+Chc of pcpn (%).0         0         0         0         
+Temp............48        38        35        33        
+RH..............71        96        100       100       
+Aparnt tmp (F)..48        38        35        33        
+20 FT wind......N 0G2     N 0G1     N 0G2     N 1G3     
+20 FT wind dir..000       000       000       010       
+Mix hgt (ft)....600       400       400       400       
+Transp wind dir.020       060       060       050       
+Transport wind..N 3       NE 3      NE 5      NE 5      
+LVORI...........3         7         10        10        
+ADI.............2         2         2         2    
+
+$$
+Forecaster...Carpenter
+Requested by...Matthew Weseman
+Type of request...PRESCRIBED
+.TAG 2628102.0/CAE
+.DELDT 12/17/26
+.FormatterVersion 2.0.0
+.EMAIL matthew.weseman@usda.gov
+",,2628102.0
 https://api.weather.gov/products/c47579d8-e988-456a-9411-e68992c291cf__v_02a500254c42c956a246a23d9e48c1ea,2026-12-16,2026-12-16 18:53:00 UTC,2026-12-16 12:53:00 CST,America/Chicago,BoMag RX Calico Rock 3,PRESCRIBED,Ozark-St. Francis National Forest,35.2442,-93.6698,KLZK,https://spot.weather.gov/forecasts/2628093,https://api.weather.gov/products/c47579d8-e988-456a-9411-e68992c291cf,https://api.weather.gov/products/7ea5c431-e87d-490c-9d83-aae16d6c27f6,Ozark_St_Francis_National_Forest/20261216__spot_2628093.0__project_BoMag_RX_Calico_Rock_3__i20261216T185300Z__02a500254c42c956a246a23d9e48c1ea.txt,"
 000
 FNUS74 KLZK 161853
