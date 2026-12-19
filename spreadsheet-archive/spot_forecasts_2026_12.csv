@@ -1,4 +1,101 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/d831a62e-edf3-48ec-abaf-05cbb7681bbe__v_fa6d1d3d7d89a7d3260420d27acd6b86,2026-12-19,2026-12-19 10:29:00 UTC,2026-12-19 05:29:00 EST,America/New_York,SRS CPT 58 Rx,PRESCRIBED,Savannah River Site,33.2888,-81.5621,KCAE,https://spot.weather.gov/forecasts/2628186,https://api.weather.gov/products/d831a62e-edf3-48ec-abaf-05cbb7681bbe,https://api.weather.gov/products/cc510a85-72cc-4dd5-9964-4fac3f40818c,Savannah_River_Site/20261219__spot_2628186.0__project_SRS_CPT_58_Rx__i20261219T102900Z__fa6d1d3d7d89a7d3260420d27acd6b86.txt,"
+000
+FNUS72 KCAE 191029
+FWSCAE
+
+Spot Forecast for SRS CPT 58 Rx...USFS-Savannah River
+National Weather Service Columbia SC
+529 AM EST Sat Dec 19 2026
+
+Forecast is based on ignition time of 0700 EST on December 19. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+There is a slight chance for a light shower before 9 AM this morning.
+Otherwise, expect mostly cloudy skies clearing through the day with
+calm winds becoming northwest around 8 mph around midday. A few gusts 
+up to around 15 mph may occur this afternoon. RH minimum should remain 
+above 50 percent this afternoon. Behind the front, expect clear skies 
+tonight with calm winds and cold temperatures. Cool temperatures 
+continue Sunday, with winds switching out of the southwest late in 
+the morning but generally remaining light. A bit less moisture will 
+allow for RH to drop a bit more, down to around 37 percent for a 
+minimum Sunday afternoon.
+
+.REST OF TODAY...
+TIME (EST)      7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........81  82  57  41  29  9   6   6   5   2   2   
+Weather cov.....SCH SCH                                     
+Weather type....RW  RW                                      
+Tstm cov........                                            
+Chc of pcpn (%).20  20  10  0   0   0   0   0   0   0   0   
+Temp............38  38  41  45  47  50  51  51  52  50  48  
+RH..............92  96  93  82  74  63  56  54  50  52  56  
+Aparnt tmp (F)..38  38  41  43  45  48  51  51  52  47  46  
+20 FT wind dir..N   NW  NW  N   N   N   N   N   N   N   N   
+20 FT wind dir..000 330 330 340 340 340 340 340 340 340 340 
+20 FT wind spd..0   2   2   5   5   6   6   6   6   6   5   
+20 FT wind gust.5   6   7   9   11  11  12  13  14  14  12  
+Mix hgt (kft)...0.4 0.4 0.6 1.2 2.3 3.2 4.0 4.3 4.1 3.8 1.0 
+Transp wind dir.W   NW  NW  NW  NW  NW  NW  NW  NW  N   N   
+Transp wind dir.250 310 330 330 330 320 330 330 330 340 340 
+Transp wind spd.5   7   7   9   12  12  12  13  14  15  12  
+LVORI...........6   6   6   4   3   1   1   1   1   1   2   
+ADI.............4   7   7   14  31  38  43  49  52  54  13  
+
+.TONIGHT...
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   2   0   0   1   2   2   2   1   2   2   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............44  41  39  37  35  34  33  32  31  30  30  29  
+RH..............70  82  85  89  92  92  96  96  96  96  96  96  
+Aparnt tmp (F)..42  41  39  37  35  34  33  32  31  30  30  29  
+20 FT wind dir..N   N   N   N   N   N   N   N   N   N   N   N   
+20 FT wind dir..340 340 350 000 000 000 000 000 000 000 000 000 
+20 FT wind spd..3   1   1   0   0   0   0   0   0   0   0   0   
+20 FT wind gust.9   7   5   5   3   2   2   2   2   2   3   3   
+Mix hgt (kft)...0.5 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.N   N   N   N   NE  NE  NE  NE  NE  N   N   N   
+Transp wind dir.350 000 010 020 030 040 050 040 030 010 000 350 
+Transp wind spd.10  8   7   7   5   6   5   5   5   3   3   2   
+LVORI...........3   5   5   6   7   6   8   8   8   10  10  9   
+ADI.............5   4   3   3   2   3   2   2   2   2   2   1   
+
+.SUNDAY...
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........5   4   3   1   1   1   1   1   2   1   2   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............28  28  29  35  41  46  49  53  54  54  55  51  
+RH..............100 100 100 89  73  60  52  43  40  40  38  48  
+Aparnt tmp (F)..28  28  29  35  41  46  48  53  54  54  55  51  
+20 FT wind dir..N   N   N   N   N   SW  SW  SW  SW  SW  SW  SW  
+20 FT wind dir..000 000 000 000 000 210 220 230 230 230 230 220 
+20 FT wind spd..0   0   0   0   0   2   3   3   3   3   3   2   
+20 FT wind gust.2   2   2   2   3   5   7   8   8   9   9   6   
+Mix hgt (kft)...0.4 0.4 0.3 0.5 1.1 1.7 2.1 2.3 2.6 2.7 2.2 0.8 
+Transp wind dir.N   NW  W   SW  SW  W   W   W   W   W   W   SW  
+Transp wind dir.340 310 280 230 240 250 250 250 250 250 250 230 
+Transp wind spd.3   3   3   5   6   7   8   8   10  12  9   8   
+LVORI...........9   9   9   6   3   2   2   2   1   1   2   2   
+ADI.............4   4   4   5   9   15  21  24  34  39  26  9   
+
+$$
+Forecaster...Carpenter
+Requested by...Kevin Pope
+Type of request...PRESCRIBED
+.TAG 2628186.0/CAE
+.DELDT 12/19/26
+.FormatterVersion 2.0.0
+.EMAIL kevin.pope@usda.gov
+",,2628186.0
 https://api.weather.gov/products/3a966339-633a-4940-a137-f71b8b2aa2fd__v_7c557f3b8a45b79116696990650c15d1,2026-12-18,2026-12-18 10:07:00 UTC,2026-12-18 05:07:00 EST,America/New_York,C-288 Precommercial Unit,PRESCRIBED,Francis Marion and Sumter National Forests,33.812,-82.1025,KCAE,https://spot.weather.gov/forecasts/2628144,https://api.weather.gov/products/3a966339-633a-4940-a137-f71b8b2aa2fd,https://api.weather.gov/products/75b00218-ae2b-4138-b0f2-b612e224f662,Francis_Marion_and_Sumter_National_Forests/20261218__spot_2628144.0__project_C_288_Precommercial_Unit__i20261218T100700Z__7c557f3b8a45b79116696990650c15d1.txt,"
 000
 FNUS72 KCAE 181007
