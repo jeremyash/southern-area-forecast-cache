@@ -1,0 +1,83 @@
+
+000
+FNUS74 KFWD 191641
+FWSFWD
+
+Spot Forecast for Unit 41 RX...USFS
+National Weather Service Fort Worth TX
+1041 AM CST Sat Dec 19 2026
+
+Forecast is based on ignition time of 1100 CST on December 19. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Sunny and dry conditions are expected through this afternoon with 
+RH values dropping to around 25%. Light southerly winds will prevail
+with modest mixing heights around 3000 ft this afternoon. Smoke
+dispersion should be moderate through the day.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 60. 
+Min humidity........25 percent. 
+Wind (20 ft)........South winds 5 to 10 mph. 
+Mixing height.......2600 ft AGL. 
+Transport winds.....South 10 to 15 mph. 
+
+TIME (CST)      11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........0   0   0   0   0   0   0   
+Weather cov.....                            
+Weather type....                            
+Tstm cov........                            
+Temp............50  55  58  59  60  59  57  
+RH..............50  41  36  32  25  26  31  
+20 FT wind dir..S   S   S   S   S   S   S   
+20 FT wind spd..6   7   7   7   8   7   6   
+20 FT wind gust.10  13  13  14  14  14  10  
+Mix hgt (kft)...1.4 1.9 2.2 2.5 2.6 2.5 0.9 
+Transp wind dir.SW  S   S   S   S   S   S   
+Transp wind spd.9   9   10  12  12  12  10  
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-10 percent). 
+Min temperature.....Around 41. 
+Max humidity........73 percent. 
+Wind (20 ft)........Light south winds. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 10 to 15 mph. 
+
+TIME (CST)      6 PM   8 PM   10 PM  MIDNGT 2 AM   4 AM   
+Sky (%).........0      0      0      0      0      0      
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Temp............54     49     46     44     43     42     
+RH..............36     46     56     62     65     67     
+20 ft wind......SE 5   S 6    S 6    S 5    S 5    S 5    
+20 ft wind gust.9      12     12     10     10     10     
+Mix hgt (ft)....500    400    400    400    400    400    
+Transport wind..S 10   S 14   S 14   S 13   S 13   S 12   
+
+.SUNDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+Max temperature.....Around 68. 
+Min humidity........30 percent. 
+Wind (20 ft)........South winds 5 to 10 mph. 
+Mixing height.......2400 ft AGL. 
+Transport winds.....South 10 to 15 mph. 
+
+$$
+
+Forecaster...Dunn
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2628194.0/FWD
+.DELDT 12/19/26
+.FormatterVersion 2.0.0
+.EMAIL jimmy.tyree@usda.gov,kyle.olsen@usda.gov,jason.klawinsky@usda.gov
+
