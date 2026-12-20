@@ -1,4 +1,91 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/d6125bb7-13da-4136-93e6-afd035ffa259__v_cafa987164316bfbd9955968f62b5ed0,2026-12-20,2026-12-20 18:01:00 UTC,2026-12-20 12:01:00 CST,America/Chicago,41 RX check,PRESCRIBED,Unknown Forest,33.3246,-97.6439,KFWD,https://spot.weather.gov/forecasts/2628203,https://api.weather.gov/products/d6125bb7-13da-4136-93e6-afd035ffa259,https://api.weather.gov/products/7fb506a2-2a0a-4bba-8c3c-3a6457afadb4,Unknown_Forest/20261220__spot_2628203.0__project_41_RX_check__i20261220T180100Z__cafa987164316bfbd9955968f62b5ed0.txt,"
+000
+FNUS74 KFWD 201801
+FWSFWD
+
+Spot Forecast for 41 RX check...USFS
+National Weather Service Fort Worth TX
+1201 PM CST Sun Dec 20 2026
+
+Forecast is based on ignition time of 1200 CST on December 20. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Sunny skies will give way to increasing moisture and cloud cover
+later today and especially tonight. Low level moisture will increase
+through the day today. No precipitation is expected and southerly
+winds around 10 mph will prevail.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 67. 
+Min humidity........35 percent. 
+Wind (20 ft)........South winds around 10 mph. 
+Mixing height.......2200 ft AGL. 
+Transport winds.....South 10 to 15 mph. 
+
+TIME (CST)      12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........0   0   0   5   5   5   
+Weather cov.....                        
+Weather type....                        
+Tstm cov........                        
+Temp............60  64  65  66  67  63  
+RH..............40  37  36  36  39  46  
+20 FT wind dir..S   S   S   S   S   SE  
+20 FT wind spd..8   8   8   8   7   5   
+20 FT wind gust.15  15  15  15  13  9   
+Mix hgt (kft)...1.7 1.9 2.1 2.2 2.0 0.8 
+Transp wind dir.SW  SW  S   S   S   S   
+Transp wind spd.13  13  13  13  13  10  
+
+.TONIGHT...
+
+Sky/weather.........Mostly clear (15-25 percent) then becoming 
+                    cloudy (80-90 percent). Patchy fog after 
+                    3 am. 
+Min temperature.....Around 50. 
+Max humidity........100 percent. 
+Wind (20 ft)........South winds around 5 mph. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 10 to 15 mph. 
+
+TIME (CST)      6 PM   8 PM   10 PM  MIDNGT 2 AM   4 AM   
+Sky (%).........5      10     20     40     60     80     
+Weather cov.....                                   PATCHY 
+Weather type....NONE   NONE   NONE   NONE   NONE   FOG    
+Tstm cov........                                          
+Temp............59     54     54     54     53     51     
+RH..............55     80     96     100    96     100    
+20 ft wind......SE 3   S 6    S 7    S 7    S 7    S 7    
+20 ft wind gust.8      10     13     13     13     14     
+Mix hgt (ft)....400    400    400    400    400    600    
+Transport wind..S 10   S 13   S 14   S 14   S 14   S 14   
+
+.MONDAY...
+
+Sky/weather.........Partly sunny (45-55 percent). Patchy fog 
+early in the morning. 
+Max temperature.....Around 71. 
+Min humidity........60 percent. 
+Wind (20 ft)........South winds 10 to 15 mph. 
+Mixing height.......2700 ft AGL. 
+Transport winds.....South 15 to 20 mph increasing to 20 to 25 mph 
+                    late in the afternoon. 
+
+$$
+
+Forecaster...Dunn
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2628203.0/FWD
+.DELDT 12/20/26
+.FormatterVersion 2.0.0
+.EMAIL kyle.olsen@usda.gov,jason.klawinsky@usda.gov,jimmy.tyree@usda.gov
+",,2628203.0
 https://api.weather.gov/products/04cbe5df-cccd-4d64-a413-4bf8e265eda1__v_146c9036a27acd4eb5f454a31416c734,2026-12-19,2026-12-19 16:41:00 UTC,2026-12-19 10:41:00 CST,America/Chicago,Unit 41 RX,PRESCRIBED,Unknown Forest,33.3234,-97.6427,KFWD,https://spot.weather.gov/forecasts/2628194,https://api.weather.gov/products/04cbe5df-cccd-4d64-a413-4bf8e265eda1,https://api.weather.gov/products/e3b7b4a2-3a56-4252-8e24-47483ae70622,Unknown_Forest/20261219__spot_2628194.0__project_Unit_41_RX__i20261219T164100Z__146c9036a27acd4eb5f454a31416c734.txt,"
 000
 FNUS74 KFWD 191641
