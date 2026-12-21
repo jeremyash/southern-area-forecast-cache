@@ -1,0 +1,89 @@
+
+000
+FNUS74 KFWD 211959
+FWSFWD
+
+Spot Forecast for 41 RX...USFS
+National Weather Service Fort Worth TX
+159 PM CST Mon Dec 21 2026
+
+Forecast is based on ignition time of 1400 CST on December 21. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Skies have become mostly sunny this afternoon and will continue that way
+until this evening when low level moisture increases again. Clouds and
+increasing RH can be expected through late evening. Scattered showers and
+a few thunderstorms are expected on Tuesday ahead of a cold front. Breezy
+southerly winds will continue through tonight.
+
+
+.REST OF TODAY...
+
+Sky/weather.........Mostly sunny (40-50 percent). 
+Max temperature.....Around 74. 
+Min humidity........45 percent. 
+Wind (20 ft)........South winds 10 to 15 mph with gusts to around 
+                    25 mph. 
+Mixing height.......3500 ft AGL. 
+Transport winds.....South 20 to 30 mph. 
+
+TIME (CST)      2PM 3PM 4PM 5PM 
+Sky (%).........20  20  30  40  
+Weather cov.....                
+Weather type....                
+Tstm cov........                
+Temp............73  74  73  70  
+RH..............51  46  46  50  
+20 FT wind dir..S   S   S   S   
+20 FT wind spd..16  16  16  15  
+20 FT wind gust.26  26  28  28  
+Mix hgt (kft)...3.0 3.2 2.9 1.2 
+Transp wind dir.S   S   S   S   
+Transp wind spd.24  24  24  20  
+
+.TONIGHT...
+
+Sky/weather.........Partly cloudy (35-45 percent) then becoming 
+                    mostly cloudy (70-80 percent). 
+Min temperature.....Around 59. 
+Max humidity........100 percent. 
+Wind (20 ft)........South winds 10 to 15 mph with gusts to around 25 
+                    mph. 
+Mixing height.......500 ft AGL. 
+Transport winds.....South 20 to 30 mph. 
+
+TIME (CST)      6 PM   8 PM   10 PM  MIDNGT 2 AM   4 AM   
+Sky (%).........40     50     70     80     80     80     
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+Temp............69     66     64     63     62     61     
+RH..............66     77     87     100    97     97     
+20 ft wind......S 14   S 15   S 15   S 14   S 13   S 13   
+20 ft wind gust.25     26     25     23     21     21     
+Mix hgt (ft)....900    500    500    800    600    1200   
+Transport wind..S 18   S 22   S 23   S 23   S 22   S 20   
+
+.TUESDAY...
+
+Sky/weather.........Cloudy (85-95 percent). A chance of showers and
+thunderstorms mainly in the afternoon. 
+Max temperature.....Around 73. 
+Min humidity........57 percent. 
+Wind (20 ft)........South winds 10 to 15 mph. Gusts up to 25 mph. 
+Mixing height.......4500 ft AGL. 
+Transport winds.....South 20 to 25 mph increasing to 25 to 35 mph 
+                    late in the afternoon. 
+
+$$
+
+Forecaster...Dunn
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2628228.0/FWD
+.DELDT 12/21/26
+.FormatterVersion 2.0.0
+.EMAIL jason.klawinsky@usfa.gov,jimmy.tyree@usda.gov,kolsen762@gmail.com,kyle.olsen@usda.gov
+
