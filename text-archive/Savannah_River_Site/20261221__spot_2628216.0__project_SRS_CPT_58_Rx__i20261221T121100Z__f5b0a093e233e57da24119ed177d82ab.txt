@@ -1,0 +1,93 @@
+
+000
+FNUS72 KCAE 211211
+FWSCAE
+
+Spot Forecast for SRS CPT 58 Rx...USFS-Savannah River
+National Weather Service Columbia SC
+711 AM EST Mon Dec 21 2026
+
+Forecast is based on ignition time of 0700 EST on December 21. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Dry conditions continue today and Tuesday. The morning inversion 
+should lift between 10a and 11a this morning. Expect light winds 
+to becoming westerly at 5-8 mph late in the morning, with a few 
+gusts around 12 mph this afternoon. Minimum RH values around 35 
+percent generally after 1400 LST. Very good overnight recoveries 
+with low fog potential and winds less than 3 mph.
+
+.REST OF TODAY...
+TIME (EST)      7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........52  37  31  26  21  20  13  10  2   1   2   
+Weather cov.....                                            
+Weather type....                                            
+Tstm cov........                                            
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   
+Temp............33  33  40  47  52  58  60  61  62  61  58  
+RH..............82  85  73  58  50  39  35  33  34  35  42  
+Aparnt tmp (F)..33  30  38  45  52  58  60  61  62  61  58  
+20 FT wind dir..SW  SW  W   W   W   W   SW  SW  SW  SW  SW  
+20 FT wind dir..240 240 250 250 250 250 240 240 240 240 230 
+20 FT wind spd..2   3   3   5   5   6   6   6   5   5   2   
+20 FT wind gust.8   9   9   11  11  12  12  12  11  11  8   
+Mix hgt (kft)...0.4 0.4 0.5 0.7 1.2 1.7 2.2 2.5 2.5 2.1 0.6 
+Transp wind dir.W   W   W   W   W   W   W   W   W   W   SW  
+Transp wind dir.260 260 260 260 260 260 260 260 260 250 230 
+Transp wind spd.9   10  10  10  13  13  13  12  12  9   7   
+LVORI...........4   4   3   3   2   2   1   1   1   2   2   
+ADI.............10  11  11  8   20  28  34  33  33  23  7   
+
+.TONIGHT...
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   2   0   1   2   3   2   2   1   3   2   1   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............53  48  46  44  42  41  39  38  37  35  35  35  
+RH..............52  60  63  65  70  73  76  76  79  82  82  82  
+Aparnt tmp (F)..53  48  46  44  42  41  39  38  37  35  35  35  
+20 FT wind dir..SW  SW  N   N   N   N   N   N   N   N   N   N   
+20 FT wind dir..230 220 000 000 000 000 000 000 000 000 000 000 
+20 FT wind spd..2   1   0   0   0   0   0   0   0   0   0   0   
+20 FT wind gust.6   5   5   3   3   2   2   2   2   2   1   2   
+Mix hgt (kft)...0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.SW  SW  SW  SW  W   W   W   W   W   W   W   NE  
+Transp wind dir.230 230 240 240 250 250 250 250 250 260 290 050 
+Transp wind spd.8   8   8   7   6   7   7   6   5   3   2   2   
+LVORI...........2   3   3   3   3   3   4   4   4   5   6   6   
+ADI.............4   4   4   3   3   3   3   3   2   2   1   1   
+
+.TUESDAY...
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........2   4   15  15  8   1   7   10  16  30  43  69  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   0   0   10  
+Temp............33  33  34  42  50  56  62  64  64  66  65  63  
+RH..............89  89  89  73  58  49  39  38  43  43  48  56  
+Aparnt tmp (F)..33  33  34  42  50  56  62  64  64  66  65  63  
+20 FT wind dir..N   N   N   E   E   E   E   E   E   E   E   E   
+20 FT wind dir..000 000 000 080 080 090 100 110 110 110 100 100 
+20 FT wind spd..0   0   0   1   1   2   3   3   3   5   5   5   
+20 FT wind gust.2   3   3   5   5   6   7   7   8   9   11  11  
+Mix hgt (kft)...0.4 0.4 0.3 0.3 0.6 1.1 1.6 2.0 2.4 2.5 2.0 0.7 
+Transp wind dir.E   E   E   E   SE  SE  SE  SE  SE  SE  SE  E   
+Transp wind dir.070 100 100 110 120 130 140 150 150 140 130 110 
+Transp wind spd.2   5   5   6   7   7   8   8   9   9   9   8   
+LVORI...........6   5   6   3   3   2   2   2   2   2   2   3   
+ADI.............2   5   5   6   7   10  17  21  28  26  23  6   
+
+$$
+Forecaster...Larkin
+Requested by...Kevin Pope
+Type of request...PRESCRIBED
+.TAG 2628216.0/CAE
+.DELDT 12/21/26
+.FormatterVersion 2.0.0
+.EMAIL kevin.pope@usda.gov
+
