@@ -1,4 +1,102 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/79710d7a-b93c-422f-a042-b3fbbb939a20__v_dabe25d89d1c9ea36715484964244441,2026-12-22,2026-12-22 12:33:00 UTC,2026-12-22 07:33:00 EST,America/New_York,SRS CPT 74 Piles Rx,PRESCRIBED,Savannah River Site,33.2237,-81.5807,KCAE,https://spot.weather.gov/forecasts/2628235,https://api.weather.gov/products/79710d7a-b93c-422f-a042-b3fbbb939a20,https://api.weather.gov/products/3fd75834-8018-4459-9bbb-4b3686a5052c,Savannah_River_Site/20261222__spot_2628235.0__project_SRS_CPT_74_Piles_Rx__i20261222T123300Z__dabe25d89d1c9ea36715484964244441.txt,"
+000
+FNUS72 KCAE 221233
+FWSCAE
+
+Spot Forecast for SRS CPT 74 Piles Rx...USFS-Savannah River Site
+National Weather Service Columbia SC
+733 AM EST Tue Dec 22 2026
+
+Forecast is based on ignition time of 0800 EST on December 22. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+High pressure in place will move east of the area today with near
+calm winds this morning increasing to around 5 to 7 mph early 
+this afternoon generally from the east to east-southeast. Mostly 
+clear skies expected into the afternoon followed by increasing 
+clouds late afternoon into the overnight hours as moisture 
+advection increases over the area and rain showers develop 
+tonight. Tricky RH forecast today. Very dry air remains in place 
+today and should result in a couple of hours of Min RH values 
+bottoming out near 30% between 12p and 3p. RH should rebound 
+rapidly thereafter as moisture returns to the area. 
+
+.REST OF TODAY...
+TIME (EST)      8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........4   0   0   1   3   10  21  18  36  61  
+Weather cov.....                                        
+Weather type....                                        
+Tstm cov........                                        
+Chc of pcpn (%).0   0   0   0   0   0   0   0   0   10  
+Temp............35  43  50  56  61  64  65  66  65  63  
+RH..............78  62  50  40  33  31  33  34  40  50  
+Aparnt tmp (F)..35  43  50  56  61  64  65  66  65  63  
+20 FT wind dir..NE  E   E   E   E   E   E   E   E   E   
+20 FT wind dir..060 080 090 100 110 110 110 110 110 110 
+20 FT wind spd..1   1   1   2   2   2   2   3   3   3   
+20 FT wind gust.5   5   5   6   7   7   8   9   11  11  
+Mix hgt (kft)...0.3 0.3 0.5 1.2 1.7 2.4 2.5 2.6 2.6 0.7 
+Transp wind dir.E   E   E   SE  SE  S   SE  SE  SE  E   
+Transp wind dir.080 100 110 130 140 160 150 130 120 100 
+Transp wind spd.5   5   6   7   7   8   8   9   10  9   
+LVORI...........5   3   3   2   2   2   2   2   1   2   
+ADI.............5   5   6   10  15  24  25  30  33  10  
+
+.TONIGHT...
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........88  84  71  75  67  81  82  87  86  83  83  89  
+Weather cov.....SCH SCH SCH     CHC CHC CHC LKY LKY LKY LKY LKY 
+Weather type....RN  RN  RN      RN  RN  RN  RN  RN  RN  RN  RN  
+Tstm cov........                                                
+Chc of pcpn (%).20  20  20  10  30  30  40  60  60  60  60  60  
+Temp............60  57  56  56  56  57  57  58  59  59  60  61  
+RH..............60  72  84  88  92  91  93  91  91  95  96  97  
+Aparnt tmp (F)..60  57  56  56  56  57  57  58  59  59  60  61  
+20 FT wind dir..E   E   E   E   E   E   E   E   E   SE  SE  SE  
+20 FT wind dir..100 090 080 090 090 100 100 110 110 130 130 140 
+20 FT wind spd..3   3   3   5   5   5   5   5   6   6   6   6   
+20 FT wind gust.12  13  13  13  13  14  15  15  15  16  16  18  
+Mix hgt (kft)...0.5 0.5 0.6 0.5 0.5 0.4 0.4 0.5 0.5 0.5 0.5 0.5 
+Transp wind dir.E   E   E   E   E   E   E   SE  SE  SE  SE  SE  
+Transp wind dir.100 110 100 100 100 100 110 120 120 130 130 140 
+Transp wind spd.12  12  13  12  13  12  13  12  12  13  13  13  
+LVORI...........3   4   6   6   8   6   8   8   6   8   6   6   
+ADI.............5   5   6   8   8   8   8   8   8   8   8   8   
+
+.WEDNESDAY...
+TIME (EST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........94  100 92  95  96  90  91  92  96  96  96  96  
+Weather cov.....DEF DEF CHC DEF DEF DEF LKY LKY DEF DEF DEF DEF 
+Weather type....RN  RN  RN  RN  RN  RN  RN  RN  RN  RN  RN  RN  
+Tstm cov........    SCH SCH SCH SCH SCH SCH             SCH SCH 
+Chc of pcpn (%).90  100 50  90  90  80  60  70  90  90  90  90  
+Temp............62  63  62  63  64  65  67  68  68  69  70  68  
+RH..............97  93  100 100 100 100 97  97  97  93  90  97  
+Aparnt tmp (F)..62  63  62  63  64  65  67  68  68  69  70  68  
+20 FT wind dir..SE  SE  SE  SE  SE  SE  S   S   S   S   S   S   
+20 FT wind dir..140 130 140 140 150 150 170 170 170 170 170 180 
+20 FT wind spd..7   8   8   8   8   9   9   8   8   8   7   8   
+20 FT wind gust.19  19  20  20  20  20  20  20  20  20  20  22  
+Mix hgt (kft)...0.5 0.6 1.2 1.4 1.7 1.8 2.1 2.0 1.6 1.3 1.5 0.8 
+Transp wind dir.SE  SE  SE  SE  SE  S   S   S   S   S   S   S   
+Transp wind dir.140 140 140 150 150 160 170 170 170 170 170 160 
+Transp wind spd.14  15  15  17  17  20  17  16  16  17  13  12  
+LVORI...........6   5   5   4   4   4   4   4   4   4   4   6   
+ADI.............11  16  23  30  36  44  44  40  33  29  24  10  
+
+$$
+Forecaster...Larkin
+Requested by...Kevin Pope
+Type of request...PRESCRIBED
+.TAG 2628235.0/CAE
+.DELDT 12/22/26
+.FormatterVersion 2.0.0
+.EMAIL kevin.pope@usda.gov
+",,2628235.0
 https://api.weather.gov/products/df67ea5a-939a-4401-96bb-9ae83c8e80f2__v_ebb4b9cf11526fa560ad60625109c15d,2026-12-21,2026-12-21 19:59:00 UTC,2026-12-21 13:59:00 CST,America/Chicago,41 RX,PRESCRIBED,Unknown Forest,33.3242,-97.6405,KFWD,https://spot.weather.gov/forecasts/2628228,https://api.weather.gov/products/df67ea5a-939a-4401-96bb-9ae83c8e80f2,https://api.weather.gov/products/42b403cb-bafb-4388-a0a1-9be4e525d07b,Unknown_Forest/20261221__spot_2628228.0__project_41_RX__i20261221T195900Z__ebb4b9cf11526fa560ad60625109c15d.txt,"
 000
 FNUS74 KFWD 211959
