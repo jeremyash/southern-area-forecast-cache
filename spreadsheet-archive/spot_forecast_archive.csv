@@ -1,4 +1,113 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/1cd10991-58fe-4a1e-b637-a921ff376df5__v_fe8bc4d1d9673b63ab3cf6794f973f6e,2026-12-25,2026-12-25 18:54:00 UTC,2026-12-25 12:54:00 CST,America/Chicago,41 Monitor,PRESCRIBED,Unknown Forest,33.3241,-97.6431,KFWD,https://spot.weather.gov/forecasts/2628272,https://api.weather.gov/products/1cd10991-58fe-4a1e-b637-a921ff376df5,https://api.weather.gov/products/92a4b21f-fbf0-4687-98f4-0fac18f0abb9,Unknown_Forest/20261225__spot_2628272.0__project_41_Monitor__i20261225T185400Z__fe8bc4d1d9673b63ab3cf6794f973f6e.txt,"
+000
+FNUS74 KFWD 251854
+FWSFWD
+
+Spot Forecast for 41 Monitor...USFS
+National Weather Service Fort Worth TX
+1254 PM CST Fri Dec 25 2026
+
+Forecast is based on ignition time of 1300 CST on December 25. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+Gusty south/southwest winds will prevail the rest of the 
+afternoon and evening before slightly lessening in speed 
+overnight. Current RH values near 20% will reach a minimum near 
+15% by mid afternoon, before recovering to nearly 75% tonight. 
+Breezy south winds will prevail into Saturday as well, before 
+veering increasingly west/southwest by early afternoon. A dry cold
+front will move through between 2-4pm Saturday afternoon, 
+shifting winds to northwesterly. Slightly higher RH values are 
+also forecast tomorrow, with an expected minimum near 30%. No rain
+is forecast through the period with mostly clear skies. 
+
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (5-15 percent). 
+Max temperature.....Around 61. 
+Min humidity........16 percent. 
+Wind (20 ft)........South winds 14 to 15 mph with gusts to around 
+                    30 mph. 
+Mixing height.......3200 ft AGL. 
+Transport winds.....South 22 to 31 mph. 
+
+TIME (CST)      1PM 2PM 3PM 4PM 5PM 
+Sky (%).........2   3   8   15  17  
+Weather cov.....                    
+Weather type....                    
+Tstm cov........                    
+Temp............57  59  59  60  58  
+RH..............17  16  17  18  21  
+20 FT wind dir..S   S   S   S   S   
+20 FT wind spd..17  18  18  18  17  
+20 FT wind gust.29  30  30  30  29  
+Mix hgt (kft)...2.7 3.1 3.2 2.8 1.1 
+Transp wind dir.S   S   S   S   S   
+Transp wind spd.28  30  31  29  22  
+
+.TONIGHT...
+
+Sky/weather.........Mostly clear (15-25 percent). 
+Min temperature.....Around 41. 
+Max humidity........73 percent. 
+Wind (20 ft)........South winds 9 to 14 mph with gusts to around 29 
+                    mph. 
+Mixing height.......400 ft AGL. 
+Transport winds.....South 17 to 22 mph. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........24  37  34  29  32  22  10  3   3   8   9   12  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............56  55  51  50  50  48  48  47  46  44  43  43  
+RH..............23  25  30  30  30  34  37  40  43  49  53  57  
+20 FT wind dir..S   S   S   S   S   S   S   S   S   S   S   S   
+20 FT wind spd..15  16  16  15  15  14  13  13  12  12  12  12  
+20 FT wind gust.28  29  28  26  26  24  23  23  22  22  22  22  
+Mix hgt (kft)...0.8 0.5 0.5 0.5 0.5 0.4 0.5 0.4 0.5 0.5 0.5 0.6 
+Transp wind dir.S   S   S   S   S   S   S   S   S   S   S   S   
+Transp wind spd.21  22  22  21  21  21  21  20  18  18  18  17  
+
+.SATURDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+Max temperature.....Around 65. 
+Min humidity........31 percent. 
+Wind (20 ft)........Southwest winds 8 to 14 mph shifting to the 
+                    northwest 12 to 14 mph late in the afternoon. 
+                    Gusts up to 28 mph. 
+Mixing height.......3900 ft AGL. 
+Transport winds.....South 16 to 18 mph shifting to the northwest 18 
+                    to 26 mph late in the afternoon. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........8   6   5   5   4   3   4   3   2   2   1   2   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............42  43  43  48  52  58  61  63  64  63  62  59  
+RH..............62  65  73  71  61  49  39  34  31  32  34  39  
+20 FT wind dir..S   S   S   SW  SW  W   W   W   NW  NW  NW  NW  
+20 FT wind spd..10  12  13  14  16  17  17  17  17  17  16  14  
+20 FT wind gust.21  22  22  22  26  26  28  28  28  28  28  26  
+Mix hgt (kft)...0.5 0.6 0.7 1.2 1.8 2.2 2.7 3.3 3.6 3.9 3.6 1.6 
+Transp wind dir.S   S   S   SW  SW  SW  W   W   W   NW  NW  NW  
+Transp wind spd.16  16  16  18  26  25  24  24  25  26  26  18  
+
+$$
+Forecaster...Stalley
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2628272.0/FWD
+.DELDT 12/25/26
+.FormatterVersion 2.0.0
+.EMAIL jimmy.tyree@usda.gov,kolaen762@gmail.com,kyle.olsen@usda.gov,jason.klawinsky@usda.gov
+",,2628272.0
 https://api.weather.gov/products/425bf5de-aa30-4af3-a9a6-2b74fedd00d6__v_698a62517b21a7f24cbad966308632eb,2026-12-24,2026-12-24 16:21:00 UTC,2026-12-24 10:21:00 CST,America/Chicago,41 RX Monitor,PRESCRIBED,Unknown Forest,33.3232,-97.6427,KFWD,https://spot.weather.gov/forecasts/2628266,https://api.weather.gov/products/425bf5de-aa30-4af3-a9a6-2b74fedd00d6,https://api.weather.gov/products/97ab6e88-82b7-479c-90e8-a92e3523b607,Unknown_Forest/20261224__spot_2628266.0__project_41_RX_Monitor__i20261224T162100Z__698a62517b21a7f24cbad966308632eb.txt,"
 000
 FNUS74 KFWD 241621
