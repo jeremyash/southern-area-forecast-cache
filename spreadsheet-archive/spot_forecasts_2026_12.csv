@@ -1,4 +1,119 @@
 archive_key,issuance_date,issuance_time_utc,issuance_time_local,timezone,project_name,project_type,forest,latitude,longitude,issuing_office,forecast_url,forecast_product_id,request_product_id,archive_file,forecast_text,coordinate_source,spot_id
+https://api.weather.gov/products/67678540-3842-46a1-8005-5f95e9a88b4d__v_6190ed3288a5411d5e515efc42020eef,2026-12-26,2026-12-26 20:50:00 UTC,2026-12-26 14:50:00 CST,America/Chicago,41 RX Monitor,PRESCRIBED,Unknown Forest,33.3231,-97.6453,KFWD,https://spot.weather.gov/forecasts/2628278,https://api.weather.gov/products/67678540-3842-46a1-8005-5f95e9a88b4d,https://api.weather.gov/products/aa43cee7-0851-4091-a725-5a4f1ebf403c,Unknown_Forest/20261226__spot_2628278.0__project_41_RX_Monitor__i20261226T205000Z__6190ed3288a5411d5e515efc42020eef.txt,"
+000
+FNUS74 KFWD 262050
+FWSFWD
+
+Spot Forecast for 41 RX Monitor...USFS
+National Weather Service Fort Worth TX
+250 PM CST Sat Dec 26 2026
+
+Forecast is based on ignition time of 1500 CST on December 26. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+Current observations near the burn site show an RH of 16%, a
+temperature of 68, and westerly winds 11 mph gusting to 26 mph. 
+Over this afternoon, mixing heights will be around 4200 ft with 
+transport winds between 25-30 mph. Temperatures should be around 
+their peak for the day, Expect RH to remain between 15-20% for the
+next couple hours before efficiently recovering back to 95-100% 
+overnight. Westerly winds will shift out of the northwest between 
+4-5 PM as a cold front pushes through the region, with speeds 
+remaining 15-20 mph (gusts to 25-30 mph) lingering until closer to
+midnight. Overnight, winds will decline in speed and gust, 
+becoming 10 mph or less, gusting to 15 mph by daybreak Sunday. 
+Morning lows will bottom out in the mid 30s. Tomorrow, highs will 
+be slightly cooler in the mid 50s, with afternoon RH dropping to 
+between 40-45%. Winds will have turned more northerly earlier in 
+the morning, with speeds staying around 5 mph or less much of the 
+day. Mixing heights are expected to be around 3600 ft with more 
+modest transport winds between 5-15 mph.
+
+.REST OF TODAY...
+
+Sky/weather.........Sunny (0-5 percent). 
+Max temperature.....Around 66. 
+Min humidity........18 percent. 
+Wind (20 ft)........West winds around 15 mph with gusts to around 
+                    30 mph. 
+Mixing height.......4200 ft AGL. 
+Transport winds.....Northwest 25 to 30 mph. 
+
+TIME (CST)      3PM 4PM 5PM 
+Sky (%).........2   2   2   
+Weather cov.....            
+Weather type....            
+Tstm cov........            
+Temp............67  63  59  
+RH..............17  20  28  
+20 FT wind dir..W   W   NW  
+20 FT wind spd..17  17  17  
+20 FT wind gust.30  31  31  
+Mix hgt (kft)...4.2 3.6 1.4 
+Transp wind dir.W   NW  NW  
+Transp wind spd.29  30  24  
+
+.TONIGHT...
+
+Sky/weather.........Clear (0-10 percent). 
+Min temperature.....Around 35. 
+Max humidity........100 percent. 
+Wind (20 ft)........Northwest winds 5 to 15 mph. Gusts up to 30 mph 
+                    in the evening. 
+Mixing height.......400 ft AGL. 
+Transport winds.....Northwest 15 to 25 mph shifting to the north 
+                    around 15 mph early in the morning. 
+
+TIME (CST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........2   2   2   2   2   2   2   1   2   3   4   3   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............53  51  49  48  46  44  43  41  40  39  38  37  
+RH..............37  42  48  47  51  58  62  70  76  76  79  82  
+20 FT wind dir..NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  NW  
+20 FT wind spd..16  15  15  15  15  13  12  10  10  8   7   7   
+20 FT wind gust.28  28  25  24  23  21  18  18  17  17  16  14  
+Mix hgt (kft)...1.0 0.6 0.5 0.5 0.5 0.4 0.5 0.4 0.4 0.5 0.5 0.5 
+Transp wind dir.NW  NW  NW  NW  NW  NW  NW  N   N   N   N   N   
+Transp wind spd.23  24  24  23  20  20  18  18  18  17  16  14  
+
+.SUNDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+Max temperature.....Around 56. 
+Min humidity........42 percent. 
+Wind (20 ft)........Northwest winds around 5 mph becoming north 
+late in the morning, then becoming light. 
+Mixing height.......3600 ft AGL. 
+Transport winds.....North 5 to 15 mph. 
+
+TIME (CST)      6AM 7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........5   5   9   4   3   3   3   3   3   3   2   2   
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+Temp............36  35  35  39  43  48  52  54  54  56  54  53  
+RH..............92  100 100 96  82  68  56  48  47  42  43  48  
+20 FT wind dir..NW  NW  NW  NW  N   N   N   N   N   N   N   N   
+20 FT wind spd..6   6   5   6   6   6   6   5   3   2   1   0   
+20 FT wind gust.13  12  10  10  10  10  10  9   7   6   5   2   
+Mix hgt (kft)...0.5 0.5 0.5 0.7 1.3 1.9 2.5 3.1 3.5 3.6 3.2 0.8 
+Transp wind dir.N   N   N   N   N   N   N   N   N   N   N   N   
+Transp wind spd.13  12  12  13  14  13  10  9   8   8   7   5   
+
+$$
+Forecaster...Prater
+Requested by...Olsen
+Type of request...PRESCRIBED
+.TAG 2628278.0/FWD
+.DELDT 12/26/26
+.FormatterVersion 2.0.0
+.EMAIL kolsen762@gmail.com,jimmy.tyree@usda.gov,jason.klawinsky@usda.gov
+",,2628278.0
 https://api.weather.gov/products/1cd10991-58fe-4a1e-b637-a921ff376df5__v_fe8bc4d1d9673b63ab3cf6794f973f6e,2026-12-25,2026-12-25 18:54:00 UTC,2026-12-25 12:54:00 CST,America/Chicago,41 Monitor,PRESCRIBED,Unknown Forest,33.3241,-97.6431,KFWD,https://spot.weather.gov/forecasts/2628272,https://api.weather.gov/products/1cd10991-58fe-4a1e-b637-a921ff376df5,https://api.weather.gov/products/92a4b21f-fbf0-4687-98f4-0fac18f0abb9,Unknown_Forest/20261225__spot_2628272.0__project_41_Monitor__i20261225T185400Z__fe8bc4d1d9673b63ab3cf6794f973f6e.txt,"
 000
 FNUS74 KFWD 251854
