@@ -1,0 +1,168 @@
+
+000
+FNUS72 KFFC 300918
+FWSFFC
+
+Spot Forecast for Ride A Horse...USFS
+National Weather Service Peachtree City GA
+418 AM EST Wed Dec 30 2026
+
+Forecast is based on ignition time of 0700 EST on December 30. 
+If conditions become unrepresentative...contact the National Weather
+Service.
+
+.DISCUSSION...
+
+Good morning,
+
+Dry conditions are expected to continue today for the burn site with 
+RH values falling into the low 40s this afternoon. We'll start 
+off the morning on the cold side with temperatures in the mid to 
+upper 20s with windchill in the low 20s which should give us some
+patchy frost up in open areas up there. Temperatures will climb 
+into the upper 40s during the afternoon.
+
+As temperatures climb with the sun, winds will pick up out of the NW 
+at 5-10 mph gusting as high as 20 mph this afternoon pushing smoke 
+towards Coopers Creek Road. Fortunately, transport winds should 
+remain elevated and a lack of inversion will help to quickly
+improve dispersion rates this morning.
+
+Let us know if you have any additional questions or if conditions 
+deviate from the data listed below significantly and we'll get you 
+and updated forecast. 
+
+.REST OF TODAY...
+
+Sky/weather.........Partly sunny (55-65 percent). 
+CWR.................0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 48. 
+Min humidity........41 percent. 
+Dewpoint............26 increasing to 28 late in the morning, then 
+                    decreasing to 24 in the afternoon. 
+Wind (20 ft)........Northwest winds around 5 mph early in the 
+                    morning becoming light, then becoming northwest 
+                    5 to 6 mph late in the morning. 
+Mixing height.......2300 ft AGL. 
+Transport winds.....North 12 to 16 mph. 
+Smoke dispersal.....Poor (6600 knot-ft) early in the morning 
+                    increasing to good (32200 knot-ft) in the 
+                    afternoon. 
+LVORI...............3. 
+ADI.................13 to 47. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......25. 
+
+TIME (EST)      7AM 8AM 9AM 10A 11A 12P 1PM 2PM 3PM 4PM 5PM 
+Sky (%).........65  68  68  71  67  71  71  66  59  52  52  
+Weather cov.....                                            
+Weather type....                                            
+Tstm cov........                                            
+CWR.............0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   
+Temp............26  25  28  32  39  42  45  46  45  44  42  
+Dewpoint........26  25  28  30  29  27  25  24  23  24  25  
+RH..............100 100 100 91  68  54  46  41  42  44  49  
+20 FT wind dir..NW  N   N   N   N   N   NW  NW  NW  NW  NW  
+20 FT wind spd..5   3   3   3   5   5   6   6   6   6   5   
+20 FT wind gust.13  13  12  12  12  14  15  16  16  16  14  
+Mix hgt (kft)...0.6 0.7 0.9 1.1 1.4 1.9 2.2 2.3 2.3 2.1 1.2 
+Transp wind dir.N   N   N   N   N   N   N   N   N   N   NW  
+Transp wind spd.13  12  13  14  13  14  15  15  16  15  12  
+LVORI...........5   5   5   4   3   1   1   1   1   1   2   
+ADI.............13  13  15  20  23  33  42  44  47  41  19  
+Vrate kt-ft/1K..7   7   10  13  15  22  29  30  32  28  13  
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...25  25  25  25  25  25  25  25  25  25  25  
+
+.TONIGHT...
+
+Sky/weather.........Partly cloudy (25-35 percent). 
+CWR.................0 percent. 
+Chance of thunder...0 percent. 
+Min temperature.....Around 20. 
+Max humidity........88 percent. 
+Dewpoint............23 decreasing to 19 after 3 am. 
+Wind (20 ft)........Light winds. 
+Mixing height.......400 ft AGL. 
+Transport winds.....North 5 to 10 mph. 
+Smoke dispersal.....Poor (1700 knot-ft). 
+LVORI...............5. 
+ADI.................2 to 7. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......25 decreasing to 20 overnight, then decreasing 
+                    to 7.0 overnight decreasing to 0.6 overnight 
+                    increasing to 25. 
+
+TIME (EST)      6PM 7PM 8PM 9PM 10P 11P MID 1AM 2AM 3AM 4AM 5AM 
+Sky (%).........43  44  44  47  42  38  39  39  35  29  19  11  
+Weather cov.....                                                
+Weather type....                                                
+Tstm cov........                                                
+CWR.............0   0   0   0   0   0   0   0   0   0   0   0   
+Chc of thdr (%).0   0   0   0   0   0   0   0   0   0   0   0   
+Temp............37  33  31  30  28  27  27  26  25  23  23  23  
+Dewpoint........25  24  24  23  23  23  22  22  22  20  20  19  
+RH..............61  69  76  78  80  83  83  85  88  88  86  83  
+20 FT wind dir..NW  NW  N   NW  NW  NW  NW  N   N   N   N   N   
+20 FT wind spd..3   2   2   2   2   1   1   0   0   0   0   0   
+20 FT wind gust.13  10  9   7   6   5   5   3   3   3   2   2   
+Mix hgt (kft)...0.6 0.5 0.5 0.5 0.5 0.4 0.4 0.4 0.4 0.4 0.4 0.4 
+Transp wind dir.N   N   N   N   N   N   N   N   N   N   N   N   
+Transp wind spd.10  10  10  10  9   9   8   7   6   6   5   5   
+LVORI...........3   3   4   4   4   5   5   5   6   6   5   5   
+ADI.............7   5   5   5   4   4   3   3   3   3   2   2   
+Vrate kt-ft/1K..5   5   4   4   4   3   3   3   2   2   2   2   
+Ventrate Cat....PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  PR  
+Ceiling (kft)...25  25  25  25  25  25  20  7.0 0.6 0.6 0.6 25  
+
+.THURSDAY...
+
+Sky/weather.........Sunny (0-10 percent). 
+CWR.................0 percent. 
+Chance of thunder...0 percent. 
+Max temperature.....Around 53. 
+Min humidity........34 percent. 
+Dewpoint............19 increasing to 28. 
+Wind (20 ft)........Light winds. 
+Mixing height.......2600 ft AGL. 
+Transport winds.....North 5 to 7 mph shifting to the west 6 to 7 
+                    mph late in the afternoon. 
+Smoke dispersal.....Poor (1300 knot-ft) early in the morning 
+                    increasing to fair (15200 knot-ft) in the 
+                    afternoon. 
+LVORI...............4. 
+ADI.................4 to 22. 
+Pcpn amount.........0.00 inches. 
+CEILING (KFT).......25. 
+
+TIME (EST)      6 AM   8 AM   10 AM  NOON   2 PM   4 PM   
+Sky (%).........5      8      4      8      9      7      
+Weather cov.....                                          
+Weather type....NONE   NONE   NONE   NONE   NONE   NONE   
+Tstm cov........                                          
+CWR.............0      0      0      0      0      0      
+Chc of thdr (%).0      0      0      0      0      0      
+Temp............22     23     36     47     51     50     
+Dewpoint........18     18     23     23     24     26     
+RH..............87     81     58     39     35     39     
+20 ft wind......N 0    N 0    N 0    S 1    S 2    SW 2   
+20 ft wind gust.2      2      2      5      6      7      
+Mix hgt (ft)....400    300    700    1600   2600   2100   
+Transport wind..N 5    N 5    N 6    N 5    NW 7   W 6    
+LVORI...........5      4      3      2      2      2      
+ADI.............5      5      5      10     21     16     
+Vrate kt-ft/1K..2      1      3      7      15     11     
+Ventrate Cat....POOR   POOR   POOR   POOR   POOR   POOR   
+Ceiling (kft)...25     25     25     25     25     25     
+
+$$
+Forecaster...Vaughn
+Requested by...J. Barberi
+Type of request...PRESCRIBED
+.TAG 2628299.1/FFC
+.DELDT 12/30/26
+.FormatterVersion 2.0.0
+.EMAIL james.e.barberi@usda.gov
+
